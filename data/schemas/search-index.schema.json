@@ -1,0 +1,478 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source_references": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "document_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "file_name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "page_number": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991
+            },
+            "section": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "table_title": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "raw_text": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "bbox": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "document_id",
+            "file_name",
+            "page_number",
+            "section",
+            "table_title",
+            "raw_text"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "document_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "agency_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "agency": {
+        "type": "string",
+        "minLength": 1
+      },
+      "agency_short": {
+        "type": "string",
+        "minLength": 1
+      },
+      "agency_kind": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "position_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "position": {
+        "type": "string",
+        "minLength": 1
+      },
+      "position_type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "position_level": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "job_field": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "placement_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "placement": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "placement_scope": {
+        "type": "string",
+        "minLength": 1
+      },
+      "island": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "region": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "province": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "city": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "unit": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "education_group_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "education": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "level": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "program": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "raw": {
+              "type": "string",
+              "minLength": 1
+            },
+            "key": {
+              "type": "string",
+              "minLength": 1
+            },
+            "match": {
+              "type": "string",
+              "enum": [
+                "exact",
+                "explicit"
+              ]
+            },
+            "condition": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "level",
+            "program",
+            "raw",
+            "key",
+            "match",
+            "condition"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "need_type": {
+        "type": "object",
+        "properties": {
+          "raw": {
+            "type": "string",
+            "minLength": 1
+          },
+          "normalized": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "raw",
+          "normalized"
+        ],
+        "additionalProperties": false
+      },
+      "quota": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      },
+      "verification_status": {
+        "type": "string",
+        "enum": [
+          "verified",
+          "needs_review",
+          "unresolved"
+        ]
+      },
+      "official_formation_code": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "recruitment_year": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "description": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "criteria": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "additional_text": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "requirements_text": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "requirement_tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "compensation_min": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "compensation_max": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "compensation_url": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "minimum_gpa": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "minimum_age": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "maximum_age": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "announcement_date": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "registration_start": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "registration_end": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "timezone": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "tentative": {
+        "type": "boolean"
+      },
+      "application_url": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "alternative_locations": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "alternative_provinces": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "field_status": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string"
+        },
+        "additionalProperties": {
+          "type": "string",
+          "enum": [
+            "not_available",
+            "not_applicable",
+            "unverified",
+            "unextractable"
+          ]
+        }
+      }
+    },
+    "required": [
+      "id",
+      "source_references",
+      "document_id",
+      "agency_id",
+      "agency",
+      "agency_short",
+      "agency_kind",
+      "position_id",
+      "position",
+      "position_type",
+      "position_level",
+      "job_field",
+      "placement_id",
+      "placement",
+      "placement_scope",
+      "island",
+      "region",
+      "province",
+      "city",
+      "unit",
+      "education_group_id",
+      "education",
+      "need_type",
+      "quota",
+      "verification_status",
+      "official_formation_code",
+      "recruitment_year",
+      "description",
+      "criteria",
+      "additional_text",
+      "requirements_text",
+      "requirement_tags",
+      "compensation_min",
+      "compensation_max",
+      "compensation_url",
+      "minimum_gpa",
+      "minimum_age",
+      "maximum_age",
+      "announcement_date",
+      "registration_start",
+      "registration_end",
+      "timezone",
+      "tentative",
+      "application_url",
+      "alternative_locations",
+      "alternative_provinces",
+      "field_status"
+    ],
+    "additionalProperties": {}
+  }
+}

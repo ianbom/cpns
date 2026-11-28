@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "snapshot": "e104856d0f5c721b6727917a",
+  "files": [
+    "additional-information.json",
+    "agencies.json",
+    "compensations.json",
+    "documents.json",
+    "education-groups.json",
+    "education-qualifications.json",
+    "manifest.json",
+    "placements.json",
+    "positions.json",
+    "required-documents.json",
+    "requirements.json",
+    "schedules.json",
+    "search-index.json",
+    "selection-rules.json",
+    "selection-stages.json",
+    "statistics.json",
+    "vacancies.json"
+  ],
+  "documents": 8,
+  "pages": 186,
+  "generated_at": "2026-11-28T06:44:34Z"
+}

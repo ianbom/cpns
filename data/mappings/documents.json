@@ -1,0 +1,95 @@
+{
+  "BPK": {
+    "checksum": "c75bffcc7aaf201a45bbfb7c0090db9afdd5341d7cb3277c0e30247b9790eb4f",
+    "agency": "Badan Pemeriksa Keuangan Republik Indonesia", "abbr": "BPK",
+    "kind": "Lembaga negara", "number": "01/B/S.Peng/SETJEN/KPG.02.01/11/2026", "date": "2026-11-27",
+    "signatory": "Syamsudin", "sign_page": 9, "official": 952, "official_page": 2,
+    "need_totals": {"general": 920, "papua": 12, "disability": 20},
+    "schedule_pages": [7], "main_pages": 9,
+    "address": "Jl. Jenderal Gatot Subroto Kav. 31, Jakarta Pusat 10210",
+    "recruitment": "https://rekrutmen-asn.bpk.go.id/", "email": "panitiacasn@bpk.go.id", "phone": "(021) 25549000"
+  },
+  "BPKP": {
+    "checksum": "42831bd0a1570ec06f14c3985ee3d08314e11fdcf84323737e6a097634f9cd4b",
+    "agency": "Badan Pengawasan Keuangan dan Pembangunan", "abbr": "BPKP",
+    "kind": "Lembaga pemerintah nonkementerian", "number": "KP.00.01/PENG-2/SU/02/2026", "date": "2026-11-27",
+    "signatory": "Raden Mas Aris Santosa", "sign_page": 6, "official": 2007, "official_page": 1,
+    "announced_roles": 10, "schedule_pages": [4,5], "main_pages": 6,
+    "address": "Jalan Pramuka Nomor 33, Jakarta 13120", "website": "https://www.bpkp.go.id/",
+    "recruitment": "https://rekrutmen.bpkp.go.id/", "email": "rekrutmen@bpkp.go.id", "phone": "(021) 85910031",
+    "issues": [
+      {"code":"missing_appendix_iii", "page":3, "message":"Lampiran III yang dirujuk untuk surat pernyataan dan lamaran tidak tersedia pada PDF lokal."}
+    ]
+  },
+  "BPKP-1": {
+    "checksum": "f2565f03cc8e104f3ba99827bff10cea40adcc1c18b3dacfca94969367ee40e6",
+    "abbr": "BPKP", "number": "KP.00.01/PENG-2/SU/02/2026", "date": "2026-11-27",
+    "appendix_of": "BPKP", "title": "Lampiran I · Rincian Jabatan dan Kualifikasi Pendidikan"
+  },
+  "BPKP-2": {
+    "checksum": "431c027dc0a02cd9bb05d6cc39f3166da785d33998f312d3dd07cc224fe1d954",
+    "abbr": "BPKP", "number": "KP.00.01/PENG-2/SU/02/2026", "date": "2026-11-27",
+    "appendix_of": "BPKP", "title": "Lampiran II · Rincian Alokasi Penempatan"
+  },
+  "BSSN": {
+    "checksum": "de30e902c03188ea7447dc3a309df0f975b62aa1b2657343cfa4f7aa41eeaa5b",
+    "agency": "Badan Siber dan Sandi Negara", "abbr": "BSSN",
+    "kind": "Lembaga pemerintah nonkementerian", "number": "PENG.102/BSSN/SU/KP.02.01/11/2026", "date": "2026-11-26",
+    "signatory": null, "sign_page": 12, "official": 200, "official_page": 13,
+    "need_totals": {"general": 196, "disability": 4}, "schedule_pages": [14], "main_pages": 12,
+    "address": "Jalan Raya Muchtar Nomor 70, Kel. Duren Mekar, Kec. Bojong Sari, Depok 16518", "website": "https://bssn.go.id/",
+    "recruitment": "https://www.bssn.go.id/cpns-bssn-2026/", "email": "cpns@bssn.go.id", "phone": "+62 823-1627-3795",
+    "issues": [{"code":"shared_locations", "page":13, "message":"Jakarta, Depok, Bogor, Yogyakarta, dan Batam disebut sebagai alternatif. Kuota tiap lokasi tidak dirinci."}]
+  },
+  "Kejaksaan": {
+    "checksum": "13b2e428fcf266e4a1c32aee436f92fd35603c784b2d5e3508d7889ef6cc73c3",
+    "agency": "Kejaksaan Republik Indonesia", "abbr": "Kejaksaan",
+    "kind": "Lembaga pemerintah", "number": "PENG-1/C/Cp.2/11/2026", "date": "2026-11-27",
+    "signatory": "Dr. Hendro Dewanto, S.H., M.Hum.", "sign_page": 23, "official": 1660, "official_page": 3,
+    "need_totals": {"general": 1510, "cumlaude": 86, "disability": 34, "papua": 30},
+    "schedule_pages": [20,21], "main_pages": 23,
+    "address": "Jl. Sultan Hasanuddin Nomor 1, Kebayoran Baru, Jakarta Selatan", "website": "https://www.kejaksaan.go.id/",
+    "email": "aduan.casn@kejaksaan.go.id", "phone": "08111919414",
+    "visual": {"23": [{"bbox":[80,105,570,422], "kind":"transcription", "text":"WhatsApp atau SMS 08111919414, hari Senin sampai Jumat, 09.00–16.00 WIB. Email aduan.casn@kejaksaan.go.id. Jakarta, 27 November 2026. Dr. Hendro Dewanto, S.H., M.Hum."}]}
+  },
+  "KEMENHAM": {
+    "checksum": "5ebdd66fc7b9a3e1bf85998ee368146e745cc086b94fbd9025012c1e5f00378c",
+    "agency": "Kementerian Hak Asasi Manusia Republik Indonesia", "abbr": "KemenHAM",
+    "kind": "Kementerian", "number": "SEK-1143.KP.02.01 TAHUN 2026", "date": "2026-11-27",
+    "signatory": "Novita Ilmaris", "sign_page": 11, "official": 1000, "official_page": 15,
+    "need_totals": {"general": 895, "disability": 25, "cumlaude": 10, "papua": 70},
+    "schedule_pages": [10], "main_pages": 11,
+    "address": "Jalan H.R. Rasuna Said Kav. 4–5 Kuningan, Jakarta Selatan 12940", "website": "https://kemenham.go.id/",
+    "email": "setjen@kemenham.go.id", "phone": "150145"
+  },
+  "KEMENKOP": {
+    "checksum": "691c2e6a8928d5ce91653ef7c39691b9ba80553ade7a8206b98615c1a7bd8e8c",
+    "agency": "Kementerian Koperasi", "abbr": "Kemenkop",
+    "kind": "Kementerian", "number": "12 /Pum/SM.KOP/2026", "date": "2026-11-26",
+    "signatory": "Ahmad Zabadi", "sign_page": 8, "official": 986, "official_page": 53,
+    "need_totals": {"general": 936, "cumlaude": 10, "disability": 20, "papua": 20},
+    "schedule_pages": [6,7], "main_pages": 8, "template_pages": [54,55],
+    "address": "Jl. H.R. Rasuna Said, Kav. 3–4, Jakarta Selatan 12940", "website": "https://www.kop.go.id/",
+    "email": "info@kop.go.id", "phone": "1500 587",
+    "visual": {"1": [{"bbox":[25,0,580,105], "kind":"transcription", "text":"Kemenkop · Kementerian Koperasi Republik Indonesia. Jl. H.R. Rasuna Said, Kav. 3–4, Jakarta Selatan 12940. 1500 587. info@kop.go.id. www.kop.go.id."}]}
+  },
+  "KEMENKUM": {
+    "checksum": "bf9dfc9ecd285e2fbc8d0fa45c90df6fdabdec8458d6cfa0b48443875d66c317",
+    "agency": "Kementerian Hukum Republik Indonesia", "abbr": "Kemenkum",
+    "kind": "Kementerian", "number": "SEK.2-KP.02.01-326", "date": "2026-11-27",
+    "signatory": "Sunu Tedy Maranto", "sign_page": 11, "official": 1297, "official_page": 17,
+    "need_totals": {"general": 1219, "cumlaude": 26, "disability": 26, "papua": 26},
+    "schedule_pages": [8,9], "main_pages": 11,
+    "address": "Jalan H.R. Rasuna Said Kav. 6–7, Kuningan, Jakarta Selatan", "website": "https://www.kemenkum.go.id/",
+    "recruitment": "https://casn.kemenkum.go.id/", "email": "birosdm@kemenkum.go.id", "phone": "(021) 5253004"
+  },
+  "MA": {
+    "checksum": "9758c767791f02405af11c9b3a403d755e48ee3ccc6ded0ba419c9547eef1165",
+    "agency": "Mahkamah Agung Republik Indonesia", "abbr": "MA",
+    "kind": "Lembaga negara", "number": "34/SEK/PENG.KP1.1.2/XI/2026", "date": "2026-11-27",
+    "signatory": null, "sign_page": 17, "official": 4430, "official_page": 1,
+    "schedule_pages": [14,15], "main_pages": 17,
+    "website": "https://www.mahkamahagung.go.id/", "email": "rekrutmen.casn@mahkamahagung.go.id", "phone": "0822-11011-667",
+    "issues": [{"code":"missing_placement_appendix", "page":1, "message":"Lampiran I satuan kerja Mahkamah Agung dan badan peradilan tidak terdapat dalam PDF lokal. Kuota tetap dihitung pada tingkat jabatan dan kategori sumber."}]
+  }
+}

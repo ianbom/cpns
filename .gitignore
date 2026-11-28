@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+node_modules/
+.next/
+*.tsbuildinfo
+playwright-report/
+test-results/
+data/.stage-*/
+data/.sync.lock/

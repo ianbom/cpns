@@ -1,0 +1,72 @@
+{
+  "files_found": 8,
+  "files_processed": 8,
+  "documents": [
+    {
+      "document_id": "doc-55ce1a4ef625bda8ac",
+      "file_name": "BPK.pdf",
+      "pages": 38,
+      "checksum": "c75bffcc7aaf201a45bbfb7c0090db9afdd5341d7cb3277c0e30247b9790eb4f",
+      "adapter": "BPK",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-ff0446db590d002f39",
+      "file_name": "BPKP.pdf",
+      "pages": 6,
+      "checksum": "42831bd0a1570ec06f14c3985ee3d08314e11fdcf84323737e6a097634f9cd4b",
+      "adapter": "BPKP",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-8d877319d74d7dcfac",
+      "file_name": "BSSN.pdf",
+      "pages": 14,
+      "checksum": "de30e902c03188ea7447dc3a309df0f975b62aa1b2657343cfa4f7aa41eeaa5b",
+      "adapter": "BSSN",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-a810026f69436a2ded",
+      "file_name": "Kejaksaan.pdf",
+      "pages": 23,
+      "checksum": "13b2e428fcf266e4a1c32aee436f92fd35603c784b2d5e3508d7889ef6cc73c3",
+      "adapter": "Kejaksaan",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-ef40b6a9734876ca9a",
+      "file_name": "KEMENHAM.pdf",
+      "pages": 16,
+      "checksum": "5ebdd66fc7b9a3e1bf85998ee368146e745cc086b94fbd9025012c1e5f00378c",
+      "adapter": "KEMENHAM",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-070d0efd6b0e8599f1",
+      "file_name": "KEMENKOP.pdf",
+      "pages": 55,
+      "checksum": "691c2e6a8928d5ce91653ef7c39691b9ba80553ade7a8206b98615c1a7bd8e8c",
+      "adapter": "KEMENKOP",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-ba716bcf431cf2ed07",
+      "file_name": "KEMENKUM.pdf",
+      "pages": 17,
+      "checksum": "bf9dfc9ecd285e2fbc8d0fa45c90df6fdabdec8458d6cfa0b48443875d66c317",
+      "adapter": "KEMENKUM",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-0b9e909ab75b4bc96a",
+      "file_name": "MA.pdf",
+      "pages": 17,
+      "checksum": "9758c767791f02405af11c9b3a403d755e48ee3ccc6ded0ba419c9547eef1165",
+      "adapter": "MA",
+      "duplicate_of": null
+    }
+  ],
+  "pages": 186,
+  "failures": []
+}

@@ -1,0 +1,851 @@
+[
+  {
+    "document_id": "doc-55ce1a4ef625bda8ac",
+    "agency_id": "bpk",
+    "official_quota": 952,
+    "extracted_quota": 952,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 920,
+      "papua": 12,
+      "disability": 20
+    },
+    "by_position": [
+      {
+        "key": "pemeriksa-ahli-pertama",
+        "label": "Jabatan Fungsional (JF) Pemeriksa Ahli Pertama",
+        "official": 570,
+        "extracted": 570,
+        "page": 1
+      },
+      {
+        "key": "analis-hukum-ahli-pertama",
+        "label": "JF Analis Hukum Ahli Pertama",
+        "official": 9,
+        "extracted": 9,
+        "page": 2
+      },
+      {
+        "key": "analis-kebijakan-ahli-pertama",
+        "label": "JF Analis Kebijakan Ahli Pertama",
+        "official": 10,
+        "extracted": 10,
+        "page": 2
+      },
+      {
+        "key": "analis-kerja-sama-ahli-pertama",
+        "label": "JF Analis Kerja Sama Ahli Pertama",
+        "official": 5,
+        "extracted": 5,
+        "page": 2
+      },
+      {
+        "key": "analis-pengelola-keuangan-apbn-ahli-pertama",
+        "label": "JF Analis Pengelola Keuangan APBN Ahli Pertama",
+        "official": 9,
+        "extracted": 9,
+        "page": 2
+      },
+      {
+        "key": "pengelola-pengadaan-barang-jasa-ahli-pertama",
+        "label": "JF Pengelola Pengadaan Barang/ Jasa Ahli Pertama",
+        "official": 7,
+        "extracted": 7,
+        "page": 2
+      },
+      {
+        "key": "perancang-perundang-undangan-ahli-pertama",
+        "label": "JF Perancang Perundang- undangan Ahli Pertama",
+        "official": 2,
+        "extracted": 2,
+        "page": 2
+      },
+      {
+        "key": "pranata-hubungan-masyarakat-ahli-pertama",
+        "label": "JF Pranata Hubungan Masyarakat Ahli Pertama",
+        "official": 18,
+        "extracted": 18,
+        "page": 2
+      },
+      {
+        "key": "pranata-komputer-ahli-pertama",
+        "label": "JF Pranata Komputer Ahli Pertama",
+        "official": 9,
+        "extracted": 9,
+        "page": 2
+      },
+      {
+        "key": "asesor-sdm-aparatur-ahli-pertama",
+        "label": "JF Asesor SDM Aparatur Ahli Pertama",
+        "official": 1,
+        "extracted": 1,
+        "page": 2
+      },
+      {
+        "key": "pranata-keuangan-apbn-terampil",
+        "label": "JF Pranata Keuangan APBN Terampil",
+        "official": 6,
+        "extracted": 6,
+        "page": 2
+      },
+      {
+        "key": "pranata-komputer-terampil",
+        "label": "JF Pranata Komputer Terampil",
+        "official": 5,
+        "extracted": 5,
+        "page": 2
+      },
+      {
+        "key": "pengolah-data-dan-informasi",
+        "label": "Jabatan Pelaksana (Japel) Pengolah Data dan Informasi",
+        "official": 299,
+        "extracted": 299,
+        "page": 2
+      },
+      {
+        "key": "pengelola-keprotokolan",
+        "label": "Japel Pengelola Keprotokolan",
+        "official": 2,
+        "extracted": 2,
+        "page": 2
+      }
+    ],
+    "by_region": [
+      {
+        "label": "Regional Jawa",
+        "official": 555,
+        "extracted": 555,
+        "official_by_need": {
+          "general": 549,
+          "papua": 0,
+          "disability": 6
+        },
+        "extracted_by_need": {
+          "general": 549,
+          "disability": 6
+        },
+        "page": 12
+      },
+      {
+        "label": "Regional Sumatera",
+        "official": 73,
+        "extracted": 73,
+        "official_by_need": {
+          "general": 69,
+          "papua": 0,
+          "disability": 4
+        },
+        "extracted_by_need": {
+          "general": 69,
+          "disability": 4
+        },
+        "page": 12
+      },
+      {
+        "label": "Regional Kalimantan",
+        "official": 47,
+        "extracted": 47,
+        "official_by_need": {
+          "general": 44,
+          "papua": 0,
+          "disability": 3
+        },
+        "extracted_by_need": {
+          "general": 44,
+          "disability": 3
+        },
+        "page": 12
+      },
+      {
+        "label": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+        "official": 277,
+        "extracted": 277,
+        "official_by_need": {
+          "general": 258,
+          "papua": 12,
+          "disability": 7
+        },
+        "extracted_by_need": {
+          "general": 258,
+          "papua": 12,
+          "disability": 7
+        },
+        "page": 12
+      }
+    ],
+    "by_need": [
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 20,
+        "allocations": 16
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 920,
+        "allocations": 206
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 12,
+        "allocations": 12
+      }
+    ]
+  },
+  {
+    "document_id": "doc-ff0446db590d002f39",
+    "agency_id": "bpkp",
+    "official_quota": 2007,
+    "extracted_quota": 2007,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {},
+    "by_position": [
+      {
+        "key": "auditor-ahli-pertama-rumpun-akuntansi",
+        "label": "Auditor Ahli Pertama (Rumpun Akuntansi)",
+        "official": 1050,
+        "extracted": 1050,
+        "page": 1,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "auditor-ahli-pertama-rumpun-manajemen",
+        "label": "Auditor Ahli Pertama (Rumpun Manajemen)",
+        "official": 150,
+        "extracted": 150,
+        "page": 1,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "auditor-ahli-pertama-rumpun-teknologi-informasi",
+        "label": "Auditor Ahli Pertama (Rumpun Teknologi Informasi)",
+        "official": 225,
+        "extracted": 225,
+        "page": 2,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "auditor-ahli-pertama-rumpun-teknik-sipil",
+        "label": "Auditor Ahli Pertama (Rumpun Teknik Sipil)",
+        "official": 75,
+        "extracted": 75,
+        "page": 2,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "arsiparis-ahli-pertama",
+        "label": "Arsiparis Ahli Pertama",
+        "official": 10,
+        "extracted": 10,
+        "page": 2,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "pranata-hubungan-masyarakat-ahli-pertama",
+        "label": "Pranata Hubungan Masyarakat Ahli Pertama",
+        "official": 67,
+        "extracted": 67,
+        "page": 3,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "analis-anggaran-ahli-pertama",
+        "label": "Analis Anggaran Ahli Pertama",
+        "official": 5,
+        "extracted": 5,
+        "page": 3,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "statistisi-ahli-pertama",
+        "label": "Statistisi Ahli Pertama",
+        "official": 8,
+        "extracted": 8,
+        "page": 3,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "analis-hukum-ahli-pertama",
+        "label": "Analis Hukum Ahli Pertama",
+        "official": 5,
+        "extracted": 5,
+        "page": 3,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "konselor-sumber-daya-manusia",
+        "label": "Konselor Sumber Daya Manusia",
+        "official": 18,
+        "extracted": 18,
+        "page": 4,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "penelaah-teknis-kebijakan-analis-keuangan",
+        "label": "Penelaah Teknis Kebijakan (Analis Keuangan)",
+        "official": 41,
+        "extracted": 41,
+        "page": 4,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "penelaah-teknis-kebijakan-analis-kehumasan",
+        "label": "Penelaah Teknis Kebijakan (Analis Kehumasan)",
+        "official": 69,
+        "extracted": 69,
+        "page": 4,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "penelaah-teknis-kebijakan-analis-bahan-bantuan-hukum",
+        "label": "Penelaah Teknis Kebijakan (Analis Bahan Bantuan Hukum)",
+        "official": 20,
+        "extracted": 20,
+        "page": 4,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "penelaah-teknis-kebijakan-analis-bmn-dan-pbj",
+        "label": "Penelaah Teknis Kebijakan (Analis BMN dan PBJ)",
+        "official": 38,
+        "extracted": 38,
+        "page": 4,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "penelaah-teknis-kebijakan-analis-diklat",
+        "label": "Penelaah Teknis Kebijakan (Analis Diklat)",
+        "official": 5,
+        "extracted": 5,
+        "page": 5,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "penelaah-teknis-kebijakan-analis-layanan-umum",
+        "label": "Penelaah Teknis Kebijakan (Analis Layanan Umum)",
+        "official": 13,
+        "extracted": 13,
+        "page": 5,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "pengolah-data-dan-informasi-pengelola-keuangan",
+        "label": "Pengolah Data dan Informasi (Pengelola Keuangan)",
+        "official": 43,
+        "extracted": 43,
+        "page": 5,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "pengolah-data-dan-informasi-pengelola-diklat",
+        "label": "Pengolah Data dan Informasi (Pengelola Diklat)",
+        "official": 18,
+        "extracted": 18,
+        "page": 5,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "pengolah-data-dan-informasi-sekretaris",
+        "label": "Pengolah Data dan Informasi (Sekretaris)",
+        "official": 56,
+        "extracted": 56,
+        "page": 5,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "pengolah-data-dan-informasi-pengelola-layanan-umum",
+        "label": "Pengolah Data dan Informasi (Pengelola Layanan Umum)",
+        "official": 55,
+        "extracted": 55,
+        "page": 5,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      },
+      {
+        "key": "penata-keprotokolan",
+        "label": "Penata Keprotokolan",
+        "official": 36,
+        "extracted": 36,
+        "page": 6,
+        "document_id": "doc-c7b7c69bfe7cb29470"
+      }
+    ],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 41,
+        "allocations": 30
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 1966,
+        "allocations": 524
+      }
+    ]
+  },
+  {
+    "document_id": "doc-8d877319d74d7dcfac",
+    "agency_id": "bssn",
+    "official_quota": 200,
+    "extracted_quota": 200,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 196,
+      "disability": 4
+    },
+    "by_position": [],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 4,
+        "allocations": 1
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 196,
+        "allocations": 1
+      }
+    ]
+  },
+  {
+    "document_id": "doc-a810026f69436a2ded",
+    "agency_id": "kejaksaan",
+    "official_quota": 1660,
+    "extracted_quota": 1660,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 1510,
+      "cumlaude": 86,
+      "disability": 34,
+      "papua": 30
+    },
+    "by_position": [],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "cumlaude",
+        "label": "Lulusan Terbaik (Cum Laude)",
+        "quota": 86,
+        "allocations": 2
+      },
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 34,
+        "allocations": 1
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 1510,
+        "allocations": 24
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 30,
+        "allocations": 3
+      }
+    ]
+  },
+  {
+    "document_id": "doc-ef40b6a9734876ca9a",
+    "agency_id": "kemenham",
+    "official_quota": 1000,
+    "extracted_quota": 1000,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 895,
+      "disability": 25,
+      "cumlaude": 10,
+      "papua": 70
+    },
+    "by_position": [],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "cumlaude",
+        "label": "Lulusan Terbaik (Cum Laude)",
+        "quota": 10,
+        "allocations": 1
+      },
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 25,
+        "allocations": 4
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 895,
+        "allocations": 8
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 70,
+        "allocations": 2
+      }
+    ]
+  },
+  {
+    "document_id": "doc-070d0efd6b0e8599f1",
+    "agency_id": "kemenkop",
+    "official_quota": 986,
+    "extracted_quota": 986,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 936,
+      "cumlaude": 10,
+      "disability": 20,
+      "papua": 20
+    },
+    "by_position": [
+      {
+        "key": "pengawas-koperasi-ahli-pertama",
+        "label": "Pengawas Koperasi Ahli Pertama",
+        "official": 586,
+        "extracted": 586,
+        "page": 2
+      },
+      {
+        "key": "pengolah-data-dan-informasi",
+        "label": "Pengolah Data dan Informasi Pelaksana",
+        "official": 50,
+        "extracted": 50,
+        "page": 2
+      },
+      {
+        "key": "analis-kebijakan-ahli-pertama",
+        "label": "Analis Kebijakan Ahli Pertama",
+        "official": 48,
+        "extracted": 48,
+        "page": 2
+      },
+      {
+        "key": "arsiparis-terampil",
+        "label": "Arsiparis Terampil",
+        "official": 48,
+        "extracted": 48,
+        "page": 2
+      },
+      {
+        "key": "penelaah-teknis-kebijakan",
+        "label": "Penelaah Teknis Kebijakan Pelaksana",
+        "official": 41,
+        "extracted": 41,
+        "page": 2
+      },
+      {
+        "key": "pranata-komputer-ahli-pertama",
+        "label": "Pranata Komputer Ahli Pertama",
+        "official": 30,
+        "extracted": 30,
+        "page": 2
+      },
+      {
+        "key": "pengembang-kewirausahaan-ahli-pertama",
+        "label": "Pengembang Kewirausahaan Ahli Pertama",
+        "official": 26,
+        "extracted": 26,
+        "page": 2
+      },
+      {
+        "key": "arsiparis-ahli-pertama",
+        "label": "Arsiparis Ahli Pertama",
+        "official": 18,
+        "extracted": 18,
+        "page": 2
+      },
+      {
+        "key": "statistisi-ahli-pertama",
+        "label": "Statistisi Ahli Pertama",
+        "official": 15,
+        "extracted": 15,
+        "page": 2
+      },
+      {
+        "key": "penata-laksana-barang-terampil",
+        "label": "Penata Laksana Barang Terampil",
+        "official": 13,
+        "extracted": 13,
+        "page": 2
+      },
+      {
+        "key": "pranata-komputer-terampil",
+        "label": "Pranata Komputer Terampil",
+        "official": 13,
+        "extracted": 13,
+        "page": 2
+      },
+      {
+        "key": "analis-anggaran-ahli-pertama",
+        "label": "Analis Anggaran Ahli Pertama",
+        "official": 12,
+        "extracted": 12,
+        "page": 2
+      },
+      {
+        "key": "analis-hukum-ahli-pertama",
+        "label": "Analis Hukum Ahli Pertama",
+        "official": 11,
+        "extracted": 11,
+        "page": 2
+      },
+      {
+        "key": "analis-sumber-daya-manusia-aparatur-ahli-pertama",
+        "label": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+        "official": 9,
+        "extracted": 9,
+        "page": 2
+      },
+      {
+        "key": "auditor-ahli-pertama",
+        "label": "Auditor Ahli Pertama",
+        "official": 9,
+        "extracted": 9,
+        "page": 2
+      },
+      {
+        "key": "penyuluh-hukum-ahli-pertama",
+        "label": "Penyuluh Hukum Ahli Pertama",
+        "official": 9,
+        "extracted": 9,
+        "page": 2
+      },
+      {
+        "key": "perencana-ahli-pertama",
+        "label": "Perencana Ahli Pertama",
+        "official": 8,
+        "extracted": 8,
+        "page": 3
+      },
+      {
+        "key": "penata-keprotokolan",
+        "label": "Penata Keprotokolan Pelaksana",
+        "official": 5,
+        "extracted": 5,
+        "page": 3
+      },
+      {
+        "key": "perancang-peraturan-perundang-undangan-ahli-pertama",
+        "label": "Perancang Peraturan Perundang- undangan Ahli Pertama",
+        "official": 5,
+        "extracted": 5,
+        "page": 3
+      },
+      {
+        "key": "pranata-keuangan-apbn-terampil",
+        "label": "Pranata Keuangan APBN Terampil",
+        "official": 4,
+        "extracted": 4,
+        "page": 3
+      },
+      {
+        "key": "pranata-sumber-daya-manusia-aparatur-terampil",
+        "label": "Pranata Sumber Daya Manusia Aparatur Terampil",
+        "official": 4,
+        "extracted": 4,
+        "page": 3
+      },
+      {
+        "key": "analis-pengelolaan-keuangan-apbn-ahli-pertama",
+        "label": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+        "official": 3,
+        "extracted": 3,
+        "page": 3
+      },
+      {
+        "key": "dokter-ahli-pertama",
+        "label": "Dokter Ahli Pertama",
+        "official": 2,
+        "extracted": 2,
+        "page": 3
+      },
+      {
+        "key": "dokter-gigi-ahli-pertama",
+        "label": "Dokter Gigi Ahli Pertama",
+        "official": 2,
+        "extracted": 2,
+        "page": 3
+      },
+      {
+        "key": "asesor-sumber-daya-manusia-aparatur-ahli-pertama",
+        "label": "Asesor Sumber Daya Manusia Aparatur Ahli Pertama",
+        "official": 2,
+        "extracted": 2,
+        "page": 3
+      },
+      {
+        "key": "auditor-terampil",
+        "label": "Auditor Terampil",
+        "official": 2,
+        "extracted": 2,
+        "page": 3
+      },
+      {
+        "key": "penerjemah-ahli-pertama",
+        "label": "Penerjemah Bahasa Inggris Ahli Pertama",
+        "official": 2,
+        "extracted": 2,
+        "page": 3
+      },
+      {
+        "key": "pengelola-pengadaan-barang-jasa-ahli-pertama",
+        "label": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+        "official": 2,
+        "extracted": 2,
+        "page": 3
+      },
+      {
+        "key": "pranata-hubungan-masyarakat-ahli-pertama",
+        "label": "Pranata Hubungan Masyarakat Ahli Pertama",
+        "official": 2,
+        "extracted": 2,
+        "page": 3
+      },
+      {
+        "key": "pranata-hubungan-masyarakat-terampil",
+        "label": "Pranata Hubungan Masyarakat Terampil",
+        "official": 2,
+        "extracted": 2,
+        "page": 3
+      },
+      {
+        "key": "apoteker-ahli-pertama",
+        "label": "Apoteker Ahli Pertama",
+        "official": 1,
+        "extracted": 1,
+        "page": 3
+      },
+      {
+        "key": "terapis-gigi-dan-mulut-ahli-pertama",
+        "label": "Terapis Gigi dan Mulut Ahli Pertama",
+        "official": 1,
+        "extracted": 1,
+        "page": 3
+      },
+      {
+        "key": "terapis-gigi-dan-mulut-terampil",
+        "label": "Terapis Gigi dan Mulut Terampil",
+        "official": 1,
+        "extracted": 1,
+        "page": 3
+      }
+    ],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "cumlaude",
+        "label": "Lulusan Terbaik (Cum Laude)",
+        "quota": 10,
+        "allocations": 10
+      },
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 20,
+        "allocations": 20
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 936,
+        "allocations": 240
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 20,
+        "allocations": 4
+      }
+    ]
+  },
+  {
+    "document_id": "doc-ba716bcf431cf2ed07",
+    "agency_id": "kemenkum",
+    "official_quota": 1297,
+    "extracted_quota": 1297,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 1219,
+      "cumlaude": 26,
+      "disability": 26,
+      "papua": 26
+    },
+    "by_position": [],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "cumlaude",
+        "label": "Lulusan Terbaik (Cum Laude)",
+        "quota": 26,
+        "allocations": 13
+      },
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 26,
+        "allocations": 9
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 1219,
+        "allocations": 15
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 26,
+        "allocations": 8
+      }
+    ]
+  },
+  {
+    "document_id": "doc-0b9e909ab75b4bc96a",
+    "agency_id": "ma",
+    "official_quota": 4430,
+    "extracted_quota": 4430,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {},
+    "by_position": [],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 89,
+        "allocations": 2
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 4321,
+        "allocations": 18
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 20,
+        "allocations": 2
+      }
+    ]
+  }
+]

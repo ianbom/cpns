@@ -1,0 +1,720 @@
+[
+  {
+    "id": "section-1460de77895cb49fd4",
+    "agency_id": "bpk",
+    "document_id": "doc-55ce1a4ef625bda8ac",
+    "position_id": null,
+    "need_type": null,
+    "title": "Kriteria pelamar cpns",
+    "raw_text": "1. Pelamar Kebutuhan Umum adalah pelamar lulusan Perguruan Tinggi yang memenuhi \nkualifikasi pendidikan dan persyaratan sebagaimana dalam pengumuman ini. \n2. Pelamar Kebutuhan Khusus, dialokasikan bagi:  \na. Penyandang Disabilitas adalah pelamar yang memenuhi persyaratan seperti yang \ntercantum dalam pengumuman ini. \nb. Putra/Putri Papua adalah pelamar yang memenuhi persyaratan seperti yang tercantum \ndalam pengumuman ini. \n3. Penyandang Disabilitas dan Putra/Putri Papua dapat melamar pada jenis kebutuhan umum dan \nkebutuhan khusus lainnya. \n4. Formasi kebutuhan khusus Penyandang Disabilitas dialokasikan pada Jabatan Pelaksana \ndengan memperhatikan kriteria pelamar pada butir C.2.a dan deskripsi umum pekerjaan \nsebagaimana dimuat dalam Lampiran 3. \n5. Pelaksanaan seleksi dan nilai ambang batas/passing grade setiap tahapan seleksi sesuai jenis \nkebutuhan yang dilamar.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 3,
+        "section": "Persyaratan dan pendaftaran",
+        "table_title": null,
+        "raw_text": "1. Pelamar Kebutuhan Umum adalah pelamar lulusan Perguruan Tinggi yang memenuhi \nkualifikasi pendidikan dan persyaratan sebagaimana dalam pengumuman ini. \n2. Pelamar Kebutuhan Khusus, dialokasikan bagi:  \na. Penyandang Disabilitas adalah pelamar yang memenuhi persyaratan seperti yang \ntercantum dalam pengumuman ini. \nb. Putra/Putri Papua adalah pelamar yang memenuhi persyaratan seperti yang tercantum \ndalam pengumuman ini. \n3. Penyandang Disabilitas dan Putra/Putri Papua dapat melamar pada jenis kebutuhan umum dan \nkebutuhan khusus lainnya. \n4. Formasi kebutuhan khusus Penyandang Disabilitas dialokasikan pada Jabatan Pelaksana \ndengan memperhatikan kriteria pelamar pada butir C.2.a dan deskripsi umum pekerjaan \nsebagaimana dimuat dalam Lampiran 3. \n5. Pelaksanaan seleksi dan nilai ambang batas/passing grade setiap tahapan seleksi sesuai jenis \nkebutuhan yang dilamar.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-ff5dd2b085ecf449df",
+    "agency_id": "bpk",
+    "document_id": "doc-55ce1a4ef625bda8ac",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pendaftaran cpns",
+    "raw_text": "1. UMUM \na. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia, dan taat \nkepada Pancasila, UUD 1945, dan Negara Kesatuan Republik Indonesia. \nb. Usia pelamar berdasarkan tanggal lahir yang tercantum dalam ijazah minimal 18 tahun dan \nmaksimal 35 tahun 0 (nol) bulan 0 (nol) hari pada saat mendaftar di \nhttps://sscasn.bkn.go.id. \nc. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang telah \nmempunyai kekuatan hukum yang tetap karena melakukan tindak pidana dengan pidana \npenjara 2 (dua) tahun atau lebih. \nd. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak dengan \nhormat sebagai Pegawai Negeri Sipil (PNS), Pegawai Pemerintah dengan Perjanjian Kerja \n(PPPK), Prajurit Tentara Nasional Indonesia (TNI), Anggota Kepolisian Negara Republik \nIndonesia \n(Polri), \ndan/atau \npemberhentian \nyang \nsejenis/setara \nbagi \npegawai \nswasta/pegawai Badan Usaha Milik Negara (BUMN)/pegawai Badan Usaha Milik Daerah \n(BUMD). \ne. Tidak berkedudukan sebagai CPNS, PNS, Prajurit TNI, dan Anggota Polri. \nf. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi dalam 3 tahun \nterakhir. \ng. Tidak berstatus sebagai peserta lulus seleksi calon ASN yang sedang dalam proses \npengusulan penetapan nomor induk pegawai. \nh. Tidak berstatus sebagai pelamar yang sedang mengikuti seleksi Pengadaan Pegawai ASN \nlainnya.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 3,
+        "section": "Persyaratan dan pendaftaran",
+        "table_title": null,
+        "raw_text": "1. UMUM \na. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia, dan taat \nkepada Pancasila, UUD 1945, dan Negara Kesatuan Republik Indonesia. \nb. Usia pelamar berdasarkan tanggal lahir yang tercantum dalam ijazah minimal 18 tahun dan \nmaksimal 35 tahun 0 (nol) bulan 0 (nol) hari pada saat mendaftar di \nhttps://sscasn.bkn.go.id. \nc. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang telah \nmempunyai kekuatan hukum yang tetap karena melakukan tindak pidana dengan pidana \npenjara 2 (dua) tahun atau lebih. \nd. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak dengan \nhormat sebagai Pegawai Negeri Sipil (PNS), Pegawai Pemerintah dengan Perjanjian Kerja \n(PPPK), Prajurit Tentara Nasional Indonesia (TNI), Anggota Kepolisian Negara Republik \nIndonesia \n(Polri), \ndan/atau \npemberhentian \nyang \nsejenis/setara \nbagi \npegawai \nswasta/pegawai Badan Usaha Milik Negara (BUMN)/pegawai Badan Usaha Milik Daerah \n(BUMD). \ne. Tidak berkedudukan sebagai CPNS, PNS, Prajurit TNI, dan Anggota Polri. \nf. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi dalam 3 tahun \nterakhir. \ng. Tidak berstatus sebagai peserta lulus seleksi calon ASN yang sedang dalam proses \npengusulan penetapan nomor induk pegawai. \nh. Tidak berstatus sebagai pelamar yang sedang mengikuti seleksi Pengadaan Pegawai ASN \nlainnya.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-cc7d9839554fbb7978",
+    "agency_id": "bpk",
+    "document_id": "doc-55ce1a4ef625bda8ac",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pendaftaran cpns",
+    "raw_text": "i. \nTidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis. \nj. \nMemiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan. \nk. Sehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar. \nl. \nTidak mengonsumsi/menggunakan narkotika, psikotropika, prekursor, dan zat adiktif \nlainnya (NAPZA). \nm. Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia. \nn. Bagi pelamar lulusan perguruan tinggi dalam negeri memiliki ijazah dari perguruan tinggi \ndalam negeri dan/atau program studi yang terakreditasi pada Badan Akreditasi Nasional \nPerguruan Tinggi dan/atau Lembaga Akreditasi Mandiri pada saat kelulusan dengan \nketentuan IPK minimal 3,00 (tiga koma nol nol). \no. Bagi pelamar lulusan perguruan tinggi luar negeri wajib memiliki dokumen yang diakui \noleh kementerian yang menyelenggarakan urusan pemerintahan di bidang pendidikan \ntinggi, sains, dan teknologi dan/atau kementerian yang menyelenggarakan urusan \npemerintahan di bidang agama, yang membuktikan kesetaraan kualifikasi pendidikan \ndengan jenjang pendidikan yang dipersyaratkan pada Jabatan yang dilamar. \np. Deskripsi umum pekerjaan, kriteria pelamar, dan rentang penghasilan per jabatan dimuat \npada Lampiran 3. \n2. KHUSUS \na. Penyandang disabilitas dapat melamar pada pengadaan CPNS dengan ketentuan sebagai \nberikut: \n1) Mampu melakukan aktivitas sehari-hari secara mandiri. \n2) Mampu berkomunikasi secara lisan maupun tertulis dengan baik, benar, dan lancar: \na) Komunikasi lisan mencakup menyampaikan pendapat/buah pikiran, menerima, \ndan mendengarkan pendapat/buah pikiran orang lain. \nb) Komunikasi tertulis mencakup menulis tangan dan mengetik aksara latin. \n3) Mampu mengoperasikan/bekerja menggunakan alat sarana kerja dan komputer \ndengan baik. \n4) Melampirkan surat keterangan dari dokter Rumah Sakit Pemerintah (meliputi \nRSUP, RSUD, atau RS TNI/Polri) yang menerangkan jenis dan derajat \nkedisabilitasannya, sesuai format dalam laman https://rekrutmen-asn.bpk.go.id serta \nwajib diunggah ke https://sscasn.bkn.go.id. \n5) Membuat video yang menggambarkan kemampuan dan aktivitas yang sesuai dengan \nformasi jabatan yang dilamar. Video mencakup aktivitas pada butir 1) s.d. 3) di \natas dan wajib mengunggah tautan video ke https://sscasn.bkn.go.id yang sewaktu-\nwaktu dapat diakses langsung oleh Panitia Pengadaan CASN BPK (Panitia). \n6) File dan video yang diunggah harus dapat terbaca/terlihat dengan jelas/tidak blur dan \nsesuai dengan dokumen/video yang diminta. \nb. Pelamar pada Putra/Putri Papua memenuhi kriteria sebagai berikut: \nPutra/putri Papua dapat melamar pada pengadaan CPNS dengan melampirkan bukti \nsebagai berikut: \n1) Akta kelahiran atau surat keterangan lahir.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 4,
+        "section": "Persyaratan dan pendaftaran",
+        "table_title": null,
+        "raw_text": "i. \nTidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis. \nj. \nMemiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan. \nk. Sehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar. \nl. \nTidak mengonsumsi/menggunakan narkotika, psikotropika, prekursor, dan zat adiktif \nlainnya (NAPZA). \nm. Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia. \nn. Bagi pelamar lulusan perguruan tinggi dalam negeri memiliki ijazah dari perguruan tinggi \ndalam negeri dan/atau program studi yang terakreditasi pada Badan Akreditasi Nasional \nPerguruan Tinggi dan/atau Lembaga Akreditasi Mandiri pada saat kelulusan dengan \nketentuan IPK minimal 3,00 (tiga koma nol nol). \no. Bagi pelamar lulusan perguruan tinggi luar negeri wajib memiliki dokumen yang diakui \noleh kementerian yang menyelenggarakan urusan pemerintahan di bidang pendidikan \ntinggi, sains, dan teknologi dan/atau kementerian yang menyelenggarakan urusan \npemerintahan di bidang agama, yang membuktikan kesetaraan kualifikasi pendidikan \ndengan jenjang pendidikan yang dipersyaratkan pada Jabatan yang dilamar. \np. Deskripsi umum pekerjaan, kriteria pelamar, dan rentang penghasilan per jabatan dimuat \npada Lampiran 3. \n2. KHUSUS \na. Penyandang disabilitas dapat melamar pada pengadaan CPNS dengan ketentuan sebagai \nberikut: \n1) Mampu melakukan aktivitas sehari-hari secara mandiri. \n2) Mampu berkomunikasi secara lisan maupun tertulis dengan baik, benar, dan lancar: \na) Komunikasi lisan mencakup menyampaikan pendapat/buah pikiran, menerima, \ndan mendengarkan pendapat/buah pikiran orang lain. \nb) Komunikasi tertulis mencakup menulis tangan dan mengetik aksara latin. \n3) Mampu mengoperasikan/bekerja menggunakan alat sarana kerja dan komputer \ndengan baik. \n4) Melampirkan surat keterangan dari dokter Rumah Sakit Pemerintah (meliputi \nRSUP, RSUD, atau RS TNI/Polri) yang menerangkan jenis dan derajat \nkedisabilitasannya, sesuai format dalam laman https://rekrutmen-asn.bpk.go.id serta \nwajib diunggah ke https://sscasn.bkn.go.id. \n5) Membuat video yang menggambarkan kemampuan dan aktivitas yang sesuai dengan \nformasi jabatan yang dilamar. Video mencakup aktivitas pada butir 1) s.d. 3) di \natas dan wajib mengunggah tautan video ke https://sscasn.bkn.go.id yang sewaktu-\nwaktu dapat diakses langsung oleh Panitia Pengadaan CASN BPK (Panitia). \n6) File dan video yang diunggah harus dapat terbaca/terlihat dengan jelas/tidak blur dan \nsesuai dengan dokumen/video yang diminta. \nb. Pelamar pada Putra/Putri Papua memenuhi kriteria sebagai berikut: \nPutra/putri Papua dapat melamar pada pengadaan CPNS dengan melampirkan bukti \nsebagai berikut: \n1) Akta kelahiran atau surat keterangan lahir.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-9a3e7a641b709a6afe",
+    "agency_id": "bpk",
+    "document_id": "doc-55ce1a4ef625bda8ac",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pendaftaran cpns",
+    "raw_text": "2) Surat keterangan dari lurah/kepala desa/kepala kampung/kepala suku.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan pendaftaran · Seleksi dan jadwal",
+        "table_title": null,
+        "raw_text": "2) Surat keterangan dari lurah/kepala desa/kepala kampung/kepala suku.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-047397238d5a0a7bd9",
+    "agency_id": "bpkp",
+    "document_id": "doc-ff0446db590d002f39",
+    "position_id": null,
+    "need_type": null,
+    "title": "Ketentuan dan persyaratan pendaftaran",
+    "raw_text": "1. \nPersyaratan Umum \nSetiap Warga Negara Indonesia mempunyai kesempatan yang sama untuk melamar menjadi \nPNS dengan memenuhi persyaratan sebagai berikut: \na. \nUsia paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh lima) tahun \npada saat mendaftar; \nb. \nTidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-ff0446db590d002f39",
+        "file_name": "BPKP.pdf",
+        "page_number": 1,
+        "section": "Alokasi · Persyaratan",
+        "table_title": null,
+        "raw_text": "1. \nPersyaratan Umum \nSetiap Warga Negara Indonesia mempunyai kesempatan yang sama untuk melamar menjadi \nPNS dengan memenuhi persyaratan sebagai berikut: \na. \nUsia paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh lima) tahun \npada saat mendaftar; \nb. \nTidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-75e5acf096f62fce72",
+    "agency_id": "bpkp",
+    "document_id": "doc-ff0446db590d002f39",
+    "position_id": null,
+    "need_type": null,
+    "title": "Ketentuan dan persyaratan pendaftaran",
+    "raw_text": "-2- \n \nsudah mempunyai kekuatan hukum tetap karena melakukan tindak pidana dengan pidana \npenjara 2 (dua) tahun atau lebih; \nc. \nTidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak dengan \nhormat sebagai PNS, PPPK, prajurit Tentara Nasional Indonesia, anggota Kepolisian \nNegara Republik Indonesia, atau diberhentikan tidak dengan hormat sebagai pegawai \nswasta; \nd. \nTidak berkedudukan sebagai CPNS, PNS, prajurit Tentara Nasional Indonesia, atau \nanggota Kepolisian Negara Republik Indonesia; \ne. \nTidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis; \nf. \nMemiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan yang berasal dari \ninstitusi perguruan tinggi dan program studi yang telah terakreditasi pada pangkalan data \nBadan Akreditasi Nasional Perguruan Tinggi (BAN-PT); \ng. \nMemiliki Indeks Prestasi Kumulatif (IPK) paling rendah 3.00 (dari skala 4.00); \nh. \nSehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar; dan \ni. \nBersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia atau negara \nlain yang ditentukan oleh BPKP.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-ff0446db590d002f39",
+        "file_name": "BPKP.pdf",
+        "page_number": 2,
+        "section": "Persyaratan · Pendaftaran dan seleksi",
+        "table_title": null,
+        "raw_text": "-2- \n \nsudah mempunyai kekuatan hukum tetap karena melakukan tindak pidana dengan pidana \npenjara 2 (dua) tahun atau lebih; \nc. \nTidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak dengan \nhormat sebagai PNS, PPPK, prajurit Tentara Nasional Indonesia, anggota Kepolisian \nNegara Republik Indonesia, atau diberhentikan tidak dengan hormat sebagai pegawai \nswasta; \nd. \nTidak berkedudukan sebagai CPNS, PNS, prajurit Tentara Nasional Indonesia, atau \nanggota Kepolisian Negara Republik Indonesia; \ne. \nTidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis; \nf. \nMemiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan yang berasal dari \ninstitusi perguruan tinggi dan program studi yang telah terakreditasi pada pangkalan data \nBadan Akreditasi Nasional Perguruan Tinggi (BAN-PT); \ng. \nMemiliki Indeks Prestasi Kumulatif (IPK) paling rendah 3.00 (dari skala 4.00); \nh. \nSehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar; dan \ni. \nBersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia atau negara \nlain yang ditentukan oleh BPKP.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-d8b9c77308ca2d9e30",
+    "agency_id": "bpkp",
+    "document_id": "doc-ff0446db590d002f39",
+    "position_id": null,
+    "need_type": "disability",
+    "title": "Persyaratan khusus penyandang disabilitas",
+    "raw_text": "Persyaratan Khusus \nKhusus bagi Kebutuhan Penyandang Disabilitas, terdapat beberapa dokumen tambahan yang \nharus diunggah sebagai berikut: \na. \nSurat keterangan dari dokter Rumah Sakit Pemerintah / Puskesmas yang menerangkan \njenis dan derajat kedisabilitasannya; dan \nb. \nMenyampaikan tautan video singkat yang menunjukkan kegiatan sehari-hari pelamar \ndalam menjalankan aktivitas sesuai jabatan yang akan dilamar. Tautan video harus dapat \ndiakses oleh Panitia Seleksi pada saat Seleksi Administrasi.",
+    "condition": "Khusus kebutuhan penyandang disabilitas.",
+    "source_references": [
+      {
+        "document_id": "doc-ff0446db590d002f39",
+        "file_name": "BPKP.pdf",
+        "page_number": 2,
+        "section": "Persyaratan · Pendaftaran dan seleksi",
+        "table_title": null,
+        "raw_text": "Persyaratan Khusus \nKhusus bagi Kebutuhan Penyandang Disabilitas, terdapat beberapa dokumen tambahan yang \nharus diunggah sebagai berikut: \na. \nSurat keterangan dari dokter Rumah Sakit Pemerintah / Puskesmas yang menerangkan \njenis dan derajat kedisabilitasannya; dan \nb. \nMenyampaikan tautan video singkat yang menunjukkan kegiatan sehari-hari pelamar \ndalam menjalankan aktivitas sesuai jabatan yang akan dilamar. Tautan video harus dapat \ndiakses oleh Panitia Seleksi pada saat Seleksi Administrasi.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-30989d828928ec41b2",
+    "agency_id": "bssn",
+    "document_id": "doc-8d877319d74d7dcfac",
+    "position_id": null,
+    "need_type": null,
+    "title": "Kriteria pelamar",
+    "raw_text": "1. Formasi Kebutuhan Umum merupakan Pelamar lulusan Sekolah Menengah \nAtas/Madrasah Aliyah/Sekolah Menengah Kejuruan sederajat yang memenuhi kualifikasi \npendidikan dan persyaratan sebagaimana dalam pengumuman ini; \n2. Formasi Kebutuhan Khusus Penyandang Disabilitas adalah Pelamar yang memiliki \nketerbatasan atau kekurangan (disabilitas) fisik tertentu yang dibuktikan dengan surat \nketerangan dari dokter rumah sakit Pemerintah/Puskesmas yang menerangkan jenis dan \nderajad kedisabilitasnya, dan menyampaikan video singkat yang menunjukkan kegiatan \nsehari – hari pelamar dalam menjalankan aktifitas sesuai jabatan yang akan dilamar.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 2,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "1. Formasi Kebutuhan Umum merupakan Pelamar lulusan Sekolah Menengah \nAtas/Madrasah Aliyah/Sekolah Menengah Kejuruan sederajat yang memenuhi kualifikasi \npendidikan dan persyaratan sebagaimana dalam pengumuman ini; \n2. Formasi Kebutuhan Khusus Penyandang Disabilitas adalah Pelamar yang memiliki \nketerbatasan atau kekurangan (disabilitas) fisik tertentu yang dibuktikan dengan surat \nketerangan dari dokter rumah sakit Pemerintah/Puskesmas yang menerangkan jenis dan \nderajad kedisabilitasnya, dan menyampaikan video singkat yang menunjukkan kegiatan \nsehari – hari pelamar dalam menjalankan aktifitas sesuai jabatan yang akan dilamar.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-063f4cc9299b63703b",
+    "agency_id": "bssn",
+    "document_id": "doc-8d877319d74d7dcfac",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "1. Persyaratan Umum \nSetiap Warga Negara Indonesia (WNI) mempunyai kesempatan yang sama untuk \nmelamar menjadi CPNS dengan memenuhi persyaratan sebagai berikut: \na. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia, \ndan taat kepada Pancasila, UUD 1945, dan Negara Kesatuan Republik \nIndonesia; \nb. Usia paling rendah 18 (delapan belas tahun) tahun dan paling tinggi 35 (tiga puluh \nlima) tahun 0 bulan 0 hari pada saat menyelesaikan pendaftaran online di laman \nhttps://sscasn.bkn.go.id berdasarkan tanggal kelahiran yang tercantum pada \nIjazah yang digunakan sebagai dasar untuk pelamaran; \nc. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan \nyang telah mempunyai kekuatan hukum yang tetap karena melakukan tindak \npidana penjara 2 (dua) tahun atau lebih (dibuktikan dengan Surat Keterangan \nCatatan Kepolisian pada saat dinyatakan lulus pada Pengumuman Kelulusan \nAkhir Seleksi Pengadaan CPNS); \nd. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau \ntidak dengan hormat sebagai Pegawai Negeri Sipil (PNS), Pegawai Pemerintah \ndengan Perjanjian Kerja (PPPK), Prajurit Tentara Nasional Indonesia (TNI), \nanggota Kepolisian Negara Republik Indonesia (POLRI), atau diberhentikan tidak \ndengan hormat sebagai pegawai swasta; \ne. Tidak berkedudukan sebagai calon PNS, PNS, Prajurit TNI, anggota POLRI; \nf. Tidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis; \ng. Memiliki Ijazah dengan kualifikasi pendidikan sesuai dengan persyaratan jabatan \nyang dilamar;",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 2,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "1. Persyaratan Umum \nSetiap Warga Negara Indonesia (WNI) mempunyai kesempatan yang sama untuk \nmelamar menjadi CPNS dengan memenuhi persyaratan sebagai berikut: \na. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia, \ndan taat kepada Pancasila, UUD 1945, dan Negara Kesatuan Republik \nIndonesia; \nb. Usia paling rendah 18 (delapan belas tahun) tahun dan paling tinggi 35 (tiga puluh \nlima) tahun 0 bulan 0 hari pada saat menyelesaikan pendaftaran online di laman \nhttps://sscasn.bkn.go.id berdasarkan tanggal kelahiran yang tercantum pada \nIjazah yang digunakan sebagai dasar untuk pelamaran; \nc. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan \nyang telah mempunyai kekuatan hukum yang tetap karena melakukan tindak \npidana penjara 2 (dua) tahun atau lebih (dibuktikan dengan Surat Keterangan \nCatatan Kepolisian pada saat dinyatakan lulus pada Pengumuman Kelulusan \nAkhir Seleksi Pengadaan CPNS); \nd. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau \ntidak dengan hormat sebagai Pegawai Negeri Sipil (PNS), Pegawai Pemerintah \ndengan Perjanjian Kerja (PPPK), Prajurit Tentara Nasional Indonesia (TNI), \nanggota Kepolisian Negara Republik Indonesia (POLRI), atau diberhentikan tidak \ndengan hormat sebagai pegawai swasta; \ne. Tidak berkedudukan sebagai calon PNS, PNS, Prajurit TNI, anggota POLRI; \nf. Tidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis; \ng. Memiliki Ijazah dengan kualifikasi pendidikan sesuai dengan persyaratan jabatan \nyang dilamar;",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-33f0bf23fcca9c300e",
+    "agency_id": "bssn",
+    "document_id": "doc-8d877319d74d7dcfac",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "3\nh. Memiliki nilai rapor matematika dan bahasa inggris (teori/pengetahuan) masing-\nmasing minimal 80.00 (delapan puluh) dari skala 100,00 (seratus) pada semester \nI s.d semester VI; \ni. Tidak buta warna baik parsial maupun total; \nj. Sehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar; \nk. Tidak mengonsumsi/menggunakan narkotika, psikotropika, prekursor, dan zat \nadiktif lainnya;  \nl. Bersedia ditempatkan di seluruh unit organisasi/satuan kerja di Badan Siber dan \nSandi Negara, di seluruh wilayah Negara Kesatuan Republik Indonesia atau \nNegara lain yang ditentukan oleh Instansi Pemerintah; \nm. Bersedia ditempatkan pada unit kerja dengan pola penugasan piket 24/7, \ntermasuk pada hari libur dan hari besar sesuai kebutuhan organisasi; \nn. Bersedia mengabdi pada BSSN dan tidak mengajukan pindah dengan alasan \npribadi paling singkat selama 5 (lima) tahun sejak diangkat menjadi PNS; \no. Memenuhi seluruh persyaratan yang ditentukan sesuai dengan jabatan yang \ndilamar dan seluruh dokumen unggah serta data yang diberikan adalah benar \nbukan palsu; \np. Pada saat mendaftar, seluruh Pelamar wajib telah memiliki ijazah (Surat \nKeterangan Lulus/Ijazah sementara tidak berlaku). \n2. Persyaratan Formasi Kebutuhan Khusus \na. Penyandang Disabilitas \nPersyaratan penyandang disabilitas harus memenuhi semua dokumen \npersyaratan umum sebagaimana pada angka 1 di atas wajib melengkapi \ndengan: \n1) Pelamar yang memiliki keterbatasan atau kekurangan (disabilitas) fisik \ntertentu yang dibuktikan dengan surat keterangan dari dokter rumah sakit \nPemerintah/Puskesmas \nyang \nmenerangkan \njenis \ndan \nderajad \nkedisabilitasnya; \n2) menyampaikan video singkat yang menunjukkan kegiatan sehari – hari \npelamar dalam menjalankan aktifitas sesuai jabatan yang akan dilamar \n(pelamar \nmengunggah \nvideo \nsingkat \ntersebut \ndi \nyoutube/google \ndrive/dropbox/media penyimpanan lainnya). Pastikan tautan/link video \ntersebut dapat diakses oleh Panitia Seleksi. \n3. Pelamar hanya dapat melamar pada 1 (satu) jenis pengadaan ASN (CPNS/PPPK) \ndalam satu tahun anggaran (2026);",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 3,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "3\nh. Memiliki nilai rapor matematika dan bahasa inggris (teori/pengetahuan) masing-\nmasing minimal 80.00 (delapan puluh) dari skala 100,00 (seratus) pada semester \nI s.d semester VI; \ni. Tidak buta warna baik parsial maupun total; \nj. Sehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar; \nk. Tidak mengonsumsi/menggunakan narkotika, psikotropika, prekursor, dan zat \nadiktif lainnya;  \nl. Bersedia ditempatkan di seluruh unit organisasi/satuan kerja di Badan Siber dan \nSandi Negara, di seluruh wilayah Negara Kesatuan Republik Indonesia atau \nNegara lain yang ditentukan oleh Instansi Pemerintah; \nm. Bersedia ditempatkan pada unit kerja dengan pola penugasan piket 24/7, \ntermasuk pada hari libur dan hari besar sesuai kebutuhan organisasi; \nn. Bersedia mengabdi pada BSSN dan tidak mengajukan pindah dengan alasan \npribadi paling singkat selama 5 (lima) tahun sejak diangkat menjadi PNS; \no. Memenuhi seluruh persyaratan yang ditentukan sesuai dengan jabatan yang \ndilamar dan seluruh dokumen unggah serta data yang diberikan adalah benar \nbukan palsu; \np. Pada saat mendaftar, seluruh Pelamar wajib telah memiliki ijazah (Surat \nKeterangan Lulus/Ijazah sementara tidak berlaku). \n2. Persyaratan Formasi Kebutuhan Khusus \na. Penyandang Disabilitas \nPersyaratan penyandang disabilitas harus memenuhi semua dokumen \npersyaratan umum sebagaimana pada angka 1 di atas wajib melengkapi \ndengan: \n1) Pelamar yang memiliki keterbatasan atau kekurangan (disabilitas) fisik \ntertentu yang dibuktikan dengan surat keterangan dari dokter rumah sakit \nPemerintah/Puskesmas \nyang \nmenerangkan \njenis \ndan \nderajad \nkedisabilitasnya; \n2) menyampaikan video singkat yang menunjukkan kegiatan sehari – hari \npelamar dalam menjalankan aktifitas sesuai jabatan yang akan dilamar \n(pelamar \nmengunggah \nvideo \nsingkat \ntersebut \ndi \nyoutube/google \ndrive/dropbox/media penyimpanan lainnya). Pastikan tautan/link video \ntersebut dapat diakses oleh Panitia Seleksi. \n3. Pelamar hanya dapat melamar pada 1 (satu) jenis pengadaan ASN (CPNS/PPPK) \ndalam satu tahun anggaran (2026);",
+        "bbox": null
+      }
+    ],
+    "structured": {
+      "tenure_or_transfer": [
+        {
+          "years": 5,
+          "raw": "tidak mengajukan pindah dengan alasan pribadi paling singkat selama 5 (lima) tahun"
+        }
+      ]
+    }
+  },
+  {
+    "id": "section-cbff126e2088ce3a00",
+    "agency_id": "bssn",
+    "document_id": "doc-8d877319d74d7dcfac",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "4\n4. Pelamar penyandang disabilitas dapat melamar pada kebutuhan khusus atau \nkebutuhan umum. Pelamar penyandang disabilitas yang memiliki keterbatasan \nsecara fisik bukan keterbatasan karena gangguan fungsi jaringan otak, dengan \nsyarat sebagai berikut: \na. memiliki ijazah yang kualifikasi pendidikannya sesuai dengan persyaratan \njabatan;  \nb. melampirkan dokumen/surat keterangan resmi dari dokter rumah sakit \npemerintah/puskesmas yang menerangkan jenis dan derajat kedisabilitasannya; \nc. \nmenampaikan video singkat yang menunjukkan kegiatan sehari – hari dalam \nmenjalankan aktifitas sesuai jabatan yang dilamar. \n5. Pelamar pada Seleksi Pengadaan Calon Pegawai Negeri Sipil Tahun Anggaran 2026 \ndapat menggunakan nilai Seleksi Kompetensi Dasar (SKD) yang diperoleh dalam \nSeleksi Pengadaan Calon Pegawai Negeri Sipil Tahun Anggaran 2024. Ketentuan \npenggunaan nilai dimaksud diatur berdasarkan Keputusan Pendayagunaan Aparatur \nNegara dan Reformasi Birokrasi Nomor 674 Tahun 2026 Mekanisme Seleksi \nPengadaan Pegawai Negeri Sipil dan Nilai Ambang Batas Seleksi Kompetensi Dasar \nT.A. 2026.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 4,
+        "section": "Kriteria dan persyaratan · Pendaftaran dan dokumen",
+        "table_title": null,
+        "raw_text": "4\n4. Pelamar penyandang disabilitas dapat melamar pada kebutuhan khusus atau \nkebutuhan umum. Pelamar penyandang disabilitas yang memiliki keterbatasan \nsecara fisik bukan keterbatasan karena gangguan fungsi jaringan otak, dengan \nsyarat sebagai berikut: \na. memiliki ijazah yang kualifikasi pendidikannya sesuai dengan persyaratan \njabatan;  \nb. melampirkan dokumen/surat keterangan resmi dari dokter rumah sakit \npemerintah/puskesmas yang menerangkan jenis dan derajat kedisabilitasannya; \nc. \nmenampaikan video singkat yang menunjukkan kegiatan sehari – hari dalam \nmenjalankan aktifitas sesuai jabatan yang dilamar. \n5. Pelamar pada Seleksi Pengadaan Calon Pegawai Negeri Sipil Tahun Anggaran 2026 \ndapat menggunakan nilai Seleksi Kompetensi Dasar (SKD) yang diperoleh dalam \nSeleksi Pengadaan Calon Pegawai Negeri Sipil Tahun Anggaran 2024. Ketentuan \npenggunaan nilai dimaksud diatur berdasarkan Keputusan Pendayagunaan Aparatur \nNegara dan Reformasi Birokrasi Nomor 674 Tahun 2026 Mekanisme Seleksi \nPengadaan Pegawai Negeri Sipil dan Nilai Ambang Batas Seleksi Kompetensi Dasar \nT.A. 2026.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-bf0fe94e288c0c1a15",
+    "agency_id": "kejaksaan",
+    "document_id": "doc-a810026f69436a2ded",
+    "position_id": null,
+    "need_type": null,
+    "title": "Kriteria pelamar berdasarkan jenis formasi",
+    "raw_text": "A. Formasi cum laude \nAdalah pelamar lulusan perguruan tinggi dalam negeri atau luar negeri dengan \njenjang pendidikan paling rendah Sarjana (S-1) atau Diploma Empat (D-IV), yang \nmemperoleh predikat kelulusan “Dengan Pujian”/cum laude. Bagi lulusan perguruan \ntinggi dalam negeri, pelamar harus berasal dari perguruan tinggi dan program studi \nterakreditasi A/Unggul pada saat kelulusan. Bagi lulusan perguruan tinggi luar \nnegeri, pelamar wajib memiliki penyetaraan ijazah dan surat keterangan yang \nmenyatakan bahwa predikat kelulusannya setara dengan “Dengan Pujian”/cum \nlaude dari kementerian yang menyelenggarakan urusan pemerintahan di bidang \npendidikan tinggi. \nB. Formasi Disabilitas \nAdalah pelamar yang mengalami keterbatasan fisik, intelektual, mental, \ndan/atau sensorik dalam jangka waktu lama, yang memenuhi kualifikasi pendidikan, \nkompetensi, dan persyaratan jabatan yang dilamar. Kondisi disabilitas dibuktikan \ndengan surat keterangan dari dokter rumah sakit pemerintah atau Puskesmas yang \nmenerangkan jenis dan derajat kedisabilitasannya, serta video singkat yang \nmenunjukkan aktivitas sehari-hari dalam menjalankan kegiatan yang relevan \ndengan jabatan yang dilamar. \nC. Formasi Putra/Putri Papua \nAdalah pelamar yang merupakan keturunan asli Papua berdasarkan garis \nketurunan ayah dan/atau ibu asli Papua, yang dibuktikan dengan Akta Kelahiran \natau Surat Keterangan Lahir dan Surat Keterangan dari Kepala Desa atau Kepala \nSuku yang menerangkan asal-usul keturunan Papua. \nD. Formasi Umum \nAdalah pelamar Warga Negara Indonesia yang memenuhi persyaratan sesuai \ndengan kualifikasi pendidikan, kompetensi, serta ketentuan jabatan yang dilamar.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 6,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "A. Formasi cum laude \nAdalah pelamar lulusan perguruan tinggi dalam negeri atau luar negeri dengan \njenjang pendidikan paling rendah Sarjana (S-1) atau Diploma Empat (D-IV), yang \nmemperoleh predikat kelulusan “Dengan Pujian”/cum laude. Bagi lulusan perguruan \ntinggi dalam negeri, pelamar harus berasal dari perguruan tinggi dan program studi \nterakreditasi A/Unggul pada saat kelulusan. Bagi lulusan perguruan tinggi luar \nnegeri, pelamar wajib memiliki penyetaraan ijazah dan surat keterangan yang \nmenyatakan bahwa predikat kelulusannya setara dengan “Dengan Pujian”/cum \nlaude dari kementerian yang menyelenggarakan urusan pemerintahan di bidang \npendidikan tinggi. \nB. Formasi Disabilitas \nAdalah pelamar yang mengalami keterbatasan fisik, intelektual, mental, \ndan/atau sensorik dalam jangka waktu lama, yang memenuhi kualifikasi pendidikan, \nkompetensi, dan persyaratan jabatan yang dilamar. Kondisi disabilitas dibuktikan \ndengan surat keterangan dari dokter rumah sakit pemerintah atau Puskesmas yang \nmenerangkan jenis dan derajat kedisabilitasannya, serta video singkat yang \nmenunjukkan aktivitas sehari-hari dalam menjalankan kegiatan yang relevan \ndengan jabatan yang dilamar. \nC. Formasi Putra/Putri Papua \nAdalah pelamar yang merupakan keturunan asli Papua berdasarkan garis \nketurunan ayah dan/atau ibu asli Papua, yang dibuktikan dengan Akta Kelahiran \natau Surat Keterangan Lahir dan Surat Keterangan dari Kepala Desa atau Kepala \nSuku yang menerangkan asal-usul keturunan Papua. \nD. Formasi Umum \nAdalah pelamar Warga Negara Indonesia yang memenuhi persyaratan sesuai \ndengan kualifikasi pendidikan, kompetensi, serta ketentuan jabatan yang dilamar.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-c2e3f74e71794d229a",
+    "agency_id": "kejaksaan",
+    "document_id": "doc-a810026f69436a2ded",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "1. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia dan \ntaat kepada Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun \n1945 dan Negara Kesatuan Republik Indonesia. \n2. Berusia paling rendah 18 (delapan belas) tahun dan paling tinggi sesuai dengan \nbatas usia yang ditetapkan untuk jabatan yang dilamar, dengan perincian sebagai \nberikut: \nJabatan \nBatas Usia Maksimal \nJaksa Ahli Pertama \n24 tahun",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 6,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "1. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia dan \ntaat kepada Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun \n1945 dan Negara Kesatuan Republik Indonesia. \n2. Berusia paling rendah 18 (delapan belas) tahun dan paling tinggi sesuai dengan \nbatas usia yang ditetapkan untuk jabatan yang dilamar, dengan perincian sebagai \nberikut: \nJabatan \nBatas Usia Maksimal \nJaksa Ahli Pertama \n24 tahun",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-6181b8b2e223ad509e",
+    "agency_id": "kejaksaan",
+    "document_id": "doc-a810026f69436a2ded",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "-7- \n \nJabatan \nBatas Usia Maksimal \n- \nSandiman Ahli Pertama \n- \nPranata Komputer Terampil \n- \nDokter Ahli Pertama - Dokter \n(Umum) \n- \nDokter Gigi Ahli Pertama - Dokter \nGigi (Umum) \n- \nApoteker Ahli Pertama \n- \nPerawat Ahli Pertama \n- \nFisikawan Medis Ahli Pertama \n- \nPsikolog Klinis Ahli Pertama \n- \nAsisten Apoteker Terampil \n- \nPerawat Terampil \n- \nPranata Laboratorium Kesehatan \nTerampil \n- \nTerapis Gigi dan Mulut Terampil \n35 tahun \n- \nDokter Ahli Pertama - Dokter \nSpesialis \n- \nDokter Ahli Muda - Dokter \nSubspesialis \n40 tahun \nKeterangan: \n* Usia pelamar dihitung pada saat melakukan pendaftaran melalui portal Sistem \nSeleksi Calon Aparatur Sipil Negara (SSCASN). \n3. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan \nyang sudah mempunyai kekuatan hukum tetap karena melakukan tindak pidana \ndengan pidana penjara 2 (dua) tahun atau lebih. \n4. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak \ndengan hormat sebagai Pegawai Negeri Sipil, Pegawai Pemerintah dengan \nPerjanjian Kerja, prajurit Tentara Nasional Indonesia, anggota Kepolisian Negara \nRepublik Indonesia, atau diberhentikan tidak dengan hormat sebagai pegawai \nswasta. \n5. Tidak berkedudukan sebagai calon PNS, PNS, prajurit Tentara Nasional Indonesia \natau anggota Kepolisian Negara Republik Indonesia. \n6. Tidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis. \n7. Memiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan dengan \nketentuan sebagai berikut: \na. Pelamar merupakan lulusan perguruan tinggi dalam negeri atau perguruan \ntinggi luar negeri dengan Indeks Prestasi Kumulatif (IPK) minimal, sebagai \nberikut: \nJenis Formasi \nIPK Minimal \nFormasi Umum \n3,00 dari skala 4,00 \nFormasi cum laude \n- \n(Status kelulusan adalah cum laude)",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 7,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "-7- \n \nJabatan \nBatas Usia Maksimal \n- \nSandiman Ahli Pertama \n- \nPranata Komputer Terampil \n- \nDokter Ahli Pertama - Dokter \n(Umum) \n- \nDokter Gigi Ahli Pertama - Dokter \nGigi (Umum) \n- \nApoteker Ahli Pertama \n- \nPerawat Ahli Pertama \n- \nFisikawan Medis Ahli Pertama \n- \nPsikolog Klinis Ahli Pertama \n- \nAsisten Apoteker Terampil \n- \nPerawat Terampil \n- \nPranata Laboratorium Kesehatan \nTerampil \n- \nTerapis Gigi dan Mulut Terampil \n35 tahun \n- \nDokter Ahli Pertama - Dokter \nSpesialis \n- \nDokter Ahli Muda - Dokter \nSubspesialis \n40 tahun \nKeterangan: \n* Usia pelamar dihitung pada saat melakukan pendaftaran melalui portal Sistem \nSeleksi Calon Aparatur Sipil Negara (SSCASN). \n3. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan \nyang sudah mempunyai kekuatan hukum tetap karena melakukan tindak pidana \ndengan pidana penjara 2 (dua) tahun atau lebih. \n4. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak \ndengan hormat sebagai Pegawai Negeri Sipil, Pegawai Pemerintah dengan \nPerjanjian Kerja, prajurit Tentara Nasional Indonesia, anggota Kepolisian Negara \nRepublik Indonesia, atau diberhentikan tidak dengan hormat sebagai pegawai \nswasta. \n5. Tidak berkedudukan sebagai calon PNS, PNS, prajurit Tentara Nasional Indonesia \natau anggota Kepolisian Negara Republik Indonesia. \n6. Tidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis. \n7. Memiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan dengan \nketentuan sebagai berikut: \na. Pelamar merupakan lulusan perguruan tinggi dalam negeri atau perguruan \ntinggi luar negeri dengan Indeks Prestasi Kumulatif (IPK) minimal, sebagai \nberikut: \nJenis Formasi \nIPK Minimal \nFormasi Umum \n3,00 dari skala 4,00 \nFormasi cum laude \n- \n(Status kelulusan adalah cum laude)",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-5c3dfc8e912c93eb88",
+    "agency_id": "kejaksaan",
+    "document_id": "doc-a810026f69436a2ded",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "-8- \n \nJenis Formasi \nIPK Minimal \nFormasi Disabilitas \n2,75 dari skala 4,00 \nFormasi Putra/Putri Papua \n2,75 dari skala 4,00 \nb. Pelamar lulusan perguruan tinggi dalam negeri memiliki Ijazah asli dari \nperguruan tinggi dan program studi yang terakreditasi pada Badan Akreditasi \nNasional Perguruan Tinggi/Pusat Pendidikan Tenaga Kesehatan/Lembaga \nAkreditasi Mandiri Pendidikan Tinggi Kesehatan pada saat kelulusan dengan \nketentuan sebagai berikut: \nJenis Formasi \nAkreditasi Perguruan Tinggi dan \nProgram Studi \nFormasi Umum \nMinimal B/Sangat Baik \nFormasi cum laude \nA/Unggul \nFormasi Disabilitas \nMinimal B/Sangat Baik \nFormasi Putra/Putri Papua \nTerakreditasi \nc. \nPelamar lulusan perguruan tinggi luar negeri wajib memiliki: \n- \nIjazah asli dan Surat Keputusan Penyetaraan Ijazah yang diterbitkan oleh \nkementerian yang menyelenggarakan urusan pemerintahan di bidang \npendidikan tinggi. \n- \nTranskrip nilai asli dan hasil konversi nilai Indeks Prestasi Kumulatif (IPK) \nke skala 4,00 yang diterbitkan oleh kementerian yang menyelenggarakan \nurusan pemerintahan di bidang pendidikan tinggi, apabila perguruan tinggi \nasal menggunakan sistem penilaian selain skala 4,00. Hasil konversi \ntersebut dapat tercantum dalam Surat Keputusan Penyetaraan Ijazah atau \nditerbitkan melalui Surat Keputusan Hasil Penilaian Konversi Nilai IPK \nsecara terpisah. \n- \nKhusus bagi pelamar formasi Putra/Putri Lulusan Terbaik Berpredikat \n\"Dengan Pujian\"/cum laude, wajib memiliki surat keterangan yang \nmenyatakan bahwa predikat kelulusannya setara dengan \"Dengan \nPujian\"/cum \nlaude \nyang \nditerbitkan \noleh \nkementerian \nyang \nmenyelenggarakan urusan pemerintahan di bidang pendidikan tinggi. \nd. Dalam hal pelamar memiliki lebih dari satu ijazah dengan jenjang pendidikan \nyang berbeda, pelamar wajib menggunakan ijazah dan transkrip nilai yang \nsesuai dengan jenjang dan kualifikasi pendidikan yang dipersyaratkan pada \njabatan yang dilamar. Ijazah dengan jenjang pendidikan yang lebih tinggi tidak \ndapat digunakan sebagai pengganti ijazah yang dipersyaratkan. \n8. Sehat jasmani dan rohani serta memiliki postur tubuh dan kondisi fisik dengan \nketentuan sebagai berikut:",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 8,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "-8- \n \nJenis Formasi \nIPK Minimal \nFormasi Disabilitas \n2,75 dari skala 4,00 \nFormasi Putra/Putri Papua \n2,75 dari skala 4,00 \nb. Pelamar lulusan perguruan tinggi dalam negeri memiliki Ijazah asli dari \nperguruan tinggi dan program studi yang terakreditasi pada Badan Akreditasi \nNasional Perguruan Tinggi/Pusat Pendidikan Tenaga Kesehatan/Lembaga \nAkreditasi Mandiri Pendidikan Tinggi Kesehatan pada saat kelulusan dengan \nketentuan sebagai berikut: \nJenis Formasi \nAkreditasi Perguruan Tinggi dan \nProgram Studi \nFormasi Umum \nMinimal B/Sangat Baik \nFormasi cum laude \nA/Unggul \nFormasi Disabilitas \nMinimal B/Sangat Baik \nFormasi Putra/Putri Papua \nTerakreditasi \nc. \nPelamar lulusan perguruan tinggi luar negeri wajib memiliki: \n- \nIjazah asli dan Surat Keputusan Penyetaraan Ijazah yang diterbitkan oleh \nkementerian yang menyelenggarakan urusan pemerintahan di bidang \npendidikan tinggi. \n- \nTranskrip nilai asli dan hasil konversi nilai Indeks Prestasi Kumulatif (IPK) \nke skala 4,00 yang diterbitkan oleh kementerian yang menyelenggarakan \nurusan pemerintahan di bidang pendidikan tinggi, apabila perguruan tinggi \nasal menggunakan sistem penilaian selain skala 4,00. Hasil konversi \ntersebut dapat tercantum dalam Surat Keputusan Penyetaraan Ijazah atau \nditerbitkan melalui Surat Keputusan Hasil Penilaian Konversi Nilai IPK \nsecara terpisah. \n- \nKhusus bagi pelamar formasi Putra/Putri Lulusan Terbaik Berpredikat \n\"Dengan Pujian\"/cum laude, wajib memiliki surat keterangan yang \nmenyatakan bahwa predikat kelulusannya setara dengan \"Dengan \nPujian\"/cum \nlaude \nyang \nditerbitkan \noleh \nkementerian \nyang \nmenyelenggarakan urusan pemerintahan di bidang pendidikan tinggi. \nd. Dalam hal pelamar memiliki lebih dari satu ijazah dengan jenjang pendidikan \nyang berbeda, pelamar wajib menggunakan ijazah dan transkrip nilai yang \nsesuai dengan jenjang dan kualifikasi pendidikan yang dipersyaratkan pada \njabatan yang dilamar. Ijazah dengan jenjang pendidikan yang lebih tinggi tidak \ndapat digunakan sebagai pengganti ijazah yang dipersyaratkan. \n8. Sehat jasmani dan rohani serta memiliki postur tubuh dan kondisi fisik dengan \nketentuan sebagai berikut:",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-05a748bef4cbae9bf7",
+    "agency_id": "kejaksaan",
+    "document_id": "doc-a810026f69436a2ded",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "-9- \n \na. Body Mass Index (BMI) \nJenis Formasi \nJabatan \nBMI \n- \nFormasi Umum \n- \nFormasi cum laude \n- \nFormasi Putra/Putri \nPapua \nJaksa Ahli Pertama \n18,5 sampai \ndengan 25 \n- \nSandiman Ahli Pertama \n- \nPranata Komputer Terampil \n- \nSeluruh jabatan tenaga \nkesehatan \n18,5 sampai \ndengan 28 \nFormasi Disabilitas \nSeluruh jabatan \n- \nb. Tinggi Badan \nJenis Formasi \nTinggi Badan Putra \nminimal \nTinggi Badan Putri \nminimal \n- \nFormasi Umum \n- \nFormasi cum laude \n- \nFormasi Putra/Putri Papua \n160 cm \n155 cm \nFormasi Disabilitas \n- \n- \nc. \nKondisi Fisik \nJenis Formasi \nPutra \nPutri \n- \nFormasi Umum \n- \nFormasi cum laude \n- \nFormasi Putra/Putri \nPapua \n- \nTidak buta warna \n(parsial maupun \ntotal). \n- \nTidak cacat fisik. \n- \nTidak cacat mental. \n- \nTidak bertato. \n- \nTidak bertindik. \n- \nTidak buta warna \n(parsial maupun \ntotal). \n- \nTidak cacat fisik. \n- \nTidak cacat mental. \n- \nTidak bertato. \nFormasi Disabilitas \n- \nTidak bertato. \n- \nTidak bertindik. \n- \nMemiliki kebutuhan \nkhusus/keterbatasan \nfisik derajat 1* atau \nderajat 2*. \n- \nTidak bertato. \n- \nMemiliki kebutuhan \nkhusus/keterbatasan \nfisik derajat 1* atau \nderajat 2*. \nKeterangan: \n*Derajat 1: Mampu melaksanakan aktivitas atau mempertahankan sikap \ndengan kesulitan (tanpa alat bantu). \n*Derajat 2: Mampu melaksanakan kegiatan atau mempertahankan sikap \ndengan bantuan alat bantu. \n9. Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia atau \nnegara lain yang ditentukan oleh Kejaksaan Republik Indonesia. \n10. Bersedia mengabdi di Kejaksaan Republik Indonesia dan tidak akan mengajukan \npindah antarsatuan kerja di lingkungan Kejaksaan Republik Indonesia maupun \npindah instansi dengan alasan pribadi paling singkat selama 5 (lima) tahun sejak \ndiangkat sebagai CPNS. \n11. Tidak terlibat dalam organisasi terlarang dan/atau organisasi kemasyarakatan yang \ndicabut status badan hukumnya.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 9,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "-9- \n \na. Body Mass Index (BMI) \nJenis Formasi \nJabatan \nBMI \n- \nFormasi Umum \n- \nFormasi cum laude \n- \nFormasi Putra/Putri \nPapua \nJaksa Ahli Pertama \n18,5 sampai \ndengan 25 \n- \nSandiman Ahli Pertama \n- \nPranata Komputer Terampil \n- \nSeluruh jabatan tenaga \nkesehatan \n18,5 sampai \ndengan 28 \nFormasi Disabilitas \nSeluruh jabatan \n- \nb. Tinggi Badan \nJenis Formasi \nTinggi Badan Putra \nminimal \nTinggi Badan Putri \nminimal \n- \nFormasi Umum \n- \nFormasi cum laude \n- \nFormasi Putra/Putri Papua \n160 cm \n155 cm \nFormasi Disabilitas \n- \n- \nc. \nKondisi Fisik \nJenis Formasi \nPutra \nPutri \n- \nFormasi Umum \n- \nFormasi cum laude \n- \nFormasi Putra/Putri \nPapua \n- \nTidak buta warna \n(parsial maupun \ntotal). \n- \nTidak cacat fisik. \n- \nTidak cacat mental. \n- \nTidak bertato. \n- \nTidak bertindik. \n- \nTidak buta warna \n(parsial maupun \ntotal). \n- \nTidak cacat fisik. \n- \nTidak cacat mental. \n- \nTidak bertato. \nFormasi Disabilitas \n- \nTidak bertato. \n- \nTidak bertindik. \n- \nMemiliki kebutuhan \nkhusus/keterbatasan \nfisik derajat 1* atau \nderajat 2*. \n- \nTidak bertato. \n- \nMemiliki kebutuhan \nkhusus/keterbatasan \nfisik derajat 1* atau \nderajat 2*. \nKeterangan: \n*Derajat 1: Mampu melaksanakan aktivitas atau mempertahankan sikap \ndengan kesulitan (tanpa alat bantu). \n*Derajat 2: Mampu melaksanakan kegiatan atau mempertahankan sikap \ndengan bantuan alat bantu. \n9. Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik Indonesia atau \nnegara lain yang ditentukan oleh Kejaksaan Republik Indonesia. \n10. Bersedia mengabdi di Kejaksaan Republik Indonesia dan tidak akan mengajukan \npindah antarsatuan kerja di lingkungan Kejaksaan Republik Indonesia maupun \npindah instansi dengan alasan pribadi paling singkat selama 5 (lima) tahun sejak \ndiangkat sebagai CPNS. \n11. Tidak terlibat dalam organisasi terlarang dan/atau organisasi kemasyarakatan yang \ndicabut status badan hukumnya.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-974ec93e61415b1cc4",
+    "agency_id": "kejaksaan",
+    "document_id": "doc-a810026f69436a2ded",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "-10- \n \n12. Tidak memiliki catatan kriminal berdasarkan keterangan yang diterbitkan oleh \nKepolisian Negara Republik Indonesia sesuai dengan ketentuan peraturan \nperundang-undangan. \n13. Tidak mengonsumsi/menggunakan narkotika, psikotropika, prekursor, dan zat \nadiktif lainnya. \n14. Memiliki kemampuan berbahasa Inggris yang dibuktikan dengan sertifikat hasil tes \nkemampuan bahasa Inggris dengan nilai paling rendah sesuai dengan jenis formasi \ndan jenjang pendidikan dengan ketentuan sebagai berikut: \nJenis Formasi \nJenjang \nPendidikan \nJenis Tes Bahasa Inggris \nTOEFL \niBT \nTOEFL PBT \n(Prediction) \nTOEFL \nCBT \nIELTS TOEIC \n- \nFormasi Umum \n- \nFormasi cum laude \n- \nFormasi Disabilitas \n- \nFormasi Putra/Putri \nPapua \nS-1/D-IV/ \nS-2/Profesi \n45 \n450 \n131 \n5.0 \n440 \nD-III \n32 \n400 \n97 \n4.5 \n350 \n15. Bagi pelamar jabatan Jaksa Ahli Pertama, belum pernah menikah dan bersedia \nuntuk tidak menikah sampai dengan diangkat menjadi Pegawai Negeri Sipil. \n16. Pelamar pada kebutuhan khusus penyandang disabilitas wajib merupakan \npenyandang disabilitas yang dibuktikan dengan: \na. Surat keterangan dari dokter pada rumah sakit pemerintah atau pusat \nkesehatan masyarakat yang menerangkan jenis dan derajat kedisabilitasan. \nb. Video singkat yang menunjukkan kegiatan sehari-hari pelamar dalam \nmelakukan aktivitas yang relevan dengan jabatan yang dilamar. \n17. Pelamar pada kebutuhan khusus Putra/Putri Papua wajib memenuhi persyaratan \nketurunan Papua berdasarkan garis keturunan ayah dan/atau ibu asli Papua, yang \ndibuktikan dengan: \na. Akta kelahiran atau surat keterangan lahir. \nb. Surat keterangan dari Kepala Desa atau Kepala Suku. \n18. Bagi pelamar jabatan tenaga kesehatan, wajib memiliki Surat Tanda Registrasi \n(STR) yang masih berlaku (bukan STR internsip). \n19. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi dalam 3 \ntahun terakhir. \n20. Tidak berstatus sebagai pelamar yang sedang mengikuti seleksi Pengadaan \nPegawai ASN lainnya. \n21. Tidak berstatus sebagai pelamar lulus seleksi calon Pegawai ASN yang sedang \ndalam proses pengusulan penetapan Nomor Induk Pegawai (NIP).",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 10,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "-10- \n \n12. Tidak memiliki catatan kriminal berdasarkan keterangan yang diterbitkan oleh \nKepolisian Negara Republik Indonesia sesuai dengan ketentuan peraturan \nperundang-undangan. \n13. Tidak mengonsumsi/menggunakan narkotika, psikotropika, prekursor, dan zat \nadiktif lainnya. \n14. Memiliki kemampuan berbahasa Inggris yang dibuktikan dengan sertifikat hasil tes \nkemampuan bahasa Inggris dengan nilai paling rendah sesuai dengan jenis formasi \ndan jenjang pendidikan dengan ketentuan sebagai berikut: \nJenis Formasi \nJenjang \nPendidikan \nJenis Tes Bahasa Inggris \nTOEFL \niBT \nTOEFL PBT \n(Prediction) \nTOEFL \nCBT \nIELTS TOEIC \n- \nFormasi Umum \n- \nFormasi cum laude \n- \nFormasi Disabilitas \n- \nFormasi Putra/Putri \nPapua \nS-1/D-IV/ \nS-2/Profesi \n45 \n450 \n131 \n5.0 \n440 \nD-III \n32 \n400 \n97 \n4.5 \n350 \n15. Bagi pelamar jabatan Jaksa Ahli Pertama, belum pernah menikah dan bersedia \nuntuk tidak menikah sampai dengan diangkat menjadi Pegawai Negeri Sipil. \n16. Pelamar pada kebutuhan khusus penyandang disabilitas wajib merupakan \npenyandang disabilitas yang dibuktikan dengan: \na. Surat keterangan dari dokter pada rumah sakit pemerintah atau pusat \nkesehatan masyarakat yang menerangkan jenis dan derajat kedisabilitasan. \nb. Video singkat yang menunjukkan kegiatan sehari-hari pelamar dalam \nmelakukan aktivitas yang relevan dengan jabatan yang dilamar. \n17. Pelamar pada kebutuhan khusus Putra/Putri Papua wajib memenuhi persyaratan \nketurunan Papua berdasarkan garis keturunan ayah dan/atau ibu asli Papua, yang \ndibuktikan dengan: \na. Akta kelahiran atau surat keterangan lahir. \nb. Surat keterangan dari Kepala Desa atau Kepala Suku. \n18. Bagi pelamar jabatan tenaga kesehatan, wajib memiliki Surat Tanda Registrasi \n(STR) yang masih berlaku (bukan STR internsip). \n19. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi dalam 3 \ntahun terakhir. \n20. Tidak berstatus sebagai pelamar yang sedang mengikuti seleksi Pengadaan \nPegawai ASN lainnya. \n21. Tidak berstatus sebagai pelamar lulus seleksi calon Pegawai ASN yang sedang \ndalam proses pengusulan penetapan Nomor Induk Pegawai (NIP).",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-06a08f6c74fa9ff938",
+    "agency_id": "kemenham",
+    "document_id": "doc-ef40b6a9734876ca9a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Kriteria pelamar",
+    "raw_text": "1. Kebutuhan umum adalah pelamar lulusan perguruan tinggi dan lulusan Sekolah \nLanjutan Tingkat Atas (SLTA) sederajat yang memenuhi kualifikasi pendidikan dan \npersyaratan sebagaimana tercantum dalam pengumuman ini; \n2. Kebutuhan khusus penyandang disabilitas adalah pelamar penyandang disabilitas \nyang \ndibuktikan \ndengan \nsurat \nketerangan \ndari \ndokter \nrumah \nsakit \npemerintah/Puskesmas yang menerangkan jenis dan derajat kedisabilitasan, serta \nvideo singkat yang menunjukkan kegiatan sehari-hari dalam menjalankan aktivitas \nsesuai jabatan yang dilamar. Pelamar penyandang disabilitas juga dapat melamar \npada kebutuhan umum atau kebutuhan khusus lainnya sesuai dengan kualifikasi \npendidikannya, dengan menyatakan statusnya sebagai penyandang disabilitas pada \nSSCASN serta melampirkan surat keterangan dokter dan video singkat tersebut;",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 2,
+        "section": "Unit dan wilayah · Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "1. Kebutuhan umum adalah pelamar lulusan perguruan tinggi dan lulusan Sekolah \nLanjutan Tingkat Atas (SLTA) sederajat yang memenuhi kualifikasi pendidikan dan \npersyaratan sebagaimana tercantum dalam pengumuman ini; \n2. Kebutuhan khusus penyandang disabilitas adalah pelamar penyandang disabilitas \nyang \ndibuktikan \ndengan \nsurat \nketerangan \ndari \ndokter \nrumah \nsakit \npemerintah/Puskesmas yang menerangkan jenis dan derajat kedisabilitasan, serta \nvideo singkat yang menunjukkan kegiatan sehari-hari dalam menjalankan aktivitas \nsesuai jabatan yang dilamar. Pelamar penyandang disabilitas juga dapat melamar \npada kebutuhan umum atau kebutuhan khusus lainnya sesuai dengan kualifikasi \npendidikannya, dengan menyatakan statusnya sebagai penyandang disabilitas pada \nSSCASN serta melampirkan surat keterangan dokter dan video singkat tersebut;",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-2f52e8f7a8eea101a4",
+    "agency_id": "kemenham",
+    "document_id": "doc-ef40b6a9734876ca9a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Kriteria pelamar",
+    "raw_text": "3. Kebutuhan khusus putra/putri lulusan terbaik berpredikat \"dengan pujian\" (cum laude) \nadalah pelamar dengan jenjang pendidikan paling rendah sarjana/diploma empat \nyang lulus dengan predikat \"dengan pujian\" (cum laude) dari perguruan tinggi dalam \nnegeri terakreditasi A/unggul dan program studi terakreditasi A/unggul pada saat \nkelulusan, yang dibuktikan dengan tanggal kelulusan pada ijazah, atau pelamar \nlulusan perguruan tinggi luar negeri yang melampirkan dokumen penyetaraan ijazah \ndan dokumen yang menyatakan bahwa predikat kelulusannya setara dengan \"dengan \npujian\" (cum laude). Kebutuhan ini hanya tersedia pada jabatan dengan kualifikasi \npendidikan paling rendah sarjana/diploma empat sebagaimana tercantum dalam \nLampiran I; \n4. Kebutuhan khusus putra/putri Papua adalah pelamar putra/putri Papua yang \ndibuktikan dengan akta kelahiran atau surat keterangan lahir, dan surat keterangan \ndari kepala desa/kepala suku; \n5. Pelamar memilih jenis kebutuhan (umum atau khusus), jabatan, dan unit kerja \npenempatan pada SSCASN.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 3,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "3. Kebutuhan khusus putra/putri lulusan terbaik berpredikat \"dengan pujian\" (cum laude) \nadalah pelamar dengan jenjang pendidikan paling rendah sarjana/diploma empat \nyang lulus dengan predikat \"dengan pujian\" (cum laude) dari perguruan tinggi dalam \nnegeri terakreditasi A/unggul dan program studi terakreditasi A/unggul pada saat \nkelulusan, yang dibuktikan dengan tanggal kelulusan pada ijazah, atau pelamar \nlulusan perguruan tinggi luar negeri yang melampirkan dokumen penyetaraan ijazah \ndan dokumen yang menyatakan bahwa predikat kelulusannya setara dengan \"dengan \npujian\" (cum laude). Kebutuhan ini hanya tersedia pada jabatan dengan kualifikasi \npendidikan paling rendah sarjana/diploma empat sebagaimana tercantum dalam \nLampiran I; \n4. Kebutuhan khusus putra/putri Papua adalah pelamar putra/putri Papua yang \ndibuktikan dengan akta kelahiran atau surat keterangan lahir, dan surat keterangan \ndari kepala desa/kepala suku; \n5. Pelamar memilih jenis kebutuhan (umum atau khusus), jabatan, dan unit kerja \npenempatan pada SSCASN.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-d64b21899acadb4ad1",
+    "agency_id": "kemenham",
+    "document_id": "doc-ef40b6a9734876ca9a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan",
+    "raw_text": "1. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia dan \ntaat kepada Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun \n1945, dan Negara Kesatuan Republik Indonesia; \n2. Usia paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh lima) \ntahun \npada \nsaat \nmelakukan \npendaftaran \ndalam \nlaman \nhttps://daftar-\nsscasn.bkn.go.id; \n3. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang \ntelah memiliki kekuatan hukum tetap karena melakukan tindak pidana dengan pidana \npenjara 2 (dua) tahun atau lebih; \n4. Tidak berkedudukan sebagai Calon PNS, PNS, Prajurit Tentara Nasional Indonesia, \natau Anggota Kepolisian Negara Republik Indonesia; \n5. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak \ndengan hormat sebagai PNS, PPPK, prajurit Tentara Nasional Indonesia, anggota \nKepolisian Negara Republik Indonesia, atau diberhentikan tidak dengan hormat \nsebagai pegawai swasta; \n6. Tidak menjadi Anggota atau Pengurus Partai Politik atau terlibat politik praktis; \n7. Memiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan yang dilamar, \ndibuktikan dengan Ijazah asli yang diunggah pada saat pengisian DRH setelah \npelamar dinyatakan lulus pada pengumuman kelulusan akhir;  \n8. Sehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar, dibuktikan \ndengan surat keterangan sehat dari dokter unit pelayanan kesehatan pemerintah atau \nrumah sakit TNI/Polri yang diunggah pada saat pengisian DRH setelah pelamar \ndinyatakan lulus pada pengumuman kelulusan akhir; \n9. Bersedia ditempatkan pada Unit Kerja Kementerian Hak Asasi Manusia di seluruh \nwilayah Negara Kesatuan Republik Indonesia  \n10. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi dalam 3 (tiga) \ntahun terakhir; \n11. Tidak berstatus sebagai pelamar yang sedang mengikuti seleksi pengadaan pegawai \nASN lainnya dan/atau peserta lulus seleksi calon ASN yang sedang dalam proses \npengusulan penetapan nomor induk pegawai; \n12. Tidak memiliki ketergantungan terhadap narkotika, psikotropika, dan zat adiktif \nlainnya, dibuktikan dengan surat keterangan bebas narkoba/NAPZA dari unit",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 3,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "1. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia dan \ntaat kepada Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun \n1945, dan Negara Kesatuan Republik Indonesia; \n2. Usia paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh lima) \ntahun \npada \nsaat \nmelakukan \npendaftaran \ndalam \nlaman \nhttps://daftar-\nsscasn.bkn.go.id; \n3. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang \ntelah memiliki kekuatan hukum tetap karena melakukan tindak pidana dengan pidana \npenjara 2 (dua) tahun atau lebih; \n4. Tidak berkedudukan sebagai Calon PNS, PNS, Prajurit Tentara Nasional Indonesia, \natau Anggota Kepolisian Negara Republik Indonesia; \n5. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak \ndengan hormat sebagai PNS, PPPK, prajurit Tentara Nasional Indonesia, anggota \nKepolisian Negara Republik Indonesia, atau diberhentikan tidak dengan hormat \nsebagai pegawai swasta; \n6. Tidak menjadi Anggota atau Pengurus Partai Politik atau terlibat politik praktis; \n7. Memiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan yang dilamar, \ndibuktikan dengan Ijazah asli yang diunggah pada saat pengisian DRH setelah \npelamar dinyatakan lulus pada pengumuman kelulusan akhir;  \n8. Sehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar, dibuktikan \ndengan surat keterangan sehat dari dokter unit pelayanan kesehatan pemerintah atau \nrumah sakit TNI/Polri yang diunggah pada saat pengisian DRH setelah pelamar \ndinyatakan lulus pada pengumuman kelulusan akhir; \n9. Bersedia ditempatkan pada Unit Kerja Kementerian Hak Asasi Manusia di seluruh \nwilayah Negara Kesatuan Republik Indonesia  \n10. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi dalam 3 (tiga) \ntahun terakhir; \n11. Tidak berstatus sebagai pelamar yang sedang mengikuti seleksi pengadaan pegawai \nASN lainnya dan/atau peserta lulus seleksi calon ASN yang sedang dalam proses \npengusulan penetapan nomor induk pegawai; \n12. Tidak memiliki ketergantungan terhadap narkotika, psikotropika, dan zat adiktif \nlainnya, dibuktikan dengan surat keterangan bebas narkoba/NAPZA dari unit",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-a946cfff931778da35",
+    "agency_id": "kemenham",
+    "document_id": "doc-ef40b6a9734876ca9a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan",
+    "raw_text": "pelayanan kesehatan pemerintah, rumah sakit TNI/Polri, atau badan/lembaga yang \nberwenang melakukan pengujian narkoba, yang diunggah pada saat pengisian DRH \nsetelah pelamar dinyatakan lulus pada pengumuman kelulusan akhir; \n13. Tidak terlibat dalam organisasi terlarang dan/atau organisasi kemasyarakatan yang \ndicabut status badan hukumnya; \n14. Pelamar merupakan lulusan: \na. Kebutuhan Jabatan Widyaiswara Ahli Pertama: \n1) Lulusan Perguruan Tinggi Dalam Negeri dengan kualifikasi pendidikan \nMagister S-2 dari Perguruan Tinggi dan/atau Program Studi yang \nterakreditasi dalam Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) \ndan/atau Lembaga Akreditasi Mandiri (LAM) pada saat kelulusan dibuktikan \ndengan tanggal kelulusan yang tertulis pada ijazah dengan Indeks Prestasi \nKumulatif (IPK) minimal 2,75 (dua koma tujuh lima); \n2) Lulusan Perguruan Tinggi Luar Negeri dengan kualifikasi pendidikan Magister \nS-2 dengan ijazah dan transkrip nilai yang telah disetarakan oleh Kementerian \nyang menyelenggarakan urusan pemerintahan di bidang pendidikan tinggi, \nsains, dan teknologi dan/atau di bidang agama dengan Indeks Prestasi \nKumulatif (IPK) minimal 2,75 (dua koma tujuh lima). \nb. Kebutuhan Jabatan Analis Hak Asasi Manusia Ahli Pertama, Auditor Ahli \nPertama, Analis Kebijakan Ahli Pertama, Pranata Hubungan Masyarakat Ahli \nPertama, Pranata Komputer Ahli Pertama, dan Pengelola Pengadaan \nBarang/Jasa Ahli Pertama: \n1) Lulusan Perguruan Tinggi Dalam Negeri dengan kualifikasi pendidikan \nSarjana S-1 atau Diploma IV (D-IV) sesuai program studi yang dipersyaratkan \npada Lampiran I dari Perguruan Tinggi dan/atau Program Studi yang \nterakreditasi dalam Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) \ndan/atau Lembaga Akreditasi Mandiri (LAM) pada saat kelulusan dibuktikan \ndengan tanggal kelulusan yang tertulis pada ijazah dengan Indeks Prestasi \nKumulatif (IPK) minimal 2,75 (dua koma tujuh lima); \n2) Lulusan Perguruan Tinggi Luar Negeri dengan kualifikasi pendidikan Sarjana \nS-1 atau Diploma IV (D-IV) sesuai program studi yang dipersyaratkan pada \nLampiran I dengan ijazah dan transkrip nilai yang telah disetarakan oleh \nKementerian yang menyelenggarakan urusan pemerintahan di bidang \npendidikan tinggi, sains, dan teknologi dan/atau di bidang agama dengan \nIndeks Prestasi Kumulatif (IPK) minimal 2,75 (dua koma tujuh lima). \nc. Kebutuhan Jabatan Pengadministrasi Perkantoran: \n1) Lulusan SLTA Sederajat yang berasal dari Sekolah Dalam Negeri yang \nterdaftar di Kementerian yang menyelenggarakan urusan pemerintahan di \nbidang pendidikan dasar dan menengah dan/atau terdaftar di Kementerian \nyang menyelenggarakan urusan pemerintahan di bidang agama; \n2) Lulusan SLTA sederajat dari sekolah luar negeri dengan ijazah dan transkrip \nnilai yang telah disetarakan oleh kementerian yang menyelenggarakan \nurusan pemerintahan di bidang pendidikan dasar dan menengah.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 4,
+        "section": "Kriteria dan persyaratan · Pendaftaran, tahapan, dan dokumen",
+        "table_title": null,
+        "raw_text": "pelayanan kesehatan pemerintah, rumah sakit TNI/Polri, atau badan/lembaga yang \nberwenang melakukan pengujian narkoba, yang diunggah pada saat pengisian DRH \nsetelah pelamar dinyatakan lulus pada pengumuman kelulusan akhir; \n13. Tidak terlibat dalam organisasi terlarang dan/atau organisasi kemasyarakatan yang \ndicabut status badan hukumnya; \n14. Pelamar merupakan lulusan: \na. Kebutuhan Jabatan Widyaiswara Ahli Pertama: \n1) Lulusan Perguruan Tinggi Dalam Negeri dengan kualifikasi pendidikan \nMagister S-2 dari Perguruan Tinggi dan/atau Program Studi yang \nterakreditasi dalam Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) \ndan/atau Lembaga Akreditasi Mandiri (LAM) pada saat kelulusan dibuktikan \ndengan tanggal kelulusan yang tertulis pada ijazah dengan Indeks Prestasi \nKumulatif (IPK) minimal 2,75 (dua koma tujuh lima); \n2) Lulusan Perguruan Tinggi Luar Negeri dengan kualifikasi pendidikan Magister \nS-2 dengan ijazah dan transkrip nilai yang telah disetarakan oleh Kementerian \nyang menyelenggarakan urusan pemerintahan di bidang pendidikan tinggi, \nsains, dan teknologi dan/atau di bidang agama dengan Indeks Prestasi \nKumulatif (IPK) minimal 2,75 (dua koma tujuh lima). \nb. Kebutuhan Jabatan Analis Hak Asasi Manusia Ahli Pertama, Auditor Ahli \nPertama, Analis Kebijakan Ahli Pertama, Pranata Hubungan Masyarakat Ahli \nPertama, Pranata Komputer Ahli Pertama, dan Pengelola Pengadaan \nBarang/Jasa Ahli Pertama: \n1) Lulusan Perguruan Tinggi Dalam Negeri dengan kualifikasi pendidikan \nSarjana S-1 atau Diploma IV (D-IV) sesuai program studi yang dipersyaratkan \npada Lampiran I dari Perguruan Tinggi dan/atau Program Studi yang \nterakreditasi dalam Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) \ndan/atau Lembaga Akreditasi Mandiri (LAM) pada saat kelulusan dibuktikan \ndengan tanggal kelulusan yang tertulis pada ijazah dengan Indeks Prestasi \nKumulatif (IPK) minimal 2,75 (dua koma tujuh lima); \n2) Lulusan Perguruan Tinggi Luar Negeri dengan kualifikasi pendidikan Sarjana \nS-1 atau Diploma IV (D-IV) sesuai program studi yang dipersyaratkan pada \nLampiran I dengan ijazah dan transkrip nilai yang telah disetarakan oleh \nKementerian yang menyelenggarakan urusan pemerintahan di bidang \npendidikan tinggi, sains, dan teknologi dan/atau di bidang agama dengan \nIndeks Prestasi Kumulatif (IPK) minimal 2,75 (dua koma tujuh lima). \nc. Kebutuhan Jabatan Pengadministrasi Perkantoran: \n1) Lulusan SLTA Sederajat yang berasal dari Sekolah Dalam Negeri yang \nterdaftar di Kementerian yang menyelenggarakan urusan pemerintahan di \nbidang pendidikan dasar dan menengah dan/atau terdaftar di Kementerian \nyang menyelenggarakan urusan pemerintahan di bidang agama; \n2) Lulusan SLTA sederajat dari sekolah luar negeri dengan ijazah dan transkrip \nnilai yang telah disetarakan oleh kementerian yang menyelenggarakan \nurusan pemerintahan di bidang pendidikan dasar dan menengah.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-adc7138e465277cba4",
+    "agency_id": "kemenkop",
+    "document_id": "doc-070d0efd6b0e8599f1",
+    "position_id": null,
+    "need_type": null,
+    "title": "Kriteria pelamar",
+    "raw_text": "Kebutuhan dari masing-masing jabatan diperuntukan bagi pelamar dengan kriteria: \n1. Putra/Putri Lulusan terbaik merupakan pelamar yang mempunyai jenjang \npendidikan paling rendah sarjana lulusan perguruan tinggi dengan predikat \nkelulusan “dengan pujian”/cum laude, berasal dari perguruan tinggi terakreditasi \nA/unggul dan program studi terakreditasi A/unggul pada saat kelulusan; \n2. Penyandang \nDisabilitas \nmerupakan \npelamar \nyang \nmenyandang \ndisabilitas/berkebutuhan khusus dengan kriteria mampu melakukan tugas \nseperti menganalisa, mengoperasikan komputer, menyampaikan buah pikiran \ndan berdiskusi kecuali disabilitas sensorik netra, disabilitas sensorik rungu, \ndisabilitas sensorik wicara, disabilitas mental, disabilitas intelektual dan \ndisabilitas ganda; \n3. Putra/Putri wilayah Papua merupakan pelamar keturunan Papua berdasarkan \ngaris keturunan bapak dan/atau ibu asli Papua; dan \n4. Umum adalah pelamar yang tidak termasuk kriteria sebagaimana angka 1, 2, \ndan 3.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 3,
+        "section": "Dasar hukum dan ringkasan · Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "Kebutuhan dari masing-masing jabatan diperuntukan bagi pelamar dengan kriteria: \n1. Putra/Putri Lulusan terbaik merupakan pelamar yang mempunyai jenjang \npendidikan paling rendah sarjana lulusan perguruan tinggi dengan predikat \nkelulusan “dengan pujian”/cum laude, berasal dari perguruan tinggi terakreditasi \nA/unggul dan program studi terakreditasi A/unggul pada saat kelulusan; \n2. Penyandang \nDisabilitas \nmerupakan \npelamar \nyang \nmenyandang \ndisabilitas/berkebutuhan khusus dengan kriteria mampu melakukan tugas \nseperti menganalisa, mengoperasikan komputer, menyampaikan buah pikiran \ndan berdiskusi kecuali disabilitas sensorik netra, disabilitas sensorik rungu, \ndisabilitas sensorik wicara, disabilitas mental, disabilitas intelektual dan \ndisabilitas ganda; \n3. Putra/Putri wilayah Papua merupakan pelamar keturunan Papua berdasarkan \ngaris keturunan bapak dan/atau ibu asli Papua; dan \n4. Umum adalah pelamar yang tidak termasuk kriteria sebagaimana angka 1, 2, \ndan 3.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-a9d279eb2225ac79c1",
+    "agency_id": "kemenkop",
+    "document_id": "doc-070d0efd6b0e8599f1",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan",
+    "raw_text": "1. \nPersyaratan Umum \na. Warga Negara Indonesia (WNI) yang bertakwa kepada Tuhan Yang Maha \nEsa, setia dan taat kepada Pancasila, UUD 1945 dan Negara Kesatuan \nRepublik Indonesia; \nb. Berusia paling rendah 18 (delapan belas) tahun dan usia maksimal 35 (tiga \npuluh lima) tahun pada saat mendaftar, yang dikecualikan bagi pelamar \nuntuk jabatan antara lain seperti dokter dan dokter gigi dengan kualifikasi \npendidikan dokter spesialis dan dokter gigi spesialis; \nc. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan \npengadilan yang telah mempunyai kekuatan hukum yang tetap, karena \nmelakukan tindak pidana dengan pidana penjara 2 (dua) tahun atau lebih; \nd. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri \natau tidak dengan hormat sebagai PNS, PPPK, prajurit Tentara Nasional \nIndonesia (TNI), anggota Kepolisian Negara Republik Indonesia (POLRI), \natau diberhentikan tidak dengan hormat sebagai pegawai swasta; \ne. Tidak berkedudukan sebagai Calon PNS, PNS, prajurit TNI atau anggota \nKepolisian Negara Republik Indonesia; \nf. \nTidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis; \ng. Memiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan dengan \nketentuan sebagai berikut: \n1) Pelamar dengan lulusan perguruan tinggi dalam negeri memiliki ijazah \n(BUKAN surat keterangan lulus) dari perguruan tinggi dalam negeri \ndan/atau program studi yang terakreditasi pada Badan Akreditasi \nNasional Perguruan Tinggi (BAN-PT); dan \n2) Pelamar dengan lulusan perguruan tinggi luar negeri memiliki ijazah \nyang telah disetarakan oleh Kementerian Pendidikan, Kebudayaan, \nRiset, dan Teknologi. \nh. Merupakan lulusan sarjana (S-1), Diploma Empat (D-IV) atau Diploma Tiga \n(D-III) dengan persyaratan jabatan pada kebutuhan jabatan yang dilamar \ndengan Indeks Prestasi Kumulatif (IPK) paling rendah 2.75 (dua koma tujuh \nlima) dari skala 4.00 (empat koma nol); \ni. \nMemiliki kompetensi yang dibuktikan dengan sertifikasi keahlian tertentu \nyang masih berlaku dari lembaga profesi yang berwenang untuk Jabatan \nyang mempersyaratkan pada saat melamar; \nj. \nSehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar; \nk. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi \ndalam 3 tahun terakhir; \nl. \nTidak berstatus sebagai pelamar yang sedang mengikuti seleksi \nPengadaan Pegawai ASN lainnya; \nm. Tidak berstatus sebagai peserta lulus seleksi calon ASN yang sedang \ndalam proses pengusulan penetapan nomor induk pegawai; \nn. Pelamar yang telah diangkat sebagai Calon PNS tidak diperkenankan \nmengundurkan diri dan tidak mengajukan pindah Instansi dengan alasan \napapun sebelum masa kerja minimal 5 (lima) tahun; \no. Persyaratan lain sesuai kebutuhan Jabatan yang ditetapkan oleh Pejabat \nPembina Kepegawaian; dan \np. Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik \nIndonesia atau negara lain yang ditentukan oleh Instansi Pemerintah.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 4,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "1. \nPersyaratan Umum \na. Warga Negara Indonesia (WNI) yang bertakwa kepada Tuhan Yang Maha \nEsa, setia dan taat kepada Pancasila, UUD 1945 dan Negara Kesatuan \nRepublik Indonesia; \nb. Berusia paling rendah 18 (delapan belas) tahun dan usia maksimal 35 (tiga \npuluh lima) tahun pada saat mendaftar, yang dikecualikan bagi pelamar \nuntuk jabatan antara lain seperti dokter dan dokter gigi dengan kualifikasi \npendidikan dokter spesialis dan dokter gigi spesialis; \nc. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan \npengadilan yang telah mempunyai kekuatan hukum yang tetap, karena \nmelakukan tindak pidana dengan pidana penjara 2 (dua) tahun atau lebih; \nd. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri \natau tidak dengan hormat sebagai PNS, PPPK, prajurit Tentara Nasional \nIndonesia (TNI), anggota Kepolisian Negara Republik Indonesia (POLRI), \natau diberhentikan tidak dengan hormat sebagai pegawai swasta; \ne. Tidak berkedudukan sebagai Calon PNS, PNS, prajurit TNI atau anggota \nKepolisian Negara Republik Indonesia; \nf. \nTidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis; \ng. Memiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan dengan \nketentuan sebagai berikut: \n1) Pelamar dengan lulusan perguruan tinggi dalam negeri memiliki ijazah \n(BUKAN surat keterangan lulus) dari perguruan tinggi dalam negeri \ndan/atau program studi yang terakreditasi pada Badan Akreditasi \nNasional Perguruan Tinggi (BAN-PT); dan \n2) Pelamar dengan lulusan perguruan tinggi luar negeri memiliki ijazah \nyang telah disetarakan oleh Kementerian Pendidikan, Kebudayaan, \nRiset, dan Teknologi. \nh. Merupakan lulusan sarjana (S-1), Diploma Empat (D-IV) atau Diploma Tiga \n(D-III) dengan persyaratan jabatan pada kebutuhan jabatan yang dilamar \ndengan Indeks Prestasi Kumulatif (IPK) paling rendah 2.75 (dua koma tujuh \nlima) dari skala 4.00 (empat koma nol); \ni. \nMemiliki kompetensi yang dibuktikan dengan sertifikasi keahlian tertentu \nyang masih berlaku dari lembaga profesi yang berwenang untuk Jabatan \nyang mempersyaratkan pada saat melamar; \nj. \nSehat jasmani dan rohani sesuai dengan persyaratan jabatan yang dilamar; \nk. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi \ndalam 3 tahun terakhir; \nl. \nTidak berstatus sebagai pelamar yang sedang mengikuti seleksi \nPengadaan Pegawai ASN lainnya; \nm. Tidak berstatus sebagai peserta lulus seleksi calon ASN yang sedang \ndalam proses pengusulan penetapan nomor induk pegawai; \nn. Pelamar yang telah diangkat sebagai Calon PNS tidak diperkenankan \nmengundurkan diri dan tidak mengajukan pindah Instansi dengan alasan \napapun sebelum masa kerja minimal 5 (lima) tahun; \no. Persyaratan lain sesuai kebutuhan Jabatan yang ditetapkan oleh Pejabat \nPembina Kepegawaian; dan \np. Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik \nIndonesia atau negara lain yang ditentukan oleh Instansi Pemerintah.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-3d2f9b8b331530b62a",
+    "agency_id": "kemenkop",
+    "document_id": "doc-070d0efd6b0e8599f1",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan",
+    "raw_text": "2. Persyaratan Khusus \na. Pelamar Formasi Putra/Putri Terbaik/Cum laude \n1) Dikhususkan bagi putra/putri yang mempunyai jenjang pendidikan paling \nrendah Sarjana; \n2) Pelamar yang merupakan lulusan perguruan dari perguruan tinggi \ndalam negeri dengan predikat kelulusan “dengan pujian”/cum laude dan \nberasal dari perguruan tinggi terakreditasi A/unggul dan program studi \nterakreditasi A/unggul pada saat kelulusan yang dibuktikan dengan \ntanggal kelulusan yang tertulis pada ijazah; dan \n3) Pelamar yang merupakan kelulusan dari perguruan tinggi luar negeri, \ndapat melamar pada kebutuhan khusus putra-putri lulusan terbaik \nberpredikat \n“dengan \npujian”/cum \nlaude, \nsetelah \nmemperoleh \npenyetaraan ijazah dan surat keterangan yang menyatakan predikat \nkelulusannya setara “dengan pujian”/cum laude dari kementerian yang \nmenyelenggarakan \nurusan \npemerintah \ndi \nbidang \npendidikan, \nkebudayaan, riset, dan teknologi. \nb. Pelamar Formasi Disabilitas wajib melampirkan: \n1) Dokumen/surat    keterangan    resmi    dari    rumah    sakit \npemerintah/puskesmas \nkedisabilitasannya; dan \nyang \nmenyatakan \njenis \ndan \nderajat \n2) Video \nsingkat \nyang \nmenunjukkan \nkegiatan \nsehari-hari \ndalam \nmenjalankan aktivitas sesuai jabatan yang akan dilamar. \nc. Pelamar Formasi Putra/Putri Papua wajib melampirkan: \n1) Akta Kelahiran atau Surat Keterangan Lahir; dan \n2) Surat keterangan dari kepala desa/kepala suku yang menyatakan \nbahwa pelamar merupakan keturunan Papua berdasarkan keturunan \nbapak dan/atau ibu asli Papua.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 5,
+        "section": "Kriteria dan persyaratan · Dokumen dan tahapan",
+        "table_title": null,
+        "raw_text": "2. Persyaratan Khusus \na. Pelamar Formasi Putra/Putri Terbaik/Cum laude \n1) Dikhususkan bagi putra/putri yang mempunyai jenjang pendidikan paling \nrendah Sarjana; \n2) Pelamar yang merupakan lulusan perguruan dari perguruan tinggi \ndalam negeri dengan predikat kelulusan “dengan pujian”/cum laude dan \nberasal dari perguruan tinggi terakreditasi A/unggul dan program studi \nterakreditasi A/unggul pada saat kelulusan yang dibuktikan dengan \ntanggal kelulusan yang tertulis pada ijazah; dan \n3) Pelamar yang merupakan kelulusan dari perguruan tinggi luar negeri, \ndapat melamar pada kebutuhan khusus putra-putri lulusan terbaik \nberpredikat \n“dengan \npujian”/cum \nlaude, \nsetelah \nmemperoleh \npenyetaraan ijazah dan surat keterangan yang menyatakan predikat \nkelulusannya setara “dengan pujian”/cum laude dari kementerian yang \nmenyelenggarakan \nurusan \npemerintah \ndi \nbidang \npendidikan, \nkebudayaan, riset, dan teknologi. \nb. Pelamar Formasi Disabilitas wajib melampirkan: \n1) Dokumen/surat    keterangan    resmi    dari    rumah    sakit \npemerintah/puskesmas \nkedisabilitasannya; dan \nyang \nmenyatakan \njenis \ndan \nderajat \n2) Video \nsingkat \nyang \nmenunjukkan \nkegiatan \nsehari-hari \ndalam \nmenjalankan aktivitas sesuai jabatan yang akan dilamar. \nc. Pelamar Formasi Putra/Putri Papua wajib melampirkan: \n1) Akta Kelahiran atau Surat Keterangan Lahir; dan \n2) Surat keterangan dari kepala desa/kepala suku yang menyatakan \nbahwa pelamar merupakan keturunan Papua berdasarkan keturunan \nbapak dan/atau ibu asli Papua.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-073e8a6f680fb326e8",
+    "agency_id": "kemenkum",
+    "document_id": "doc-ba716bcf431cf2ed07",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan",
+    "raw_text": "A. Persyaratan Umum \n1. \nWarga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia dan taat \nkepada Pancasila, Undang-undang Dasar Negara Republik Indonesia Tahun 1945 \n(UUD 1945), dan Negara Kesatuan Republik Indonesia (NKRI); \n2. \nBatas usia pada saat melamar (terhitung per tanggal 27 November 2026) adalah: \na. \nUsia paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh \nlima) tahun, bagi pelamar dengan kualifikasi pendidikan Strata 2 (S-2), Strata 1 \n(S-1), dan Diploma IV (D-IV); \nb. \nUsia paling rendah 18 (delapan belas) tahun dan paling tinggi 30 (tiga puluh) \ntahun, bagi pelamar dengan kualifikasi pendidikan Diploma III (D-III); \nc. \nUsia paling rendah 18 (delapan belas) tahun dan paling tinggi 28 (dua puluh \ndelapan), bagi pelamar dengan kualifikasi pendidikan sekolah lanjutan tingkat \natas atau sederajat (SLTA/sederajat); \n3. \nTidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang \nsudah mempunyai kekuatan hukum tetap karena melakukan tindak pidana dengan \npidana penjara 2 (dua) tahun atau lebih; \n4. \nTidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak \ndengan hormat sebagai Calon Pegawai Negeri Sipil atau Pegawai Negeri Sipil, \nPegawai Pemerintah dengan Perjanjian Kerja, prajurit Tentara Nasional Indonesia, \nanggota Kepolisian Negara Republik Indonesia, atau diberhentikan tidak dengan \nhormat sebagai pegawai swasta (termasuk pegawai Badan Usaha Milik Negara atau \nBadan Usaha Milik Daerah); \n5. \nTidak berkedudukan sebagai Calon Pegawai Negeri Sipil, Pegawai Negeri Sipil, prajurit \nTentara Nasional Indonesia, atau anggota  Kepolisian Negara Republik Indonesia, \ndan/atau tidak sedang menjalani perjanjian/kontrak kerja/ikatan dinas dengan pihak \nmanapun; \n6. \nTidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis;",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 2,
+        "section": "Unit, alokasi, dan jenis kebutuhan · Persyaratan",
+        "table_title": null,
+        "raw_text": "A. Persyaratan Umum \n1. \nWarga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, setia dan taat \nkepada Pancasila, Undang-undang Dasar Negara Republik Indonesia Tahun 1945 \n(UUD 1945), dan Negara Kesatuan Republik Indonesia (NKRI); \n2. \nBatas usia pada saat melamar (terhitung per tanggal 27 November 2026) adalah: \na. \nUsia paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh \nlima) tahun, bagi pelamar dengan kualifikasi pendidikan Strata 2 (S-2), Strata 1 \n(S-1), dan Diploma IV (D-IV); \nb. \nUsia paling rendah 18 (delapan belas) tahun dan paling tinggi 30 (tiga puluh) \ntahun, bagi pelamar dengan kualifikasi pendidikan Diploma III (D-III); \nc. \nUsia paling rendah 18 (delapan belas) tahun dan paling tinggi 28 (dua puluh \ndelapan), bagi pelamar dengan kualifikasi pendidikan sekolah lanjutan tingkat \natas atau sederajat (SLTA/sederajat); \n3. \nTidak pernah dipidana dengan pidana penjara berdasarkan putusan pengadilan yang \nsudah mempunyai kekuatan hukum tetap karena melakukan tindak pidana dengan \npidana penjara 2 (dua) tahun atau lebih; \n4. \nTidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri atau tidak \ndengan hormat sebagai Calon Pegawai Negeri Sipil atau Pegawai Negeri Sipil, \nPegawai Pemerintah dengan Perjanjian Kerja, prajurit Tentara Nasional Indonesia, \nanggota Kepolisian Negara Republik Indonesia, atau diberhentikan tidak dengan \nhormat sebagai pegawai swasta (termasuk pegawai Badan Usaha Milik Negara atau \nBadan Usaha Milik Daerah); \n5. \nTidak berkedudukan sebagai Calon Pegawai Negeri Sipil, Pegawai Negeri Sipil, prajurit \nTentara Nasional Indonesia, atau anggota  Kepolisian Negara Republik Indonesia, \ndan/atau tidak sedang menjalani perjanjian/kontrak kerja/ikatan dinas dengan pihak \nmanapun; \n6. \nTidak menjadi anggota atau pengurus partai politik atau terlibat politik praktis;",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-8471bcc2ba2df6d387",
+    "agency_id": "kemenkum",
+    "document_id": "doc-ba716bcf431cf2ed07",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan",
+    "raw_text": "3 \n \n7. \nTidak terlibat dalam organisasi terlarang dan/atau organisasi kemasyarakatan yang \ndicabut status badan hukumnya; \n8. \nMemiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan;  \n9. \nSehat jasmani dan rohani;  \n10. Bersedia ditempatkan pada unit kerja Kementerian Hukum di seluruh Indonesia; \n11. Tidak memiliki ketergantungan terhadap narkotika dan obat-obatan terlarang atau \nsejenisnya; \n12. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi dalam 3 (tiga) \nperiode seleksi calon aparatur sipil negara sebelumnya; \n13. Pelamar merupakan lulusan: \na. S-2, S-1, D-IV, atau D-III dari perguruan tinggi dan/atau program studi yang \nterakreditasi, dengan indeks prestasi kumulatif (IPK) paling sedikit 2,75 (dua \nkoma tujuh lima); \nb. SLTA/sederajat, meliputi Sekolah Menengah Atas (SMA), Sekolah Menengah \nKejuruan (SMK), Madrasah Aliyah (MA), Madrasah Aliyah Kejuruan (MAK), atau \nprogram Paket C. \nB. Persyaratan Khusus \n1. \nBagi pelamar pada formasi khusus Putra/Putri Lulusan Terbaik, memiliki predikat \nkelulusan dengan pujian (cum laude) pada transkrip nilai serta berasal dari perguruan \ntinggi (negeri maupun swasta) dan program studi yang terakreditasi A atau unggul \npada tahun kelulusan pelamar; \n2. \nBagi pelamar pada formasi khusus Penyandang Disabilitas, memiliki keterbatasan atau \nkekurangan dengan jenis disabilitas fisik, dibuktikan dengan surat keterangan dokter \nyang menerangkan jenis disabilitas pelamar dari Rumah Sakit Pemerintah atau Rumah \nSakit TNI/Polri; \n3. \nBagi pelamar pada formasi khusus Orang Asli Papua (OAP), memiliki garis keturunan \ndari orang tua (ayah dan/atau ibu) yang berasal dari suku asli Papua, dibuktikan \ndengan surat keterangan dari lurah/kepala desa/kepala suku/Ketua Majelis Rakyat \nPapua (MRP) yang menerangkan bahwa pelamar memiliki garis keturunan dari orang \ntua (ayah dan/atau ibu) yang berasal dari suku asli Papua.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 3,
+        "section": "Persyaratan · Pendaftaran dan dokumen",
+        "table_title": null,
+        "raw_text": "3 \n \n7. \nTidak terlibat dalam organisasi terlarang dan/atau organisasi kemasyarakatan yang \ndicabut status badan hukumnya; \n8. \nMemiliki kualifikasi pendidikan sesuai dengan persyaratan jabatan;  \n9. \nSehat jasmani dan rohani;  \n10. Bersedia ditempatkan pada unit kerja Kementerian Hukum di seluruh Indonesia; \n11. Tidak memiliki ketergantungan terhadap narkotika dan obat-obatan terlarang atau \nsejenisnya; \n12. Tidak pernah melakukan dan/atau terlibat tindakan pelanggaran seleksi dalam 3 (tiga) \nperiode seleksi calon aparatur sipil negara sebelumnya; \n13. Pelamar merupakan lulusan: \na. S-2, S-1, D-IV, atau D-III dari perguruan tinggi dan/atau program studi yang \nterakreditasi, dengan indeks prestasi kumulatif (IPK) paling sedikit 2,75 (dua \nkoma tujuh lima); \nb. SLTA/sederajat, meliputi Sekolah Menengah Atas (SMA), Sekolah Menengah \nKejuruan (SMK), Madrasah Aliyah (MA), Madrasah Aliyah Kejuruan (MAK), atau \nprogram Paket C. \nB. Persyaratan Khusus \n1. \nBagi pelamar pada formasi khusus Putra/Putri Lulusan Terbaik, memiliki predikat \nkelulusan dengan pujian (cum laude) pada transkrip nilai serta berasal dari perguruan \ntinggi (negeri maupun swasta) dan program studi yang terakreditasi A atau unggul \npada tahun kelulusan pelamar; \n2. \nBagi pelamar pada formasi khusus Penyandang Disabilitas, memiliki keterbatasan atau \nkekurangan dengan jenis disabilitas fisik, dibuktikan dengan surat keterangan dokter \nyang menerangkan jenis disabilitas pelamar dari Rumah Sakit Pemerintah atau Rumah \nSakit TNI/Polri; \n3. \nBagi pelamar pada formasi khusus Orang Asli Papua (OAP), memiliki garis keturunan \ndari orang tua (ayah dan/atau ibu) yang berasal dari suku asli Papua, dibuktikan \ndengan surat keterangan dari lurah/kepala desa/kepala suku/Ketua Majelis Rakyat \nPapua (MRP) yang menerangkan bahwa pelamar memiliki garis keturunan dari orang \ntua (ayah dan/atau ibu) yang berasal dari suku asli Papua.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-2740a61333471800a0",
+    "agency_id": "ma",
+    "document_id": "doc-0b9e909ab75b4bc96a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Kriteria pelamar",
+    "raw_text": "A. Penetapan Kebutuhan Umum merupakan pelamar lulusan SLTA sederajat \natau lulusan Perguruan Tinggi yang memenuhi kualifikasi pendidikan dan \npersyaratan sebagaimana dalam pengumuman ini.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 4,
+        "section": "Alokasi berkode · Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "A. Penetapan Kebutuhan Umum merupakan pelamar lulusan SLTA sederajat \natau lulusan Perguruan Tinggi yang memenuhi kualifikasi pendidikan dan \npersyaratan sebagaimana dalam pengumuman ini.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-1474b81c5fdfafa715",
+    "agency_id": "ma",
+    "document_id": "doc-0b9e909ab75b4bc96a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Kriteria pelamar",
+    "raw_text": "Dokumen ini telah ditandatangani secara digital menggunakan sertifikat elektronik yang diterbitkan oleh Balai Sertfikasi Elektronik (BSrE) BSSN. \nB. Penetapan Kebutuhan Khusus terdiri dari: \na. Penyandang Disabilitas dapat dilamar dengan persyaratan sebagaimana \nberikut: \ni. \nmelampirkan \nsurat \nketerangan \ndokter \nRumah \nSakit \nPemerintah/Puskesmas yang menerangkan jenis dan derajat \nkedisabilitasannya serta dinyatakan memenuhi syarat untuk \nmengikuti seleksi pengadaan PNS; dan \nii. \nmenyampaikan video singkat yang menunjukkan kegiatan sehari-hari \npelamar dalam menjalankan aktivitas secara mandiri sesuai Jabatan \nyang dilamar. \nb. Putra/Putri Papua dapat dilamar oleh pelamar yang merupakan \nketurunan Papua berdasarkan garis keturunan bapak dan/atau ibu asli \nPapua, dibuktikan dengan: \ni. \nakta kelahiran atau surat keterangan lahir; dan \nii. \nsurat keterangan dari Kepala Desa/Kepala Suku.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 5,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "Dokumen ini telah ditandatangani secara digital menggunakan sertifikat elektronik yang diterbitkan oleh Balai Sertfikasi Elektronik (BSrE) BSSN. \nB. Penetapan Kebutuhan Khusus terdiri dari: \na. Penyandang Disabilitas dapat dilamar dengan persyaratan sebagaimana \nberikut: \ni. \nmelampirkan \nsurat \nketerangan \ndokter \nRumah \nSakit \nPemerintah/Puskesmas yang menerangkan jenis dan derajat \nkedisabilitasannya serta dinyatakan memenuhi syarat untuk \nmengikuti seleksi pengadaan PNS; dan \nii. \nmenyampaikan video singkat yang menunjukkan kegiatan sehari-hari \npelamar dalam menjalankan aktivitas secara mandiri sesuai Jabatan \nyang dilamar. \nb. Putra/Putri Papua dapat dilamar oleh pelamar yang merupakan \nketurunan Papua berdasarkan garis keturunan bapak dan/atau ibu asli \nPapua, dibuktikan dengan: \ni. \nakta kelahiran atau surat keterangan lahir; dan \nii. \nsurat keterangan dari Kepala Desa/Kepala Suku.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-895094b60e229806bc",
+    "agency_id": "ma",
+    "document_id": "doc-0b9e909ab75b4bc96a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "1. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, \nsetia dan taat kepada Pancasila, Undang-Undang Dasar Negara Republik \nIndonesia Tahun 1945, dan Negara Kesatuan Republik Indonesia; \n2. Berusia: \na. paling rendah 18 (delapan belas) tahun dan paling tinggi 25 (dua puluh \nlima tahun) 0 (nol) bulan 0 (nol) hari pada saat melamar untuk jabatan \nPengadministrasi Perkantoran/Petugas Pengamanan Persidangan; \nb. paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh \nlima tahun) 0 (nol) bulan 0 (nol) hari pada saat melamar untuk jabatan \nAnalis Perkara Peradilan/Calon Hakim Peradilan Umum, Peradilan \nAgama atau Peradilan Tata Usaha Negara;",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 5,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "1. Warga Negara Indonesia yang bertakwa kepada Tuhan Yang Maha Esa, \nsetia dan taat kepada Pancasila, Undang-Undang Dasar Negara Republik \nIndonesia Tahun 1945, dan Negara Kesatuan Republik Indonesia; \n2. Berusia: \na. paling rendah 18 (delapan belas) tahun dan paling tinggi 25 (dua puluh \nlima tahun) 0 (nol) bulan 0 (nol) hari pada saat melamar untuk jabatan \nPengadministrasi Perkantoran/Petugas Pengamanan Persidangan; \nb. paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh \nlima tahun) 0 (nol) bulan 0 (nol) hari pada saat melamar untuk jabatan \nAnalis Perkara Peradilan/Calon Hakim Peradilan Umum, Peradilan \nAgama atau Peradilan Tata Usaha Negara;",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-a2c9aee59289a2511c",
+    "agency_id": "ma",
+    "document_id": "doc-0b9e909ab75b4bc96a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "Dokumen ini telah ditandatangani secara digital menggunakan sertifikat elektronik yang diterbitkan oleh Balai Sertfikasi Elektronik (BSrE) BSSN. \nc. paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh \nlima tahun) 0 (nol) bulan 0 (nol) hari pada saat melamar untuk jabatan \nlainnya. \n3. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan \npengadilan yang telah berkekuatan hukum tetap karena melakukan tindak \npidana dengan pidana penjara 2 (dua) tahun atau lebih; \n4. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri \natau tidak dengan hormat sebagai Pegawai Negeri Sipil (PNS), Pegawai \nPemerintah dengan Perjanjian Kerja (PPPK), prajurit Tentara Nasional \nIndonesia (TNI), anggota Kepolisian Negara Republik Indonesia (POLRI), \natau Pegawai Swasta; \n5. Tidak berkedudukan sebagai calon PNS, PNS, prajurit Tentara Nasional \nIndonesia, atau anggota Kepolisian Negara Republik Indonesia; \n6. Tidak menjadi anggota atau pengurus Partai Politik atau terlibat politik \npraktis; \n7. Memiliki kualifikasi pendidikan sesuai persyaratan jabatan yang dilamar; \n8. Sehat jasmani dan rohani sesuai persyaratan jabatan yang dilamar; \n9. Berkelakuan baik dan tidak memiliki ketergantungan terhadap narkotika dan \nobat-obatan terlarang atau sejenisnya; \n10. Bagi pelamar jabatan Pengadministrasi Perkantoran/Petugas Pengamanan \nPersidangan, Tinggi Badan minimal: \na. Pria 165 cm; \nb. Wanita 158 cm; \n11. Bagi pelamar dengan kualifikasi Sarjana (S1) untuk jabatan Analis Perkara \nPeradilan/Calon Hakim Peradilan Umum, Peradilan Agama atau Peradilan \nTata Usaha Negara, memiliki Indeks Prestasi Kumulatif (IPK) paling rendah \n3,00 (tiga koma nol) skala 4,00 (empat koma nol); \n12. Bagi pelamar dengan kualifikasi Diploma III (DIII) dan Sarjana (S1) untuk \njabatan lainnya, memiliki Indeks Prestasi Kumulatif (IPK) paling rendah 2,75 \n(dua koma tujuh lima) skala 4,00 (empat koma nol);",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 6,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "Dokumen ini telah ditandatangani secara digital menggunakan sertifikat elektronik yang diterbitkan oleh Balai Sertfikasi Elektronik (BSrE) BSSN. \nc. paling rendah 18 (delapan belas) tahun dan paling tinggi 35 (tiga puluh \nlima tahun) 0 (nol) bulan 0 (nol) hari pada saat melamar untuk jabatan \nlainnya. \n3. Tidak pernah dipidana dengan pidana penjara berdasarkan putusan \npengadilan yang telah berkekuatan hukum tetap karena melakukan tindak \npidana dengan pidana penjara 2 (dua) tahun atau lebih; \n4. Tidak pernah diberhentikan dengan hormat tidak atas permintaan sendiri \natau tidak dengan hormat sebagai Pegawai Negeri Sipil (PNS), Pegawai \nPemerintah dengan Perjanjian Kerja (PPPK), prajurit Tentara Nasional \nIndonesia (TNI), anggota Kepolisian Negara Republik Indonesia (POLRI), \natau Pegawai Swasta; \n5. Tidak berkedudukan sebagai calon PNS, PNS, prajurit Tentara Nasional \nIndonesia, atau anggota Kepolisian Negara Republik Indonesia; \n6. Tidak menjadi anggota atau pengurus Partai Politik atau terlibat politik \npraktis; \n7. Memiliki kualifikasi pendidikan sesuai persyaratan jabatan yang dilamar; \n8. Sehat jasmani dan rohani sesuai persyaratan jabatan yang dilamar; \n9. Berkelakuan baik dan tidak memiliki ketergantungan terhadap narkotika dan \nobat-obatan terlarang atau sejenisnya; \n10. Bagi pelamar jabatan Pengadministrasi Perkantoran/Petugas Pengamanan \nPersidangan, Tinggi Badan minimal: \na. Pria 165 cm; \nb. Wanita 158 cm; \n11. Bagi pelamar dengan kualifikasi Sarjana (S1) untuk jabatan Analis Perkara \nPeradilan/Calon Hakim Peradilan Umum, Peradilan Agama atau Peradilan \nTata Usaha Negara, memiliki Indeks Prestasi Kumulatif (IPK) paling rendah \n3,00 (tiga koma nol) skala 4,00 (empat koma nol); \n12. Bagi pelamar dengan kualifikasi Diploma III (DIII) dan Sarjana (S1) untuk \njabatan lainnya, memiliki Indeks Prestasi Kumulatif (IPK) paling rendah 2,75 \n(dua koma tujuh lima) skala 4,00 (empat koma nol);",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-4fd0687eb97e43fd51",
+    "agency_id": "ma",
+    "document_id": "doc-0b9e909ab75b4bc96a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "Dokumen ini telah ditandatangani secara digital menggunakan sertifikat elektronik yang diterbitkan oleh Balai Sertfikasi Elektronik (BSrE) BSSN. \n13. Bagi pelamar dengan kualifikasi SLTA sederajat, nilai minimal rata-rata \ntranskrip nilai 7,0 (tujuh koma nol) skala 10,0 (sepuluh koma nol); \n14. Bagi Pelamar lulusan Perguruan Tinggi yang berasal dari Luar Negeri wajib \nmendapatkan penetapan penyetaraan Ijazah Luar Negeri dan penetapan \npenyetaraan transkrip nilai dari Kementerian yang menyelenggarakan \nUrusan Pemerintahan di Bidang Pendidikan Tinggi, Sains, dan Teknologi \ndan/atau Kementerian yang menyelenggarakan Urusan Pemerintahan di \nBidang Agama dengan Indeks Prestasi Kumulatif (IPK) paling rendah 3,00 \n(tiga koma nol) skala 4,00 (empat koma nol) untuk jabatan Analis Perkara \nPeradilan/Calon Hakim Peradilan Umum, Peradilan Agama atau Peradilan \nTata Usaha Negara, sedangkan untuk jabatan lainnya dengan Indeks \nPrestasi Kumulatif (IPK) paling rendah 2,75 (dua koma tujuh lima) skala 4,00 \n(empat koma nol); \n15. Bagi pelamar jabatan Analis Perkara Peradilan/Calon Hakim Peradilan \nUmum, Peradilan Agama atau Peradilan Tata Usaha Negara memiliki \nsertifikat hasil tes kemampuan Bahasa Inggris yang diterbitkan paling lama \n2 (dua) tahun sebelum tanggal pendaftaran oleh lembaga penyelenggara \ntes resmi yang diakui dan terakreditasi, dengan skor paling rendah TOEFL \nPaper-Based Test (PBT)/Institutional Testing Program (ITP): 475 (empat \nratus tujuh puluh lima), TOEFL Internet-Based Test (iBT): 50 (lima puluh), \natau International English Language Testing System (IELTS): 5.0 (lima \nkoma nol); \n16. Bagi \npelamar \nuntuk \njabatan \nlain, \nkecuali \nPengadministrasi \nPerkantoran/Petugas Pengamanan Persidangan memiliki sertifikat hasil tes \nkemampuan bahasa Inggris yang diterbitkan paling lama 2 (dua) tahun \nsebelum tanggal pendaftaran oleh lembaga penyelenggara tes resmi yang \ndiakui dan terakreditasi, dengan skor paling rendah TOEFL Paper-Based \nTest (PBT)/Institutional Testing Program (ITP): 450 (empat ratus lima puluh), \nTOEFL Internet-Based Test (iBT): 45 (empat puluh lima), atau International \nEnglish Language Testing System (IELTS): 5.0 (lima koma nol);",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 7,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": "Dokumen ini telah ditandatangani secara digital menggunakan sertifikat elektronik yang diterbitkan oleh Balai Sertfikasi Elektronik (BSrE) BSSN. \n13. Bagi pelamar dengan kualifikasi SLTA sederajat, nilai minimal rata-rata \ntranskrip nilai 7,0 (tujuh koma nol) skala 10,0 (sepuluh koma nol); \n14. Bagi Pelamar lulusan Perguruan Tinggi yang berasal dari Luar Negeri wajib \nmendapatkan penetapan penyetaraan Ijazah Luar Negeri dan penetapan \npenyetaraan transkrip nilai dari Kementerian yang menyelenggarakan \nUrusan Pemerintahan di Bidang Pendidikan Tinggi, Sains, dan Teknologi \ndan/atau Kementerian yang menyelenggarakan Urusan Pemerintahan di \nBidang Agama dengan Indeks Prestasi Kumulatif (IPK) paling rendah 3,00 \n(tiga koma nol) skala 4,00 (empat koma nol) untuk jabatan Analis Perkara \nPeradilan/Calon Hakim Peradilan Umum, Peradilan Agama atau Peradilan \nTata Usaha Negara, sedangkan untuk jabatan lainnya dengan Indeks \nPrestasi Kumulatif (IPK) paling rendah 2,75 (dua koma tujuh lima) skala 4,00 \n(empat koma nol); \n15. Bagi pelamar jabatan Analis Perkara Peradilan/Calon Hakim Peradilan \nUmum, Peradilan Agama atau Peradilan Tata Usaha Negara memiliki \nsertifikat hasil tes kemampuan Bahasa Inggris yang diterbitkan paling lama \n2 (dua) tahun sebelum tanggal pendaftaran oleh lembaga penyelenggara \ntes resmi yang diakui dan terakreditasi, dengan skor paling rendah TOEFL \nPaper-Based Test (PBT)/Institutional Testing Program (ITP): 475 (empat \nratus tujuh puluh lima), TOEFL Internet-Based Test (iBT): 50 (lima puluh), \natau International English Language Testing System (IELTS): 5.0 (lima \nkoma nol); \n16. Bagi \npelamar \nuntuk \njabatan \nlain, \nkecuali \nPengadministrasi \nPerkantoran/Petugas Pengamanan Persidangan memiliki sertifikat hasil tes \nkemampuan bahasa Inggris yang diterbitkan paling lama 2 (dua) tahun \nsebelum tanggal pendaftaran oleh lembaga penyelenggara tes resmi yang \ndiakui dan terakreditasi, dengan skor paling rendah TOEFL Paper-Based \nTest (PBT)/Institutional Testing Program (ITP): 450 (empat ratus lima puluh), \nTOEFL Internet-Based Test (iBT): 45 (empat puluh lima), atau International \nEnglish Language Testing System (IELTS): 5.0 (lima koma nol);",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-fb9c61a946cfb5c1b3",
+    "agency_id": "ma",
+    "document_id": "doc-0b9e909ab75b4bc96a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Persyaratan pelamar",
+    "raw_text": "Dokumen ini telah ditandatangani secara digital menggunakan sertifikat elektronik yang diterbitkan oleh Balai Sertfikasi Elektronik (BSrE) BSSN. \n17. Bagi pelamar jabatan Pengadministrasi Perkantoran/Petugas Pengamanan \nPersidangan: \na. berstatus belum menikah atau tidak pernah menikah yang dibuktikan \ndengan Surat Keterangan Belum Menikah atau Tidak Pernah Menikah \ndari Kelurahan/Desa sesuai domisili/KTP selama proses seleksi sampai \ndengan pendidikan; \nb. tidak mengajukan penyesuaian pendidikan dan/atau tugas belajar \nsampai dengan memiliki masa kerja 5 (lima) tahun sebagai PNS; \nc. diutamakan memiliki sertifikat bela diri. \n18. Bagi pelamar jabatan Perawat Terampil memiliki Surat Tanda Registrasi \n(STR) yang masih berlaku pada saat pelamaran dan dibuktikan dengan \ntanggal masa berlaku yang tertulis pada STR; \n19. Tidak mengajukan mutasi dari satuan kerja sampai dengan memiliki masa \nkerja 5 (lima) tahun sebagai PNS; \n20. Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik \nIndonesia yang ditentukan Mahkamah Agung. \n \nV. TATA CARA PENDAFTARAN DAN DOKUMEN PERSYARATAN",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 8,
+        "section": "Kriteria dan persyaratan · Pendaftaran dan dokumen",
+        "table_title": null,
+        "raw_text": "Dokumen ini telah ditandatangani secara digital menggunakan sertifikat elektronik yang diterbitkan oleh Balai Sertfikasi Elektronik (BSrE) BSSN. \n17. Bagi pelamar jabatan Pengadministrasi Perkantoran/Petugas Pengamanan \nPersidangan: \na. berstatus belum menikah atau tidak pernah menikah yang dibuktikan \ndengan Surat Keterangan Belum Menikah atau Tidak Pernah Menikah \ndari Kelurahan/Desa sesuai domisili/KTP selama proses seleksi sampai \ndengan pendidikan; \nb. tidak mengajukan penyesuaian pendidikan dan/atau tugas belajar \nsampai dengan memiliki masa kerja 5 (lima) tahun sebagai PNS; \nc. diutamakan memiliki sertifikat bela diri. \n18. Bagi pelamar jabatan Perawat Terampil memiliki Surat Tanda Registrasi \n(STR) yang masih berlaku pada saat pelamaran dan dibuktikan dengan \ntanggal masa berlaku yang tertulis pada STR; \n19. Tidak mengajukan mutasi dari satuan kerja sampai dengan memiliki masa \nkerja 5 (lima) tahun sebagai PNS; \n20. Bersedia ditempatkan di seluruh wilayah Negara Kesatuan Republik \nIndonesia yang ditentukan Mahkamah Agung. \n \nV. TATA CARA PENDAFTARAN DAN DOKUMEN PERSYARATAN",
+        "bbox": null
+      }
+    ],
+    "structured": {
+      "tenure_or_transfer": [
+        {
+          "years": 5,
+          "raw": "Tidak mengajukan mutasi dari satuan kerja sampai dengan memiliki masa kerja 5 (lima) tahun"
+        }
+      ]
+    }
+  }
+]

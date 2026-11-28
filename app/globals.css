@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --background: #f5f7f9;
+  --foreground: #142637;
+  --card: #ffffff;
+  --card-foreground: #142637;
+  --popover: #ffffff;
+  --popover-foreground: #142637;
+  --primary: #087451;
+  --primary-foreground: #ffffff;
+  --secondary: #ecf0f3;
+  --secondary-foreground: #24394b;
+  --muted: #edf1f4;
+  --muted-foreground: #526475;
+  --accent: #e4f4ed;
+  --accent-foreground: #086044;
+  --border: #dce4e9;
+  --input: #cdd8df;
+  --ring: #0b805b;
+  --destructive: #ac2f37;
+  --chart-1: #098560;
+  --chart-2: #193c58;
+  --chart-3: #5a8a80;
+  --chart-4: #bb794a;
+  --chart-5: #59758d;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #101a25;
+  --foreground: #e8f0f5;
+  --card: #162330;
+  --card-foreground: #e8f0f5;
+  --popover: #162330;
+  --popover-foreground: #e8f0f5;
+  --primary: #54d2a6;
+  --primary-foreground: #0d352a;
+  --secondary: #243442;
+  --secondary-foreground: #dce7ed;
+  --muted: #243442;
+  --muted-foreground: #a8b9c6;
+  --accent: #1a4037;
+  --accent-foreground: #91e7c6;
+  --border: #304251;
+  --input: #3c5263;
+  --ring: #6ae3b8;
+  --destructive: #c13e4e;
+  --chart-1: #5ed6ab;
+  --chart-2: #83abcb;
+  --chart-3: #8dc9b7;
+  --chart-4: #e7ae82;
+  --chart-5: #a3bad3;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), "Segoe UI", system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}
+
+@layer base {
+  body { @apply bg-background font-sans text-foreground antialiased; }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@layer components {
+  .page-content { @apply mx-auto w-full max-w-[1500px] space-y-6 px-4 py-6 sm:px-7 lg:px-9 lg:py-8; }
+  .page-title { @apply text-2xl leading-tight font-bold tracking-tight sm:text-[2rem]; }
+  .page-description { @apply mt-1 text-sm leading-relaxed text-muted-foreground; }
+}

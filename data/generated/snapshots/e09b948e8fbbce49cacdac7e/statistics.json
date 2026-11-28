@@ -1,0 +1,2377 @@
+{
+  "agencies": 8,
+  "documents": 8,
+  "positions": 77,
+  "programs": 246,
+  "placements": 125,
+  "allocations": 622,
+  "quota": 10525,
+  "official_quota": 12532,
+  "pages": 186,
+  "verified_pages": 186,
+  "years": [
+    2026
+  ],
+  "by_agency": [
+    {
+      "key": "Mahkamah Agung Republik Indonesia",
+      "label": "Mahkamah Agung Republik Indonesia",
+      "quota": 4430,
+      "allocations": 22
+    },
+    {
+      "key": "Kejaksaan Republik Indonesia",
+      "label": "Kejaksaan Republik Indonesia",
+      "quota": 1660,
+      "allocations": 30
+    },
+    {
+      "key": "Kementerian Hukum Republik Indonesia",
+      "label": "Kementerian Hukum Republik Indonesia",
+      "quota": 1297,
+      "allocations": 45
+    },
+    {
+      "key": "Kementerian Hak Asasi Manusia Republik Indonesia",
+      "label": "Kementerian Hak Asasi Manusia Republik Indonesia",
+      "quota": 1000,
+      "allocations": 15
+    },
+    {
+      "key": "Kementerian Koperasi",
+      "label": "Kementerian Koperasi",
+      "quota": 986,
+      "allocations": 274
+    },
+    {
+      "key": "Badan Pemeriksa Keuangan Republik Indonesia",
+      "label": "Badan Pemeriksa Keuangan Republik Indonesia",
+      "quota": 952,
+      "allocations": 234
+    },
+    {
+      "key": "Badan Siber dan Sandi Negara",
+      "label": "Badan Siber dan Sandi Negara",
+      "quota": 200,
+      "allocations": 2
+    }
+  ],
+  "by_province": [
+    {
+      "key": "Tidak dirinci",
+      "label": "Tidak dirinci",
+      "quota": 10102,
+      "allocations": 410
+    },
+    {
+      "key": "Papua Pegunungan",
+      "label": "Papua Pegunungan",
+      "quota": 41,
+      "allocations": 16
+    },
+    {
+      "key": "Papua Tengah",
+      "label": "Papua Tengah",
+      "quota": 31,
+      "allocations": 16
+    },
+    {
+      "key": "Papua Barat Daya",
+      "label": "Papua Barat Daya",
+      "quota": 25,
+      "allocations": 14
+    },
+    {
+      "key": "Nusa Tenggara Timur",
+      "label": "Nusa Tenggara Timur",
+      "quota": 23,
+      "allocations": 9
+    },
+    {
+      "key": "Maluku Utara",
+      "label": "Maluku Utara",
+      "quota": 22,
+      "allocations": 9
+    },
+    {
+      "key": "Maluku",
+      "label": "Maluku",
+      "quota": 20,
+      "allocations": 10
+    },
+    {
+      "key": "Papua Selatan",
+      "label": "Papua Selatan",
+      "quota": 17,
+      "allocations": 13
+    },
+    {
+      "key": "Papua",
+      "label": "Papua",
+      "quota": 16,
+      "allocations": 12
+    },
+    {
+      "key": "Papua Barat",
+      "label": "Papua Barat",
+      "quota": 15,
+      "allocations": 12
+    },
+    {
+      "key": "Aceh",
+      "label": "Aceh",
+      "quota": 14,
+      "allocations": 5
+    },
+    {
+      "key": "Sulawesi Selatan",
+      "label": "Sulawesi Selatan",
+      "quota": 14,
+      "allocations": 7
+    },
+    {
+      "key": "Kalimantan Selatan",
+      "label": "Kalimantan Selatan",
+      "quota": 10,
+      "allocations": 5
+    },
+    {
+      "key": "Kalimantan Tengah",
+      "label": "Kalimantan Tengah",
+      "quota": 10,
+      "allocations": 4
+    },
+    {
+      "key": "Kalimantan Timur",
+      "label": "Kalimantan Timur",
+      "quota": 10,
+      "allocations": 6
+    },
+    {
+      "key": "Sulawesi Tenggara",
+      "label": "Sulawesi Tenggara",
+      "quota": 10,
+      "allocations": 6
+    },
+    {
+      "key": "Kalimantan Barat",
+      "label": "Kalimantan Barat",
+      "quota": 9,
+      "allocations": 5
+    },
+    {
+      "key": "Sumatera Barat",
+      "label": "Sumatera Barat",
+      "quota": 9,
+      "allocations": 3
+    },
+    {
+      "key": "Sumatera Utara",
+      "label": "Sumatera Utara",
+      "quota": 9,
+      "allocations": 4
+    },
+    {
+      "key": "Gorontalo",
+      "label": "Gorontalo",
+      "quota": 8,
+      "allocations": 5
+    },
+    {
+      "key": "Kalimantan Utara",
+      "label": "Kalimantan Utara",
+      "quota": 8,
+      "allocations": 5
+    },
+    {
+      "key": "Kepulauan Bangka Belitung",
+      "label": "Kepulauan Bangka Belitung",
+      "quota": 8,
+      "allocations": 2
+    },
+    {
+      "key": "Sulawesi Barat",
+      "label": "Sulawesi Barat",
+      "quota": 8,
+      "allocations": 2
+    },
+    {
+      "key": "Sulawesi Tengah",
+      "label": "Sulawesi Tengah",
+      "quota": 8,
+      "allocations": 3
+    },
+    {
+      "key": "Banten",
+      "label": "Banten",
+      "quota": 7,
+      "allocations": 3
+    },
+    {
+      "key": "Jambi",
+      "label": "Jambi",
+      "quota": 7,
+      "allocations": 3
+    },
+    {
+      "key": "Nusa Tenggara Barat",
+      "label": "Nusa Tenggara Barat",
+      "quota": 7,
+      "allocations": 4
+    },
+    {
+      "key": "Bali",
+      "label": "Bali",
+      "quota": 6,
+      "allocations": 3
+    },
+    {
+      "key": "Bengkulu",
+      "label": "Bengkulu",
+      "quota": 6,
+      "allocations": 3
+    },
+    {
+      "key": "Kepulauan Riau",
+      "label": "Kepulauan Riau",
+      "quota": 6,
+      "allocations": 2
+    },
+    {
+      "key": "Sulawesi Utara",
+      "label": "Sulawesi Utara",
+      "quota": 6,
+      "allocations": 3
+    },
+    {
+      "key": "Lampung",
+      "label": "Lampung",
+      "quota": 5,
+      "allocations": 2
+    },
+    {
+      "key": "Riau",
+      "label": "Riau",
+      "quota": 5,
+      "allocations": 1
+    },
+    {
+      "key": "Daerah Istimewa Yogyakarta",
+      "label": "Daerah Istimewa Yogyakarta",
+      "quota": 4,
+      "allocations": 3
+    },
+    {
+      "key": "Daerah Khusus Jakarta",
+      "label": "Daerah Khusus Jakarta",
+      "quota": 4,
+      "allocations": 2
+    },
+    {
+      "key": "Jawa Barat",
+      "label": "Jawa Barat",
+      "quota": 4,
+      "allocations": 3
+    },
+    {
+      "key": "Jawa Tengah",
+      "label": "Jawa Tengah",
+      "quota": 4,
+      "allocations": 3
+    },
+    {
+      "key": "Sumatera Selatan",
+      "label": "Sumatera Selatan",
+      "quota": 4,
+      "allocations": 2
+    },
+    {
+      "key": "Jawa Timur",
+      "label": "Jawa Timur",
+      "quota": 3,
+      "allocations": 2
+    }
+  ],
+  "by_need": [
+    {
+      "key": "general",
+      "label": "Umum",
+      "quota": 9997,
+      "allocations": 512
+    },
+    {
+      "key": "disability",
+      "label": "Penyandang Disabilitas",
+      "quota": 218,
+      "allocations": 53
+    },
+    {
+      "key": "papua",
+      "label": "Putra/Putri Papua",
+      "quota": 178,
+      "allocations": 31
+    },
+    {
+      "key": "cumlaude",
+      "label": "Lulusan Terbaik (Cum Laude)",
+      "quota": 132,
+      "allocations": 26
+    }
+  ],
+  "by_level": [
+    {
+      "key": "S1",
+      "label": "S1",
+      "quota": 7227,
+      "allocations": 395
+    },
+    {
+      "key": "D4",
+      "label": "D4",
+      "quota": 1573,
+      "allocations": 164
+    },
+    {
+      "key": "D3",
+      "label": "D3",
+      "quota": 1503,
+      "allocations": 194
+    },
+    {
+      "key": "SLTA",
+      "label": "SLTA",
+      "quota": 1353,
+      "allocations": 5
+    },
+    {
+      "key": "MA",
+      "label": "MA",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "SMA",
+      "label": "SMA",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "SMK",
+      "label": "SMK",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Profesi",
+      "label": "Profesi",
+      "quota": 199,
+      "allocations": 19
+    },
+    {
+      "key": "S2",
+      "label": "S2",
+      "quota": 40,
+      "allocations": 5
+    },
+    {
+      "key": "Subspesialis",
+      "label": "Subspesialis",
+      "quota": 2,
+      "allocations": 1
+    }
+  ],
+  "by_position": [
+    {
+      "key": "Pengadministrasi Perkantoran/Petugas Pengamanan Persidangan(SLTA Sederajat)",
+      "label": "Pengadministrasi Perkantoran/Petugas Pengamanan Persidangan(SLTA Sederajat)",
+      "quota": 906,
+      "allocations": 1
+    },
+    {
+      "key": "Analis Perkara Peradilan/Calon Hakim Peradilan Umum",
+      "label": "Analis Perkara Peradilan/Calon Hakim Peradilan Umum",
+      "quota": 850,
+      "allocations": 2
+    },
+    {
+      "key": "Penelaah Teknis Kebijakan",
+      "label": "Penelaah Teknis Kebijakan",
+      "quota": 829,
+      "allocations": 37
+    },
+    {
+      "key": "Penata Kelola Sistem dan Teknologi Informasi",
+      "label": "Penata Kelola Sistem dan Teknologi Informasi",
+      "quota": 716,
+      "allocations": 2
+    },
+    {
+      "key": "Pengadministrasi Perkantoran",
+      "label": "Pengadministrasi Perkantoran",
+      "quota": 647,
+      "allocations": 6
+    },
+    {
+      "key": "Pengolah Data dan Informasi",
+      "label": "Pengolah Data dan Informasi",
+      "quota": 644,
+      "allocations": 69
+    },
+    {
+      "key": "Analis Hak Asasi Manusia Ahli Pertama",
+      "label": "Analis Hak Asasi Manusia Ahli Pertama",
+      "quota": 639,
+      "allocations": 3
+    },
+    {
+      "key": "Analis Perkara Peradilan/Calon Hakim Peradilan Agama",
+      "label": "Analis Perkara Peradilan/Calon Hakim Peradilan Agama",
+      "quota": 600,
+      "allocations": 2
+    },
+    {
+      "key": "Jaksa Ahli Pertama",
+      "label": "Jaksa Ahli Pertama",
+      "quota": 600,
+      "allocations": 3
+    },
+    {
+      "key": "Pengawas Koperasi Ahli Pertama",
+      "label": "Pengawas Koperasi Ahli Pertama",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Pemeriksa Ahli Pertama",
+      "label": "Pemeriksa Ahli Pertama",
+      "quota": 570,
+      "allocations": 116
+    },
+    {
+      "key": "Pranata Komputer Terampil",
+      "label": "Pranata Komputer Terampil",
+      "quota": 538,
+      "allocations": 21
+    },
+    {
+      "key": "Sandiman Ahli Pertama",
+      "label": "Sandiman Ahli Pertama",
+      "quota": 260,
+      "allocations": 3
+    },
+    {
+      "key": "Pranata Komputer Ahli Pertama",
+      "label": "Pranata Komputer Ahli Pertama",
+      "quota": 245,
+      "allocations": 28
+    },
+    {
+      "key": "Analis Perkara Peradilan/Calon Hakim Peradilan Tata Usaha Negara",
+      "label": "Analis Perkara Peradilan/Calon Hakim Peradilan Tata Usaha Negara",
+      "quota": 150,
+      "allocations": 1
+    },
+    {
+      "key": "Perancang Peraturan Perundang-undangan Ahli Pertama",
+      "label": "Perancang Peraturan Perundang-undangan Ahli Pertama",
+      "quota": 136,
+      "allocations": 6
+    },
+    {
+      "key": "Analis Kekayaan Intelektual Ahli Pertama",
+      "label": "Analis Kekayaan Intelektual Ahli Pertama",
+      "quota": 134,
+      "allocations": 4
+    },
+    {
+      "key": "Analis Hukum Ahli Pertama",
+      "label": "Analis Hukum Ahli Pertama",
+      "quota": 124,
+      "allocations": 13
+    },
+    {
+      "key": "Penata Keprotokolan",
+      "label": "Penata Keprotokolan",
+      "quota": 120,
+      "allocations": 1
+    },
+    {
+      "key": "Pengelola Penanganan Perkara",
+      "label": "Pengelola Penanganan Perkara",
+      "quota": 100,
+      "allocations": 1
+    },
+    {
+      "key": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+      "label": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+      "quota": 95,
+      "allocations": 9
+    },
+    {
+      "key": "Penyuluh Hukum Ahli Pertama",
+      "label": "Penyuluh Hukum Ahli Pertama",
+      "quota": 90,
+      "allocations": 6
+    },
+    {
+      "key": "Analis Kebijakan Ahli Pertama",
+      "label": "Analis Kebijakan Ahli Pertama",
+      "quota": 84,
+      "allocations": 31
+    },
+    {
+      "key": "Penata Kelola Informatika Sistem Pemerintahan Berbasis Elektronik (SPBE) Ahli Pertama",
+      "label": "Penata Kelola Informatika Sistem Pemerintahan Berbasis Elektronik (SPBE) Ahli Pertama",
+      "quota": 76,
+      "allocations": 4
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter (Umum)",
+      "label": "Dokter Ahli Pertama - Dokter (Umum)",
+      "quota": 74,
+      "allocations": 1
+    },
+    {
+      "key": "Pengolah Data Dan Informasi",
+      "label": "Pengolah Data Dan Informasi",
+      "quota": 50,
+      "allocations": 43
+    },
+    {
+      "key": "Arsiparis Terampil",
+      "label": "Arsiparis Terampil",
+      "quota": 48,
+      "allocations": 32
+    },
+    {
+      "key": "Konselor SDM",
+      "label": "Konselor SDM",
+      "quota": 45,
+      "allocations": 1
+    },
+    {
+      "key": "Perawat Terampil",
+      "label": "Perawat Terampil",
+      "quota": 45,
+      "allocations": 2
+    },
+    {
+      "key": "Pranata Hubungan Masyarakat Ahli Pertama",
+      "label": "Pranata Hubungan Masyarakat Ahli Pertama",
+      "quota": 44,
+      "allocations": 18
+    },
+    {
+      "key": "Pemeriksa Paten Ahli Pertama",
+      "label": "Pemeriksa Paten Ahli Pertama",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Auditor Ahli Pertama",
+      "label": "Auditor Ahli Pertama",
+      "quota": 39,
+      "allocations": 3
+    },
+    {
+      "key": "Perawat Ahli Pertama",
+      "label": "Perawat Ahli Pertama",
+      "quota": 37,
+      "allocations": 1
+    },
+    {
+      "key": "Widyaiswara Ahli Pertama",
+      "label": "Widyaiswara Ahli Pertama",
+      "quota": 37,
+      "allocations": 3
+    },
+    {
+      "key": "Apoteker Ahli Pertama",
+      "label": "Apoteker Ahli Pertama",
+      "quota": 27,
+      "allocations": 2
+    },
+    {
+      "key": "Pengembang Kewirausahaan Ahli Pertama",
+      "label": "Pengembang Kewirausahaan Ahli Pertama",
+      "quota": 26,
+      "allocations": 9
+    },
+    {
+      "key": "Asisten Apoteker Terampil",
+      "label": "Asisten Apoteker Terampil",
+      "quota": 22,
+      "allocations": 1
+    },
+    {
+      "key": "Pemeriksa Merek Ahli Pertama",
+      "label": "Pemeriksa Merek Ahli Pertama",
+      "quota": 20,
+      "allocations": 3
+    },
+    {
+      "key": "Dokter Gigi Ahli Pertama - Dokter Gigi (Umum)",
+      "label": "Dokter Gigi Ahli Pertama - Dokter Gigi (Umum)",
+      "quota": 19,
+      "allocations": 1
+    },
+    {
+      "key": "Arsiparis Ahli Pertama",
+      "label": "Arsiparis Ahli Pertama",
+      "quota": 18,
+      "allocations": 16
+    },
+    {
+      "key": "Pranata Laboratorium Kesehatan Terampil",
+      "label": "Pranata Laboratorium Kesehatan Terampil",
+      "quota": 15,
+      "allocations": 1
+    },
+    {
+      "key": "Psikolog Klinis Ahli Pertama",
+      "label": "Psikolog Klinis Ahli Pertama",
+      "quota": 15,
+      "allocations": 1
+    },
+    {
+      "key": "Statistisi Ahli Pertama",
+      "label": "Statistisi Ahli Pertama",
+      "quota": 15,
+      "allocations": 10
+    },
+    {
+      "key": "Penata Laksana Barang Terampil",
+      "label": "Penata Laksana Barang Terampil",
+      "quota": 13,
+      "allocations": 5
+    },
+    {
+      "key": "Analis Anggaran Ahli Pertama",
+      "label": "Analis Anggaran Ahli Pertama",
+      "quota": 12,
+      "allocations": 7
+    },
+    {
+      "key": "Pemeriksa Desain Industri Ahli Pertama",
+      "label": "Pemeriksa Desain Industri Ahli Pertama",
+      "quota": 10,
+      "allocations": 3
+    },
+    {
+      "key": "Pranata Keuangan APBN Terampil",
+      "label": "Pranata Keuangan APBN Terampil",
+      "quota": 10,
+      "allocations": 10
+    },
+    {
+      "key": "Analis Pengelola Keuangan APBN Ahli Pertama",
+      "label": "Analis Pengelola Keuangan APBN Ahli Pertama",
+      "quota": 9,
+      "allocations": 6
+    },
+    {
+      "key": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "label": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "quota": 9,
+      "allocations": 5
+    },
+    {
+      "key": "Perencana Ahli Pertama",
+      "label": "Perencana Ahli Pertama",
+      "quota": 8,
+      "allocations": 6
+    },
+    {
+      "key": "Terapis Gigi dan Mulut Terampil",
+      "label": "Terapis Gigi dan Mulut Terampil",
+      "quota": 8,
+      "allocations": 2
+    },
+    {
+      "key": "Analis Kerja Sama Ahli Pertama",
+      "label": "Analis Kerja Sama Ahli Pertama",
+      "quota": 5,
+      "allocations": 1
+    },
+    {
+      "key": "Asesor SDMA Ahli Pertama",
+      "label": "Asesor SDMA Ahli Pertama",
+      "quota": 5,
+      "allocations": 1
+    },
+    {
+      "key": "PENATA Keprotokolan",
+      "label": "PENATA Keprotokolan",
+      "quota": 5,
+      "allocations": 1
+    },
+    {
+      "key": "Penerjemah Ahli Pertama",
+      "label": "Penerjemah Ahli Pertama",
+      "quota": 5,
+      "allocations": 3
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Kedokteran Forensik dan Medikolegal",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Kedokteran Forensik dan Medikolegal",
+      "quota": 4,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Kedokteran Jiwa atau Psikiatri",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Kedokteran Jiwa atau Psikiatri",
+      "quota": 4,
+      "allocations": 1
+    },
+    {
+      "key": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "label": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "quota": 4,
+      "allocations": 4
+    },
+    {
+      "key": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+      "label": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+      "quota": 3,
+      "allocations": 2
+    },
+    {
+      "key": "Dosen Asisten Ahli",
+      "label": "Dosen Asisten Ahli",
+      "quota": 3,
+      "allocations": 2
+    },
+    {
+      "key": "Asesor Sumber Daya Manusia Aparatur Ahli Pertama",
+      "label": "Asesor Sumber Daya Manusia Aparatur Ahli Pertama",
+      "quota": 2,
+      "allocations": 2
+    },
+    {
+      "key": "Auditor Terampil",
+      "label": "Auditor Terampil",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Muda - Dokter Sub Spesialis Neurologi- Neurovaskular, Neurointervensi, Imaging, Otologi, Oftalmologi",
+      "label": "Dokter Ahli Muda - Dokter Sub Spesialis Neurologi- Neurovaskular, Neurointervensi, Imaging, Otologi, Oftalmologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama",
+      "label": "Dokter Ahli Pertama",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Anak",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Anak",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Bedah",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Bedah",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Kedokteran Fisik dan Rehabilitasi",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Kedokteran Fisik dan Rehabilitasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Orthopaedi dan Traumatologi",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Orthopaedi dan Traumatologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Radiologi",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Radiologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Urologi",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Urologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Gigi Ahli Pertama",
+      "label": "Dokter Gigi Ahli Pertama",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Pengelola Keprotokolan",
+      "label": "Pengelola Keprotokolan",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Perancang Perundang-undangan Ahli Pertama",
+      "label": "Perancang Perundang-undangan Ahli Pertama",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Pranata Hubungan Masyarakat Terampil",
+      "label": "Pranata Hubungan Masyarakat Terampil",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Asesor SDM Aparatur Ahli Pertama",
+      "label": "Asesor SDM Aparatur Ahli Pertama",
+      "quota": 1,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Obstetri dan Ginekologi",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Obstetri dan Ginekologi",
+      "quota": 1,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Ahli Pertama - Dokter Spesialis Patologi Klinik",
+      "label": "Dokter Ahli Pertama - Dokter Spesialis Patologi Klinik",
+      "quota": 1,
+      "allocations": 1
+    },
+    {
+      "key": "Fisikawan Medis Ahli Pertama",
+      "label": "Fisikawan Medis Ahli Pertama",
+      "quota": 1,
+      "allocations": 1
+    },
+    {
+      "key": "Terapis Gigi dan Mulut Ahli Pertama",
+      "label": "Terapis Gigi dan Mulut Ahli Pertama",
+      "quota": 1,
+      "allocations": 1
+    }
+  ],
+  "by_program": [
+    {
+      "key": "Ilmu Hukum",
+      "label": "Ilmu Hukum",
+      "quota": 4543,
+      "allocations": 98
+    },
+    {
+      "key": "Hukum",
+      "label": "Hukum",
+      "quota": 4411,
+      "allocations": 102
+    },
+    {
+      "key": "Manajemen",
+      "label": "Manajemen",
+      "quota": 2311,
+      "allocations": 202
+    },
+    {
+      "key": "Administrasi Publik",
+      "label": "Administrasi Publik",
+      "quota": 2224,
+      "allocations": 170
+    },
+    {
+      "key": "Teknik Informatika",
+      "label": "Teknik Informatika",
+      "quota": 2104,
+      "allocations": 115
+    },
+    {
+      "key": "Sistem Informasi",
+      "label": "Sistem Informasi",
+      "quota": 1939,
+      "allocations": 101
+    },
+    {
+      "key": "Teknologi Informasi",
+      "label": "Teknologi Informasi",
+      "quota": 1872,
+      "allocations": 65
+    },
+    {
+      "key": "Akuntansi",
+      "label": "Akuntansi",
+      "quota": 1834,
+      "allocations": 256
+    },
+    {
+      "key": "Administrasi Negara",
+      "label": "Administrasi Negara",
+      "quota": 1541,
+      "allocations": 141
+    },
+    {
+      "key": "Ilmu Komputer",
+      "label": "Ilmu Komputer",
+      "quota": 1467,
+      "allocations": 51
+    },
+    {
+      "key": "Ilmu Ekonomi",
+      "label": "Ilmu Ekonomi",
+      "quota": 1333,
+      "allocations": 47
+    },
+    {
+      "key": "Informatika",
+      "label": "Informatika",
+      "quota": 1182,
+      "allocations": 10
+    },
+    {
+      "key": "Akuntansi Sektor Publik",
+      "label": "Akuntansi Sektor Publik",
+      "quota": 1170,
+      "allocations": 140
+    },
+    {
+      "key": "Komputer",
+      "label": "Komputer",
+      "quota": 1161,
+      "allocations": 7
+    },
+    {
+      "key": "Teknik Komputer",
+      "label": "Teknik Komputer",
+      "quota": 1146,
+      "allocations": 51
+    },
+    {
+      "key": "Ekonomi",
+      "label": "Ekonomi",
+      "quota": 1132,
+      "allocations": 118
+    },
+    {
+      "key": "Hukum Ekonomi Syariah",
+      "label": "Hukum Ekonomi Syariah",
+      "quota": 1132,
+      "allocations": 9
+    },
+    {
+      "key": "Hukum Ekonomi Islam",
+      "label": "Hukum Ekonomi Islam",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Ekonomi Syari`Ah",
+      "label": "Hukum Ekonomi Syari`Ah",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Ekonomi Syariah (Mu`Amalah)",
+      "label": "Hukum Ekonomi Syariah (Mu`Amalah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Ekonomi Syariah (Syariah)",
+      "label": "Hukum Ekonomi Syariah (Syariah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Keluarga",
+      "label": "Hukum Keluarga",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Keluarga (Ahwal Syakhsiyyah)",
+      "label": "Hukum Keluarga (Ahwal Syakhsiyyah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Keluarga (Akhwal Syaksiyah)",
+      "label": "Hukum Keluarga (Akhwal Syaksiyah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Keluarga Islam",
+      "label": "Hukum Keluarga Islam",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Keluarga Islam (Ahwal Al-Syakhsiyah)",
+      "label": "Hukum Keluarga Islam (Ahwal Al-Syakhsiyah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Keluarga Islam (Ahwal Asy-Syakhsiyah)",
+      "label": "Hukum Keluarga Islam (Ahwal Asy-Syakhsiyah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Keluarga Islam (Akhwal Syaksiyah)",
+      "label": "Hukum Keluarga Islam (Akhwal Syaksiyah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Pidana (Jinayah)",
+      "label": "Hukum Pidana (Jinayah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Pidana Islam (Jinayah)",
+      "label": "Hukum Pidana Islam (Jinayah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Tata Negara",
+      "label": "Hukum Tata Negara",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Tata Negara Dan Pidana Islam",
+      "label": "Hukum Tata Negara Dan Pidana Islam",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Hukum Tata Negara Islam (Siyasah)",
+      "label": "Hukum Tata Negara Islam (Siyasah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Jinayah",
+      "label": "Jinayah",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Jinayah Siyasah",
+      "label": "Jinayah Siyasah",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Muamalah Jinayah",
+      "label": "Muamalah Jinayah",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Perbandingan Mazhab",
+      "label": "Perbandingan Mazhab",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Perbandingan Mazhab Dan Hukum",
+      "label": "Perbandingan Mazhab Dan Hukum",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Pidana Islam",
+      "label": "Pidana Islam",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Siyasah Jinayah",
+      "label": "Siyasah Jinayah",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Syar'Iyah (Ahwal Syakhsiyah/Jinayah/Siyasah Syar'Iyah/Muamalah)",
+      "label": "Syar'Iyah (Ahwal Syakhsiyah/Jinayah/Siyasah Syar'Iyah/Muamalah)",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Syariah Perbandingan Mazhab",
+      "label": "Syariah Perbandingan Mazhab",
+      "quota": 1110,
+      "allocations": 3
+    },
+    {
+      "key": "Administrasi Bisnis",
+      "label": "Administrasi Bisnis",
+      "quota": 1092,
+      "allocations": 95
+    },
+    {
+      "key": "Ilmu Pemerintahan",
+      "label": "Ilmu Pemerintahan",
+      "quota": 880,
+      "allocations": 12
+    },
+    {
+      "key": "Hubungan Internasional",
+      "label": "Hubungan Internasional",
+      "quota": 859,
+      "allocations": 10
+    },
+    {
+      "key": "Ekonomi Pembangunan",
+      "label": "Ekonomi Pembangunan",
+      "quota": 853,
+      "allocations": 99
+    },
+    {
+      "key": "Manajemen Keuangan",
+      "label": "Manajemen Keuangan",
+      "quota": 802,
+      "allocations": 35
+    },
+    {
+      "key": "Sastra Inggris",
+      "label": "Sastra Inggris",
+      "quota": 799,
+      "allocations": 12
+    },
+    {
+      "key": "Ilmu Politik",
+      "label": "Ilmu Politik",
+      "quota": 785,
+      "allocations": 11
+    },
+    {
+      "key": "Psikologi",
+      "label": "Psikologi",
+      "quota": 733,
+      "allocations": 15
+    },
+    {
+      "key": "Kebijakan Publik",
+      "label": "Kebijakan Publik",
+      "quota": 676,
+      "allocations": 6
+    },
+    {
+      "key": "Ekonomi Koperasi",
+      "label": "Ekonomi Koperasi",
+      "quota": 612,
+      "allocations": 31
+    },
+    {
+      "key": "Pendidikan Koperasi",
+      "label": "Pendidikan Koperasi",
+      "quota": 612,
+      "allocations": 31
+    },
+    {
+      "key": "Ekonomi Syariah",
+      "label": "Ekonomi Syariah",
+      "quota": 591,
+      "allocations": 25
+    },
+    {
+      "key": "Akuntansi Bisnis Digital",
+      "label": "Akuntansi Bisnis Digital",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Akuntansi Lembaga Keuangan Syariah",
+      "label": "Akuntansi Lembaga Keuangan Syariah",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Akuntansi Syariah",
+      "label": "Akuntansi Syariah",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Analisis Keuangan",
+      "label": "Analisis Keuangan",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Ekonomi Dan Keuangan Syariah",
+      "label": "Ekonomi Dan Keuangan Syariah",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Ekonomi Manajemen",
+      "label": "Ekonomi Manajemen",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Perbankan Dan Keuangan Digital",
+      "label": "Perbankan Dan Keuangan Digital",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Perbankan Syariah",
+      "label": "Perbankan Syariah",
+      "quota": 586,
+      "allocations": 22
+    },
+    {
+      "key": "Ilmu Informatika",
+      "label": "Ilmu Informatika",
+      "quota": 472,
+      "allocations": 32
+    },
+    {
+      "key": "Ilmu Komunikasi",
+      "label": "Ilmu Komunikasi",
+      "quota": 374,
+      "allocations": 27
+    },
+    {
+      "key": "Sistem Komputer",
+      "label": "Sistem Komputer",
+      "quota": 266,
+      "allocations": 4
+    },
+    {
+      "key": "Kearsipan",
+      "label": "Kearsipan",
+      "quota": 263,
+      "allocations": 19
+    },
+    {
+      "key": "Administrasi",
+      "label": "Administrasi",
+      "quota": 262,
+      "allocations": 37
+    },
+    {
+      "key": "Keamanan Sistem Informasi",
+      "label": "Keamanan Sistem Informasi",
+      "quota": 260,
+      "allocations": 3
+    },
+    {
+      "key": "Rekayasa Keamanan Siber",
+      "label": "Rekayasa Keamanan Siber",
+      "quota": 260,
+      "allocations": 3
+    },
+    {
+      "key": "Rekayasa Kriptografi",
+      "label": "Rekayasa Kriptografi",
+      "quota": 260,
+      "allocations": 3
+    },
+    {
+      "key": "Rekayasa Perangkat Keras Kriptografi",
+      "label": "Rekayasa Perangkat Keras Kriptografi",
+      "quota": 260,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Komputer dan Jaringan",
+      "label": "Teknik Komputer dan Jaringan",
+      "quota": 260,
+      "allocations": 3
+    },
+    {
+      "key": "Manajemen Informasi Dan Dokumen",
+      "label": "Manajemen Informasi Dan Dokumen",
+      "quota": 245,
+      "allocations": 3
+    },
+    {
+      "key": "Rekayasa Perangkat Lunak",
+      "label": "Rekayasa Perangkat Lunak",
+      "quota": 232,
+      "allocations": 21
+    },
+    {
+      "key": "Manajemen Perkantoran",
+      "label": "Manajemen Perkantoran",
+      "quota": 205,
+      "allocations": 7
+    },
+    {
+      "key": "Administrasi Kesekretariatan",
+      "label": "Administrasi Kesekretariatan",
+      "quota": 202,
+      "allocations": 4
+    },
+    {
+      "key": "Administrasi Pemerintahan",
+      "label": "Administrasi Pemerintahan",
+      "quota": 202,
+      "allocations": 3
+    },
+    {
+      "key": "Administrasi Keuangan",
+      "label": "Administrasi Keuangan",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Administrasi Niaga",
+      "label": "Administrasi Niaga",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Administrasi Pembangunan",
+      "label": "Administrasi Pembangunan",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Administrasi Perkantoran",
+      "label": "Administrasi Perkantoran",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Administrasi Tata Perkantoran",
+      "label": "Administrasi Tata Perkantoran",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Audio Video",
+      "label": "Audio Video",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Elektro",
+      "label": "Elektro",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Elektronika",
+      "label": "Elektronika",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Informatika Jurusan Komputer Teknik Jaringan",
+      "label": "Informatika Jurusan Komputer Teknik Jaringan",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Ipa",
+      "label": "Ipa",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Keuangan",
+      "label": "Keuangan",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Manajemen Akuntansi",
+      "label": "Manajemen Akuntansi",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Manajemen Bisnis",
+      "label": "Manajemen Bisnis",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Manajemen Informasi",
+      "label": "Manajemen Informasi",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Manajemen Kepegawaian",
+      "label": "Manajemen Kepegawaian",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Manajemen Sistem Informasi",
+      "label": "Manajemen Sistem Informasi",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Manajemen Teknik Informatika",
+      "label": "Manajemen Teknik Informatika",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Semua jurusan",
+      "label": "Semua jurusan",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Teknik Audio Video",
+      "label": "Teknik Audio Video",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Teknik Elektronika Industri",
+      "label": "Teknik Elektronika Industri",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Teknik Elektronika Komunikasi",
+      "label": "Teknik Elektronika Komunikasi",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Teknik Informasi dan Komunikasi",
+      "label": "Teknik Informasi dan Komunikasi",
+      "quota": 200,
+      "allocations": 2
+    },
+    {
+      "key": "Teknik Komputer dan",
+      "label": "Teknik Komputer dan",
+      "quota": 200,
+      "allocations": 4
+    },
+    {
+      "key": "Farmasi",
+      "label": "Farmasi",
+      "quota": 196,
+      "allocations": 8
+    },
+    {
+      "key": "Statistika",
+      "label": "Statistika",
+      "quota": 193,
+      "allocations": 50
+    },
+    {
+      "key": "Bahasa Inggris",
+      "label": "Bahasa Inggris",
+      "quota": 185,
+      "allocations": 38
+    },
+    {
+      "key": "Teknik Mesin",
+      "label": "Teknik Mesin",
+      "quota": 178,
+      "allocations": 10
+    },
+    {
+      "key": "Biologi",
+      "label": "Biologi",
+      "quota": 174,
+      "allocations": 7
+    },
+    {
+      "key": "Desain Komunikasi Visual",
+      "label": "Desain Komunikasi Visual",
+      "quota": 167,
+      "allocations": 10
+    },
+    {
+      "key": "Teknik Sipil",
+      "label": "Teknik Sipil",
+      "quota": 151,
+      "allocations": 24
+    },
+    {
+      "key": "Ilmu Administrasi Negara",
+      "label": "Ilmu Administrasi Negara",
+      "quota": 138,
+      "allocations": 17
+    },
+    {
+      "key": "Teknik Elektro",
+      "label": "Teknik Elektro",
+      "quota": 138,
+      "allocations": 7
+    },
+    {
+      "key": "Desain Produk Industri",
+      "label": "Desain Produk Industri",
+      "quota": 134,
+      "allocations": 4
+    },
+    {
+      "key": "Kimia",
+      "label": "Kimia",
+      "quota": 134,
+      "allocations": 4
+    },
+    {
+      "key": "Musik",
+      "label": "Musik",
+      "quota": 134,
+      "allocations": 4
+    },
+    {
+      "key": "Sains Komunikasi",
+      "label": "Sains Komunikasi",
+      "quota": 134,
+      "allocations": 4
+    },
+    {
+      "key": "Seni Murni",
+      "label": "Seni Murni",
+      "quota": 134,
+      "allocations": 4
+    },
+    {
+      "key": "Ilmu Administrasi Publik",
+      "label": "Ilmu Administrasi Publik",
+      "quota": 120,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter",
+      "label": "Dokter",
+      "quota": 74,
+      "allocations": 1
+    },
+    {
+      "key": "Manajemen Informatika",
+      "label": "Manajemen Informatika",
+      "quota": 72,
+      "allocations": 55
+    },
+    {
+      "key": "Teknik Industri",
+      "label": "Teknik Industri",
+      "quota": 68,
+      "allocations": 5
+    },
+    {
+      "key": "Teknik Lingkungan",
+      "label": "Teknik Lingkungan",
+      "quota": 67,
+      "allocations": 5
+    },
+    {
+      "key": "Perikanan",
+      "label": "Perikanan",
+      "quota": 66,
+      "allocations": 12
+    },
+    {
+      "key": "Peternakan",
+      "label": "Peternakan",
+      "quota": 66,
+      "allocations": 12
+    },
+    {
+      "key": "Matematika",
+      "label": "Matematika",
+      "quota": 62,
+      "allocations": 50
+    },
+    {
+      "key": "Teknologi Komputer",
+      "label": "Teknologi Komputer",
+      "quota": 61,
+      "allocations": 37
+    },
+    {
+      "key": "Ilmu Manajemen",
+      "label": "Ilmu Manajemen",
+      "quota": 58,
+      "allocations": 5
+    },
+    {
+      "key": "Manajemen Dan Kebijakan Publik",
+      "label": "Manajemen Dan Kebijakan Publik",
+      "quota": 57,
+      "allocations": 32
+    },
+    {
+      "key": "Bisnis",
+      "label": "Bisnis",
+      "quota": 56,
+      "allocations": 33
+    },
+    {
+      "key": "Pendidikan Ekonomi",
+      "label": "Pendidikan Ekonomi",
+      "quota": 54,
+      "allocations": 39
+    },
+    {
+      "key": "Akuntansi Keuangan Publik",
+      "label": "Akuntansi Keuangan Publik",
+      "quota": 48,
+      "allocations": 27
+    },
+    {
+      "key": "Perpustakaan",
+      "label": "Perpustakaan",
+      "quota": 48,
+      "allocations": 32
+    },
+    {
+      "key": "Keperawatan",
+      "label": "Keperawatan",
+      "quota": 45,
+      "allocations": 2
+    },
+    {
+      "key": "Manajemen Sdm",
+      "label": "Manajemen Sdm",
+      "quota": 45,
+      "allocations": 1
+    },
+    {
+      "key": "Jurnalistik",
+      "label": "Jurnalistik",
+      "quota": 43,
+      "allocations": 18
+    },
+    {
+      "key": "Bioinformatika",
+      "label": "Bioinformatika",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Biokimia",
+      "label": "Biokimia",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Biomedik",
+      "label": "Biomedik",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Bioteknologi",
+      "label": "Bioteknologi",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Biomedis",
+      "label": "Teknik Biomedis",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Bioproses",
+      "label": "Teknik Bioproses",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Dirgantara",
+      "label": "Teknik Dirgantara",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Energi Terbarukan",
+      "label": "Teknik Energi Terbarukan",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Geologi",
+      "label": "Teknik Geologi",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Kelautan",
+      "label": "Teknik Kelautan",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Material",
+      "label": "Teknik Material",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Metalurgi",
+      "label": "Teknik Metalurgi",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Metalurgi dan Material",
+      "label": "Teknik Metalurgi dan Material",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Nuklir",
+      "label": "Teknik Nuklir",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Perkapalan",
+      "label": "Teknik Perkapalan",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Perminyakan",
+      "label": "Teknik Perminyakan",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Pertambangan",
+      "label": "Teknik Pertambangan",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Pertanian",
+      "label": "Teknik Pertanian",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Sistem Perkapalan",
+      "label": "Teknik Sistem Perkapalan",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknik Tekstil",
+      "label": "Teknik Tekstil",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknologi Pangan",
+      "label": "Teknologi Pangan",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Teknologi Pertanian",
+      "label": "Teknologi Pertanian",
+      "quota": 40,
+      "allocations": 3
+    },
+    {
+      "key": "Ners",
+      "label": "Ners",
+      "quota": 37,
+      "allocations": 1
+    },
+    {
+      "key": "Sistem Informasi Manajemen",
+      "label": "Sistem Informasi Manajemen",
+      "quota": 32,
+      "allocations": 2
+    },
+    {
+      "key": "Akuntansi Perpajakan",
+      "label": "Akuntansi Perpajakan",
+      "quota": 29,
+      "allocations": 11
+    },
+    {
+      "key": "Apoteker",
+      "label": "Apoteker",
+      "quota": 27,
+      "allocations": 2
+    },
+    {
+      "key": "Agribisnis",
+      "label": "Agribisnis",
+      "quota": 26,
+      "allocations": 9
+    },
+    {
+      "key": "Manajemen Agribisnis",
+      "label": "Manajemen Agribisnis",
+      "quota": 26,
+      "allocations": 9
+    },
+    {
+      "key": "Pendidikan Informatika",
+      "label": "Pendidikan Informatika",
+      "quota": 26,
+      "allocations": 9
+    },
+    {
+      "key": "Dokter Gigi",
+      "label": "Dokter Gigi",
+      "quota": 21,
+      "allocations": 2
+    },
+    {
+      "key": "Komunikasi",
+      "label": "Komunikasi",
+      "quota": 20,
+      "allocations": 15
+    },
+    {
+      "key": "Analis Farmasi",
+      "label": "Analis Farmasi",
+      "quota": 15,
+      "allocations": 1
+    },
+    {
+      "key": "Analis Farmasi dan Makanan",
+      "label": "Analis Farmasi dan Makanan",
+      "quota": 15,
+      "allocations": 1
+    },
+    {
+      "key": "Analis Kesehatan",
+      "label": "Analis Kesehatan",
+      "quota": 15,
+      "allocations": 1
+    },
+    {
+      "key": "Manajemen Sumber Daya Manusia",
+      "label": "Manajemen Sumber Daya Manusia",
+      "quota": 15,
+      "allocations": 11
+    },
+    {
+      "key": "Psikologi (Minat Psikologi Klinis)",
+      "label": "Psikologi (Minat Psikologi Klinis)",
+      "quota": 15,
+      "allocations": 1
+    },
+    {
+      "key": "Sains Data",
+      "label": "Sains Data",
+      "quota": 15,
+      "allocations": 10
+    },
+    {
+      "key": "Sains Data Spasial",
+      "label": "Sains Data Spasial",
+      "quota": 15,
+      "allocations": 10
+    },
+    {
+      "key": "Statistika Terapan",
+      "label": "Statistika Terapan",
+      "quota": 15,
+      "allocations": 10
+    },
+    {
+      "key": "Teknologi Laboratorium Medis",
+      "label": "Teknologi Laboratorium Medis",
+      "quota": 15,
+      "allocations": 1
+    },
+    {
+      "key": "Sistem Informasi Akuntansi",
+      "label": "Sistem Informasi Akuntansi",
+      "quota": 14,
+      "allocations": 6
+    },
+    {
+      "key": "Komputerisasi Akuntansi",
+      "label": "Komputerisasi Akuntansi",
+      "quota": 13,
+      "allocations": 13
+    },
+    {
+      "key": "Teknik Ekonomi Konstruksi",
+      "label": "Teknik Ekonomi Konstruksi",
+      "quota": 13,
+      "allocations": 5
+    },
+    {
+      "key": "Administrasi Pajak",
+      "label": "Administrasi Pajak",
+      "quota": 11,
+      "allocations": 2
+    },
+    {
+      "key": "Hukum Publik",
+      "label": "Hukum Publik",
+      "quota": 11,
+      "allocations": 3
+    },
+    {
+      "key": "Desain Produk",
+      "label": "Desain Produk",
+      "quota": 10,
+      "allocations": 3
+    },
+    {
+      "key": "Ilmu Kebijakan Publik",
+      "label": "Ilmu Kebijakan Publik",
+      "quota": 10,
+      "allocations": 1
+    },
+    {
+      "key": "Ilmu Sosial Politik",
+      "label": "Ilmu Sosial Politik",
+      "quota": 10,
+      "allocations": 1
+    },
+    {
+      "key": "Kriya",
+      "label": "Kriya",
+      "quota": 10,
+      "allocations": 3
+    },
+    {
+      "key": "Pemerintahan",
+      "label": "Pemerintahan",
+      "quota": 10,
+      "allocations": 1
+    },
+    {
+      "key": "Seni Kriya",
+      "label": "Seni Kriya",
+      "quota": 10,
+      "allocations": 3
+    },
+    {
+      "key": "Seni Rupa",
+      "label": "Seni Rupa",
+      "quota": 10,
+      "allocations": 3
+    },
+    {
+      "key": "Seni Rupa Murni",
+      "label": "Seni Rupa Murni",
+      "quota": 10,
+      "allocations": 3
+    },
+    {
+      "key": "Keperawatan Gigi",
+      "label": "Keperawatan Gigi",
+      "quota": 9,
+      "allocations": 3
+    },
+    {
+      "key": "Kesehatan Gigi",
+      "label": "Kesehatan Gigi",
+      "quota": 9,
+      "allocations": 3
+    },
+    {
+      "key": "Manajemen Pemerintahan",
+      "label": "Manajemen Pemerintahan",
+      "quota": 9,
+      "allocations": 5
+    },
+    {
+      "key": "Manajemen Sumber Daya Manusia Aparatur",
+      "label": "Manajemen Sumber Daya Manusia Aparatur",
+      "quota": 8,
+      "allocations": 4
+    },
+    {
+      "key": "Statistik",
+      "label": "Statistik",
+      "quota": 8,
+      "allocations": 6
+    },
+    {
+      "key": "Kesehatan Gigi dan Mulut",
+      "label": "Kesehatan Gigi dan Mulut",
+      "quota": 7,
+      "allocations": 1
+    },
+    {
+      "key": "Manajemen Pajak",
+      "label": "Manajemen Pajak",
+      "quota": 7,
+      "allocations": 6
+    },
+    {
+      "key": "Terapis Gigi dan Mulut",
+      "label": "Terapis Gigi dan Mulut",
+      "quota": 7,
+      "allocations": 1
+    },
+    {
+      "key": "Arsitektur",
+      "label": "Arsitektur",
+      "quota": 5,
+      "allocations": 1
+    },
+    {
+      "key": "Desain Grafis",
+      "label": "Desain Grafis",
+      "quota": 5,
+      "allocations": 2
+    },
+    {
+      "key": "Komunikasi Massa",
+      "label": "Komunikasi Massa",
+      "quota": 5,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Kedokteran Forensik dan Medikolegal",
+      "label": "Dokter Spesialis Kedokteran Forensik dan Medikolegal",
+      "quota": 4,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Kedokteran Jiwa atau Psikiatri",
+      "label": "Dokter Spesialis Kedokteran Jiwa atau Psikiatri",
+      "quota": 4,
+      "allocations": 1
+    },
+    {
+      "key": "Hubungan Masyarakat",
+      "label": "Hubungan Masyarakat",
+      "quota": 4,
+      "allocations": 2
+    },
+    {
+      "key": "Manajemen Aset",
+      "label": "Manajemen Aset",
+      "quota": 4,
+      "allocations": 4
+    },
+    {
+      "key": "Teknik Informasi Komunikasi",
+      "label": "Teknik Informasi Komunikasi",
+      "quota": 4,
+      "allocations": 4
+    },
+    {
+      "key": "Bahasa dan Kebudayaan",
+      "label": "Bahasa dan Kebudayaan",
+      "quota": 3,
+      "allocations": 2
+    },
+    {
+      "key": "Ekonomi, Keuangan, Dan Perbankan",
+      "label": "Ekonomi, Keuangan, Dan Perbankan",
+      "quota": 3,
+      "allocations": 2
+    },
+    {
+      "key": "Keuangan Publik",
+      "label": "Keuangan Publik",
+      "quota": 3,
+      "allocations": 2
+    },
+    {
+      "key": "Sistem Informatika",
+      "label": "Sistem Informatika",
+      "quota": 3,
+      "allocations": 3
+    },
+    {
+      "key": "Administrasi Kearsipan",
+      "label": "Administrasi Kearsipan",
+      "quota": 2,
+      "allocations": 2
+    },
+    {
+      "key": "Administrasi Perpajakan",
+      "label": "Administrasi Perpajakan",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Administrasi Umum",
+      "label": "Administrasi Umum",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Bahasa Dan Kebudayaan Inggris",
+      "label": "Bahasa Dan Kebudayaan Inggris",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Bahasa Inggris Untuk Komunikasi Bisnis Dan Profesional",
+      "label": "Bahasa Inggris Untuk Komunikasi Bisnis Dan Profesional",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Broadcasting",
+      "label": "Broadcasting",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Anak",
+      "label": "Dokter Spesialis Anak",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Bedah",
+      "label": "Dokter Spesialis Bedah",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Kedokteran Fisik dan Rehabilitasi",
+      "label": "Dokter Spesialis Kedokteran Fisik dan Rehabilitasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Orthopaedi dan Traumatologi",
+      "label": "Dokter Spesialis Orthopaedi dan Traumatologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Radiologi",
+      "label": "Dokter Spesialis Radiologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Urologi",
+      "label": "Dokter Spesialis Urologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter/Pendidikan Dokter",
+      "label": "Dokter/Pendidikan Dokter",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Komunikasi Dan Pengembangan Masyarakat",
+      "label": "Komunikasi Dan Pengembangan Masyarakat",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Manajemen Informasi Dan Komunikasi",
+      "label": "Manajemen Informasi Dan Komunikasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Manajemen Komunikasi",
+      "label": "Manajemen Komunikasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Manajemen Sumber Daya Manusia Sektor Publik",
+      "label": "Manajemen Sumber Daya Manusia Sektor Publik",
+      "quota": 2,
+      "allocations": 2
+    },
+    {
+      "key": "Neurologi - Neurovaskular, Neurointervensi, Imaging, Otologi, Oftalmologi",
+      "label": "Neurologi - Neurovaskular, Neurointervensi, Imaging, Otologi, Oftalmologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Pendidikan Bahasa Inggris",
+      "label": "Pendidikan Bahasa Inggris",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Pendidikan Sastra Inggris",
+      "label": "Pendidikan Sastra Inggris",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Penyiaran",
+      "label": "Penyiaran",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Periklanan",
+      "label": "Periklanan",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Rekayasa Komputer",
+      "label": "Rekayasa Komputer",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Rekayasa Pertanian",
+      "label": "Rekayasa Pertanian",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Rekayasa Sistem Komputer",
+      "label": "Rekayasa Sistem Komputer",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Rekayasa Telekomunikasi",
+      "label": "Rekayasa Telekomunikasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Sejarah",
+      "label": "Sejarah",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Sekretaris",
+      "label": "Sekretaris",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Sistem Dan Teknologi Informasi",
+      "label": "Sistem Dan Teknologi Informasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Sosiologi",
+      "label": "Sosiologi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Studi Kebijakan Publik",
+      "label": "Studi Kebijakan Publik",
+      "quota": 2,
+      "allocations": 2
+    },
+    {
+      "key": "Studi Perbandingan Agama",
+      "label": "Studi Perbandingan Agama",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Teknik Arsitektur",
+      "label": "Teknik Arsitektur",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Teknik Informasi",
+      "label": "Teknik Informasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Teknik Telekomunikasi",
+      "label": "Teknik Telekomunikasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Teknologi Pendidikan",
+      "label": "Teknologi Pendidikan",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Telekomunikasi",
+      "label": "Telekomunikasi",
+      "quota": 2,
+      "allocations": 1
+    },
+    {
+      "key": "Terapis Gigi Dan Mulut",
+      "label": "Terapis Gigi Dan Mulut",
+      "quota": 2,
+      "allocations": 2
+    },
+    {
+      "key": "Dokter Spesialis Obstetri dan Ginekologi",
+      "label": "Dokter Spesialis Obstetri dan Ginekologi",
+      "quota": 1,
+      "allocations": 1
+    },
+    {
+      "key": "Dokter Spesialis Patologi Klinik",
+      "label": "Dokter Spesialis Patologi Klinik",
+      "quota": 1,
+      "allocations": 1
+    },
+    {
+      "key": "Fisikawan Medik",
+      "label": "Fisikawan Medik",
+      "quota": 1,
+      "allocations": 1
+    },
+    {
+      "key": "Kesehatan Gigi Dan Mulut",
+      "label": "Kesehatan Gigi Dan Mulut",
+      "quota": 1,
+      "allocations": 1
+    },
+    {
+      "key": "Terapi Gigi",
+      "label": "Terapi Gigi",
+      "quota": 1,
+      "allocations": 1
+    }
+  ],
+  "by_compensation": [
+    {
+      "key": "Rp7.380.850 – Rp9.170.350",
+      "label": "Rp7.380.850 – Rp9.170.350",
+      "quota": 728,
+      "allocations": 12
+    },
+    {
+      "key": "Rp5.318.250 – Rp6.777.650",
+      "label": "Rp5.318.250 – Rp6.777.650",
+      "quota": 267,
+      "allocations": 2
+    },
+    {
+      "key": "Rp7.498.750 – Rp9.363.950",
+      "label": "Rp7.498.750 – Rp9.363.950",
+      "quota": 5,
+      "allocations": 1
+    }
+  ],
+  "by_registration": [
+    {
+      "key": "dated",
+      "label": "Jadwal tersedia",
+      "quota": 10525,
+      "allocations": 622
+    }
+  ]
+}

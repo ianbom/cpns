@@ -1,0 +1,4963 @@
+[
+  {
+    "id": "placement-aac16d7877f63e6f27",
+    "name": "Kantor Pusat BPK",
+    "raw_name": "Kantor Pusat BPK",
+    "unit": "Kantor Pusat BPK",
+    "region": "Regional Jawa",
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kantor Pusat BPK"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 114 | 108 | 12 | 25 | 12 | 22 | 13 | 60 | 26",
+        "bbox": [
+          0,
+          251.21,
+          1008.12,
+          267.29
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-594ef50f9f24b5b04f",
+    "name": "BPK Perwakilan Provinsi Banten",
+    "raw_name": "BPK Perwakilan Provinsi Banten",
+    "unit": "BPK Perwakilan Provinsi Banten",
+    "region": "Regional Jawa",
+    "island": "Jawa",
+    "province": "Banten",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Banten"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          299.21,
+          1008.12,
+          315.31
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-556ada5a97601e23da",
+    "name": "BPK Perwakilan Provinsi Daerah Khusus Jakarta",
+    "raw_name": "BPK Perwakilan Provinsi Daerah Khusus Jakarta",
+    "unit": "BPK Perwakilan Provinsi Daerah Khusus Jakarta",
+    "region": "Regional Jawa",
+    "island": "Jawa",
+    "province": "Daerah Khusus Jakarta",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Daerah Khusus Jakarta"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          360.43,
+          1008.12,
+          376.51
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-b1716a8305e7779a66",
+    "name": "BPK Perwakilan Provinsi Jawa Barat",
+    "raw_name": "BPK Perwakilan Provinsi Jawa Barat",
+    "unit": "BPK Perwakilan Provinsi Jawa Barat",
+    "region": "Regional Jawa",
+    "island": "Jawa",
+    "province": "Jawa Barat",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Jawa Barat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 1 | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          421.63,
+          1008.12,
+          437.74
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-e964a959930250737d",
+    "name": "BPK Perwakilan Daerah Istimewa Yogyakarta",
+    "raw_name": "BPK Perwakilan Daerah Istimewa Yogyakarta",
+    "unit": "BPK Perwakilan Daerah Istimewa Yogyakarta",
+    "region": "Regional Jawa",
+    "island": "Jawa",
+    "province": "Daerah Istimewa Yogyakarta",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Daerah Istimewa Yogyakarta"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 1 | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          482.86,
+          1008.12,
+          498.94
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-5500fae9e59d8568e7",
+    "name": "BPK Perwakilan Provinsi Jawa Tengah",
+    "raw_name": "BPK Perwakilan Provinsi Jawa Tengah",
+    "unit": "BPK Perwakilan Provinsi Jawa Tengah",
+    "region": "Regional Jawa",
+    "island": "Jawa",
+    "province": "Jawa Tengah",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Jawa Tengah"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 14,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | - | - | - | 1 | - | - | - | -",
+        "bbox": [
+          0,
+          157.58,
+          1008.12,
+          173.54
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-bb7393359558d8abde",
+    "name": "BPK Perwakilan Provinsi Jawa Timur",
+    "raw_name": "BPK Perwakilan Provinsi Jawa Timur",
+    "unit": "BPK Perwakilan Provinsi Jawa Timur",
+    "region": "Regional Jawa",
+    "island": "Jawa",
+    "province": "Jawa Timur",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Jawa Timur"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 14,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          218.81,
+          1008.12,
+          234.77
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-5eadc7e82f0f7840dd",
+    "name": "BPK Perwakilan Aceh",
+    "raw_name": "BPK Perwakilan Aceh",
+    "unit": "BPK Perwakilan Aceh",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Aceh",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Aceh"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 14,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 3 | 2 | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          282.77,
+          1008.12,
+          298.85
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-6e52a3d1372054b642",
+    "name": "BPK Perwakilan Provinsi Sumatera Utara",
+    "raw_name": "BPK Perwakilan Provinsi Sumatera Utara",
+    "unit": "BPK Perwakilan Provinsi Sumatera Utara",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Sumatera Utara",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Sumatera Utara"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 14,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 1 | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          343.99,
+          1008.12,
+          360.07
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-9e8ea6af062d7bb535",
+    "name": "BPK Perwakilan Provinsi Sumatera Barat",
+    "raw_name": "BPK Perwakilan Provinsi Sumatera Barat",
+    "unit": "BPK Perwakilan Provinsi Sumatera Barat",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Sumatera Barat",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Sumatera Barat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 14,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          405.19,
+          1008.12,
+          421.27
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-ce87a048afd400c726",
+    "name": "BPK Perwakilan Provinsi Jambi",
+    "raw_name": "BPK Perwakilan Provinsi Jambi",
+    "unit": "BPK Perwakilan Provinsi Jambi",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Jambi",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Jambi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 14,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          453.22,
+          1008.12,
+          469.3
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-ecdb3ffc0f9a5b16ec",
+    "name": "BPK Perwakilan Provinsi Sumatera Selatan",
+    "raw_name": "BPK Perwakilan Provinsi Sumatera Selatan",
+    "unit": "BPK Perwakilan Provinsi Sumatera Selatan",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Sumatera Selatan",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Sumatera Selatan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 14,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          514.42,
+          1008.12,
+          530.5
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-63dba46a514f35fcd6",
+    "name": "BPK Perwakilan Provinsi Kepulauan Bangka Belitung",
+    "raw_name": "BPK Perwakilan Provinsi Kepulauan Bangka Belitung",
+    "unit": "BPK Perwakilan Provinsi Kepulauan Bangka Belitung",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Kepulauan Bangka Belitung",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Kepulauan Bangka Belitung"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 15,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          186.77,
+          1008.12,
+          202.85
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-bed6cf094ebc2d54d6",
+    "name": "BPK Perwakilan Provinsi Bengkulu",
+    "raw_name": "BPK Perwakilan Provinsi Bengkulu",
+    "unit": "BPK Perwakilan Provinsi Bengkulu",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Bengkulu",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Bengkulu"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 15,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          247.97,
+          1008.12,
+          264.05
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-6ff6786ee081828420",
+    "name": "BPK Perwakilan Provinsi Lampung",
+    "raw_name": "BPK Perwakilan Provinsi Lampung",
+    "unit": "BPK Perwakilan Provinsi Lampung",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Lampung",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Lampung"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 15,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | - | - | - | - | - | - | - | -",
+        "bbox": [
+          0,
+          309.17,
+          1008.12,
+          325.27
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-1b50d1e9828b32fec4",
+    "name": "BPK Perwakilan Provinsi Kalimantan Barat",
+    "raw_name": "BPK Perwakilan Provinsi Kalimantan Barat",
+    "unit": "BPK Perwakilan Provinsi Kalimantan Barat",
+    "region": "Regional Kalimantan",
+    "island": "Kalimantan",
+    "province": "Kalimantan Barat",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Kalimantan Barat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 15,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | 1 | - | - | - | - | - | 1 | -",
+        "bbox": [
+          0,
+          386.47,
+          1008.12,
+          402.43
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-9b92bebaa3b3689922",
+    "name": "BPK Perwakilan Provinsi Kalimantan Tengah",
+    "raw_name": "BPK Perwakilan Provinsi Kalimantan Tengah",
+    "unit": "BPK Perwakilan Provinsi Kalimantan Tengah",
+    "region": "Regional Kalimantan",
+    "island": "Kalimantan",
+    "province": "Kalimantan Tengah",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Kalimantan Tengah"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 15,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2 | 2 | - | - | - | - | - | 1 | -",
+        "bbox": [
+          0,
+          447.7,
+          1008.12,
+          463.66
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-810cef7a2b38eba95b",
+    "name": "BPK Perwakilan Provinsi Kalimantan Selatan",
+    "raw_name": "BPK Perwakilan Provinsi Kalimantan Selatan",
+    "unit": "BPK Perwakilan Provinsi Kalimantan Selatan",
+    "region": "Regional Kalimantan",
+    "island": "Kalimantan",
+    "province": "Kalimantan Selatan",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Kalimantan Selatan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 15,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | - | 1 | - | - | - | - | 1 | -",
+        "bbox": [
+          0,
+          508.9,
+          1008.12,
+          524.86
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-36fdc6c9175055e0c0",
+    "name": "BPK Perwakilan Provinsi Kalimantan Timur",
+    "raw_name": "BPK Perwakilan Provinsi Kalimantan Timur",
+    "unit": "BPK Perwakilan Provinsi Kalimantan Timur",
+    "region": "Regional Kalimantan",
+    "island": "Kalimantan",
+    "province": "Kalimantan Timur",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Kalimantan Timur"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 16,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 1 | - | - | 1 | - | - | 1 | -",
+        "bbox": [
+          0,
+          186.77,
+          1008.12,
+          202.85
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-b0b5a86d5178bf4d60",
+    "name": "BPK Perwakilan Provinsi Kalimantan Utara",
+    "raw_name": "BPK Perwakilan Provinsi Kalimantan Utara",
+    "unit": "BPK Perwakilan Provinsi Kalimantan Utara",
+    "region": "Regional Kalimantan",
+    "island": "Kalimantan",
+    "province": "Kalimantan Utara",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Kalimantan Utara"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 16,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 1 | - | - | 1 | - | - | 1 | -",
+        "bbox": [
+          0,
+          247.97,
+          1008.12,
+          264.05
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-2317ac2d8009719c5e",
+    "name": "BPK Perwakilan Provinsi Nusa Tenggara Barat",
+    "raw_name": "BPK Perwakilan Provinsi Nusa Tenggara Barat",
+    "unit": "BPK Perwakilan Provinsi Nusa Tenggara Barat",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Nusa Tenggara",
+    "province": "Nusa Tenggara Barat",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Nusa Tenggara Barat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 16,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | - | - | - | - | - | - | 1 | -",
+        "bbox": [
+          0,
+          338.47,
+          1008.12,
+          354.43
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-c047e32230a97d9c36",
+    "name": "BPK Perwakilan Provinsi Nusa Tenggara Timur",
+    "raw_name": "BPK Perwakilan Provinsi Nusa Tenggara Timur",
+    "unit": "BPK Perwakilan Provinsi Nusa Tenggara Timur",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Nusa Tenggara",
+    "province": "Nusa Tenggara Timur",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Nusa Tenggara Timur"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 16,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 4 | 3 | 2 | - | 3 | 1 | 1 | 1 | -",
+        "bbox": [
+          0,
+          399.67,
+          1008.12,
+          415.63
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-82b04524bf1d80535f",
+    "name": "BPK Perwakilan Provinsi Sulawesi Selatan",
+    "raw_name": "BPK Perwakilan Provinsi Sulawesi Selatan",
+    "unit": "BPK Perwakilan Provinsi Sulawesi Selatan",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Sulawesi",
+    "province": "Sulawesi Selatan",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Sulawesi Selatan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 16,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | - | - | - | 1 | - | 1 | - | -",
+        "bbox": [
+          0,
+          460.9,
+          1008.12,
+          476.86
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-a25969fdc1c2c296d7",
+    "name": "BPK Perwakilan Provinsi Sulawesi Tenggara",
+    "raw_name": "BPK Perwakilan Provinsi Sulawesi Tenggara",
+    "unit": "BPK Perwakilan Provinsi Sulawesi Tenggara",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Sulawesi",
+    "province": "Sulawesi Tenggara",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Sulawesi Tenggara"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 16,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | - | - | - | 1 | - | - | - | -",
+        "bbox": [
+          0,
+          522.1,
+          1008.12,
+          538.06
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-a05ecf955873d6d48b",
+    "name": "BPK Perwakilan Provinsi Gorontalo",
+    "raw_name": "BPK Perwakilan Provinsi Gorontalo",
+    "unit": "BPK Perwakilan Provinsi Gorontalo",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Sulawesi",
+    "province": "Gorontalo",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Gorontalo"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 17,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 1 | - | - | - | - | - | 1 | -",
+        "bbox": [
+          0,
+          186.77,
+          1008.12,
+          202.85
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-012ffc0fab536842d0",
+    "name": "BPK Perwakilan Provinsi Maluku",
+    "raw_name": "BPK Perwakilan Provinsi Maluku",
+    "unit": "BPK Perwakilan Provinsi Maluku",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Maluku",
+    "province": "Maluku",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Maluku"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 17,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 3 | 1 | 2 | - | 2 | 1 | 1 | 1 | -",
+        "bbox": [
+          0,
+          234.77,
+          1008.12,
+          250.85
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-0b73d2219e1214da26",
+    "name": "BPK Perwakilan Provinsi Maluku Utara",
+    "raw_name": "BPK Perwakilan Provinsi Maluku Utara",
+    "unit": "BPK Perwakilan Provinsi Maluku Utara",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Maluku",
+    "province": "Maluku Utara",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Maluku Utara"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 17,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 5 | 3 | 2 | - | 2 | 1 | 1 | 1 | -",
+        "bbox": [
+          0,
+          295.97,
+          1008.12,
+          312.07
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-1e6f56d665582b596c",
+    "name": "BPK Perwakilan Provinsi Papua",
+    "raw_name": "BPK Perwakilan Provinsi Papua",
+    "unit": "BPK Perwakilan Provinsi Papua",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Papua",
+    "province": "Papua",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Papua"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 17,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 2 | - | - | 2 | - | 1 | 1 | -",
+        "bbox": [
+          0,
+          343.99,
+          1008.12,
+          360.07
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-cc1890a628ae82cc66",
+    "name": "BPK Perwakilan Provinsi Papua Pegunungan",
+    "raw_name": "BPK Perwakilan Provinsi Papua Pegunungan",
+    "unit": "BPK Perwakilan Provinsi Papua Pegunungan",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Papua",
+    "province": "Papua Pegunungan",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Papua Pegunungan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 17,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 8 | 4 | 3 | - | 2 | 2 | 2 | 2 | -",
+        "bbox": [
+          0,
+          421.27,
+          1008.12,
+          437.26
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-8a8328221874d5521c",
+    "name": "BPK Perwakilan Provinsi Papua Tengah",
+    "raw_name": "BPK Perwakilan Provinsi Papua Tengah",
+    "unit": "BPK Perwakilan Provinsi Papua Tengah",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Papua",
+    "province": "Papua Tengah",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Papua Tengah"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 17,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 4 | 4 | 2 | - | 2 | 2 | 2 | 2 | -",
+        "bbox": [
+          0,
+          498.46,
+          1008.12,
+          514.42
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-3a2ab225490c71514b",
+    "name": "BPK Perwakilan Provinsi Papua Selatan",
+    "raw_name": "BPK Perwakilan Provinsi Papua Selatan",
+    "unit": "BPK Perwakilan Provinsi Papua Selatan",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Papua",
+    "province": "Papua Selatan",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Papua Selatan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 18,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 1 | - | - | - | 1 | - | 1 | -",
+        "bbox": [
+          0,
+          186.77,
+          1008.12,
+          202.85
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-6608ee1a2a9b034b99",
+    "name": "BPK Perwakilan Provinsi Papua Barat",
+    "raw_name": "BPK Perwakilan Provinsi Papua Barat",
+    "unit": "BPK Perwakilan Provinsi Papua Barat",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Papua",
+    "province": "Papua Barat",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Papua Barat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 18,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1 | 1 | - | - | 1 | 1 | 1 | 1 | -",
+        "bbox": [
+          0,
+          264.05,
+          1008.12,
+          280.01
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-f66612b2de522be85c",
+    "name": "BPK Perwakilan Provinsi Papua Barat Daya",
+    "raw_name": "BPK Perwakilan Provinsi Papua Barat Daya",
+    "unit": "BPK Perwakilan Provinsi Papua Barat Daya",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Papua",
+    "province": "Papua Barat Daya",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Papua Barat Daya"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 18,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 5 | 5 | 2 | - | 1 | - | - | 1 | -",
+        "bbox": [
+          0,
+          341.23,
+          1008.12,
+          357.19
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 13,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Akuntansi/ D-IV Akuntansi Sektor Publik",
+        "bbox": [
+          0,
+          143,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-61aebb354aa3011464",
+    "name": "BPK Perwakilan Provinsi Sulawesi Barat",
+    "raw_name": "BPK Perwakilan Provinsi Sulawesi Barat",
+    "unit": "BPK Perwakilan Provinsi Sulawesi Barat",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Sulawesi",
+    "province": "Sulawesi Barat",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Sulawesi Barat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 20,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "1 | BPK Perwakilan Provinsi Sulawesi Barat | JF Pranata Hubungan Masyarakat Ahli Pertama | Umum | - | - | - | - | - | - | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          292.13,
+          1008.12,
+          324.19
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 19,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Jurnalistik/ S-1 Ilmu Komunikasi/ S-1 Komunikasi",
+        "bbox": [
+          0,
+          106,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-a634fe5ace1b2328eb",
+    "name": "BPK Perwakilan Provinsi Sulawesi Tengah",
+    "raw_name": "BPK Perwakilan Provinsi Sulawesi Tengah",
+    "unit": "BPK Perwakilan Provinsi Sulawesi Tengah",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Sulawesi",
+    "province": "Sulawesi Tengah",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Sulawesi Tengah"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 20,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "2 | BPK Perwakilan Provinsi Sulawesi Tengah | JF Pranata Hubungan Masyarakat Ahli Pertama | Umum | - | - | - | - | - | - | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          324.19,
+          1008.12,
+          356.23
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 19,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Jurnalistik/ S-1 Ilmu Komunikasi/ S-1 Komunikasi",
+        "bbox": [
+          0,
+          106,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-500c7361d207b0ea57",
+    "name": "BPK Perwakilan Provinsi Sulawesi Utara",
+    "raw_name": "BPK Perwakilan Provinsi Sulawesi Utara",
+    "unit": "BPK Perwakilan Provinsi Sulawesi Utara",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Sulawesi",
+    "province": "Sulawesi Utara",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Sulawesi Utara"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 20,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "4 | BPK Perwakilan Provinsi Sulawesi Utara | JF Pranata Hubungan Masyarakat Ahli Pertama | Umum | - | - | - | - | - | - | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          452.38,
+          1008.12,
+          484.42
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 19,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "S-1 Jurnalistik/ S-1 Ilmu Komunikasi/ S-1 Komunikasi",
+        "bbox": [
+          0,
+          106,
+          1008.12,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-e71be1e45e8efb41bc",
+    "name": "Balai Diklat Pemeriksaan Keuangan Negara Yogyakarta",
+    "raw_name": "Balai Diklat Pemeriksaan Keuangan Negara Yogyakarta",
+    "unit": "Balai Diklat Pemeriksaan Keuangan Negara Yogyakarta",
+    "region": "Regional Jawa",
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Balai Diklat Pemeriksaan Keuangan Negara Yogyakarta"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 25,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 1",
+        "bbox": [
+          0,
+          320.23,
+          1008.12,
+          336.19
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 24,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+        "bbox": [
+          0,
+          147,
+          1008.12,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-1e77ec3eb5f9931545",
+    "name": "BPK Perwakilan Provinsi Riau",
+    "raw_name": "BPK Perwakilan Provinsi Riau",
+    "unit": "BPK Perwakilan Provinsi Riau",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Riau",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Riau"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 26,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 5",
+        "bbox": [
+          0,
+          218.45,
+          1008.12,
+          234.53
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 24,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+        "bbox": [
+          0,
+          147,
+          1008.12,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-099fb3f55910cc3d4b",
+    "name": "BPK Perwakilan Provinsi Kepulauan Riau",
+    "raw_name": "BPK Perwakilan Provinsi Kepulauan Riau",
+    "unit": "BPK Perwakilan Provinsi Kepulauan Riau",
+    "region": "Regional Sumatera",
+    "island": "Sumatera",
+    "province": "Kepulauan Riau",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Kepulauan Riau"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 26,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 5",
+        "bbox": [
+          0,
+          266.45,
+          1008.12,
+          282.53
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 24,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+        "bbox": [
+          0,
+          147,
+          1008.12,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-879444e1c214de079c",
+    "name": "Balai Diklat Pemeriksaan Keuangan Negara Medan",
+    "raw_name": "Balai Diklat Pemeriksaan Keuangan Negara Medan",
+    "unit": "Balai Diklat Pemeriksaan Keuangan Negara Medan",
+    "region": "Regional Sumatera",
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Balai Diklat Pemeriksaan Keuangan Negara Medan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 27,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 4",
+        "bbox": [
+          0,
+          240.17,
+          1008.12,
+          256.13
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 24,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+        "bbox": [
+          0,
+          147,
+          1008.12,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-883d81075312fb9374",
+    "name": "BPK Perwakilan Provinsi Bali",
+    "raw_name": "BPK Perwakilan Provinsi Bali",
+    "unit": "BPK Perwakilan Provinsi Bali",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": "Bali",
+    "province": "Bali",
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BPK Perwakilan Provinsi Bali"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 28,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 2",
+        "bbox": [
+          0,
+          272.21,
+          1008.12,
+          288.17
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 24,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+        "bbox": [
+          0,
+          147,
+          1008.12,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-417c16aea98ee82d2c",
+    "name": "Balai Diklat Pemeriksaan Keuangan Negara Bali",
+    "raw_name": "Balai Diklat Pemeriksaan Keuangan Negara Bali",
+    "unit": "Balai Diklat Pemeriksaan Keuangan Negara Bali",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Balai Diklat Pemeriksaan Keuangan Negara Bali"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 31,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 3",
+        "bbox": [
+          0,
+          224.21,
+          1008.12,
+          240.17
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 24,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+        "bbox": [
+          0,
+          147,
+          1008.12,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-557d9fb4be448d48a7",
+    "name": "Balai Diklat Pemeriksaan Keuangan Negara Gowa",
+    "raw_name": "Balai Diklat Pemeriksaan Keuangan Negara Gowa",
+    "unit": "Balai Diklat Pemeriksaan Keuangan Negara Gowa",
+    "region": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara",
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Balai Diklat Pemeriksaan Keuangan Negara Gowa"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 31,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "Umum | 4",
+        "bbox": [
+          0,
+          293.93,
+          1008.12,
+          309.9
+        ]
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 24,
+        "section": "Lampiran 2 · Matriks penempatan",
+        "table_title": "Lampiran 2 · Matriks penempatan",
+        "raw_text": "D-III Akuntansi/ D-III Akuntansi Sektor Publik/ D-III Manajemen/ D-III Administrasi Publik/ D-III Administrasi Bisnis/ D-III Administrasi Negara",
+        "bbox": [
+          0,
+          147,
+          1008.12,
+          214
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-685c4b55c84887e7c0",
+    "name": "BSSN · Jakarta/ Depok/ Bogor/Yogyakarta /Batam",
+    "raw_name": "BSSN · Jakarta/ Depok/ Bogor/Yogyakarta /Batam",
+    "unit": "BSSN",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "alternative",
+    "alternative_locations": [
+      "Jakarta",
+      "Depok",
+      "Bogor",
+      "Yogyakarta",
+      "Batam"
+    ],
+    "alternative_provinces": [],
+    "organization_path": [
+      "BSSN · Jakarta/ Depok/ Bogor/Yogyakarta /Batam"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 13,
+        "section": "Lampiran I · Alokasi",
+        "table_title": "Lampiran I · Alokasi",
+        "raw_text": "1 | Pengadministrasi Perkantoran | SMA IPA*/ Madrasah Aliyah IPA*/ SMK Komputer/ SMK Teknik Elektronika Industri/ SMK Teknik Elektronika Komunikasi/ SMK Elektronika/ SMK Elektro/ SMK Informatika Jurusan Komputer Teknik Jaringan/ SMK Rekayasa Perangkat Lunak/ SMK Audio Video/ SMK Teknik Audio Video/ SMK Teknik Informatika/ SMK Teknik Informasi dan Komunikasi | BSSN | Jakarta/ Depok/ Bogor/Yogyakarta /Batam | 196 | 4 | 200",
+        "bbox": [
+          0,
+          223.73,
+          841.92,
+          385.27
+        ]
+      },
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 13,
+        "section": "Lampiran I · Alokasi",
+        "table_title": "Lampiran I · Alokasi",
+        "raw_text": "JUMLAH 200 *) SMA/MA Jurusan IPA untuk yang tidak menggunakan Kurikulum Merdeka; dan SMA/MA semua jurusan untuk lulusan yang menggunakan Kurikulum Merdeka",
+        "bbox": [
+          0,
+          385.27,
+          841.92,
+          471
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-cc54c80847db4f71a6",
+    "name": "Wilayah kerja penempatan · Jaksa",
+    "raw_name": "Wilayah kerja penempatan · Jaksa",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "alternative",
+    "alternative_locations": [
+      "Kejaksaan Negeri Tipe A (seluruh Indonesia)",
+      "Kejaksaan Negeri Tipe B (wilayah tertentu)"
+    ],
+    "alternative_provinces": [
+      "Jambi",
+      "Bengkulu",
+      "Sumatera Selatan",
+      "Lampung",
+      "Banten",
+      "Daerah Istimewa Yogyakarta",
+      "Jawa Barat",
+      "Jawa Tengah",
+      "Jawa Timur",
+      "Kalimantan Selatan",
+      "Bali"
+    ],
+    "organization_path": [
+      "Wilayah kerja penempatan · Jaksa"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 1,
+        "section": "Matriks formasi",
+        "table_title": "Matriks formasi",
+        "raw_text": "1. | Jaksa Ahli Pertama | S-1 Hukum S-1 Ilmu Hukum | 534 | 60 | 0 | 6 | 600",
+        "bbox": [
+          0,
+          541.55,
+          612.0,
+          574.9
+        ]
+      },
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 5,
+        "section": "Deskripsi jabatan · Wilayah kerja",
+        "table_title": "III. Wilayah Kerja Penempatan",
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "placement-e55e7c1d140daaf6fe",
+    "name": "Wilayah kerja penempatan · Sandiman",
+    "raw_name": "Wilayah kerja penempatan · Sandiman",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "alternative",
+    "alternative_locations": [
+      "Kejaksaan Agung",
+      "Kejaksaan Tinggi Tipe A",
+      "Kejaksaan Tinggi Tipe B",
+      "Kejaksaan Negeri Tipe A",
+      "Kejaksaan Negeri Tipe B"
+    ],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Wilayah kerja penempatan · Sandiman"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 1,
+        "section": "Matriks formasi",
+        "table_title": "Matriks formasi",
+        "raw_text": "2. | Sandiman Ahli Pertama | S-1 Ilmu Komputer S-1 Informatika S-1 Teknik Informatika S-1 Teknologi Informasi S-1 Sistem Informasi S-1 Sistem Komputer S-1 Teknik Komputer D-IV Keamanan Sistem Informasi D-IV Rekayasa Keamanan Siber D-IV Rekayasa Kriptografi D-IV Rekayasa Perangkat Keras Kriptografi D-IV Teknik Komputer D-IV Teknik Komputer dan Jaringan | 226 | 26 | 0 | 8 | 260",
+        "bbox": [
+          0,
+          574.9,
+          612.0,
+          811.03
+        ]
+      },
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 5,
+        "section": "Deskripsi jabatan · Wilayah kerja",
+        "table_title": "III. Wilayah Kerja Penempatan",
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "placement-410871f81835da31b3",
+    "name": "Wilayah kerja penempatan · Pranata Komputer",
+    "raw_name": "Wilayah kerja penempatan · Pranata Komputer",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "alternative",
+    "alternative_locations": [
+      "Kejaksaan Agung",
+      "Kejaksaan Tinggi Tipe A",
+      "Kejaksaan Tinggi Tipe B",
+      "Kejaksaan Negeri Tipe A",
+      "Kejaksaan Negeri Tipe B"
+    ],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Wilayah kerja penempatan · Pranata Komputer"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 1,
+        "section": "Matriks formasi",
+        "table_title": "Matriks formasi",
+        "raw_text": "3. | Pranata Komputer Terampil | D-III Teknik Informatika D-III Sistem Informasi D-III Teknologi Informasi D-III Teknik Komputer | 470 | 0 | 34 | 16 | 520",
+        "bbox": [
+          0,
+          811.03,
+          612.0,
+          872.42
+        ]
+      },
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 5,
+        "section": "Deskripsi jabatan · Wilayah kerja",
+        "table_title": "III. Wilayah Kerja Penempatan",
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "placement-e2d2dbd38e29ca37c3",
+    "name": "Wilayah kerja penempatan · Tenaga kesehatan",
+    "raw_name": "Wilayah kerja penempatan · Tenaga kesehatan",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "alternative",
+    "alternative_locations": [
+      "Rumah Sakit Adhyaksa Tipe B",
+      "Rumah Sakit Adhyaksa Tipe C",
+      "Klinik Adhyaksa Pusat Kesehatan Yustisial",
+      "Klinik Adhyaksa Badan Pendidikan dan Pelatihan",
+      "Klinik Adhyaksa Tinggi Tipe A",
+      "Klinik Adhyaksa Tinggi Tipe B"
+    ],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Wilayah kerja penempatan · Tenaga kesehatan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 2,
+        "section": "Matriks formasi",
+        "table_title": "Matriks formasi",
+        "raw_text": "1. | Dokter Ahli Pertama - Dokter (Umum) | Profesi Dokter | 74 | 0 | 0 | 0 | 74",
+        "bbox": [
+          0,
+          168.73,
+          612.0,
+          216.58
+        ]
+      },
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 5,
+        "section": "Deskripsi jabatan · Wilayah kerja",
+        "table_title": "III. Wilayah Kerja Penempatan",
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "placement-56b73c415c27da0138",
+    "name": "UNIT PUSAT",
+    "raw_name": "UNIT PUSAT",
+    "unit": "UNIT PUSAT",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "UNIT PUSAT"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi",
+        "table_title": "Lampiran I · Alokasi",
+        "raw_text": "1 | WIDYAISWARA AHLI PERTAMA | - S-2 KEBIJAKAN PUBLIK - S-2 MANAJEMEN - S-2 HUBUNGAN INTERNASIONAL - S-2 EKONOMI - S-2 HUKUM - S-2 ADMINISTRASI PUBLIK - S-2 ADMINISTRASI NEGARA | 5 | - | - | - | 5 | UNIT PUSAT",
+        "bbox": [
+          0,
+          262.97,
+          842.04,
+          425.74
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-7bfd873427ba998bca",
+    "name": "UNIT PUSAT DAN WILAYAH",
+    "raw_name": "UNIT PUSAT DAN WILAYAH",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unspecified",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "UNIT PUSAT DAN WILAYAH"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi",
+        "table_title": "Lampiran I · Alokasi",
+        "raw_text": "2 | ANALIS HAK ASASI MANUSIA AHLI PERTAMA | - S-1 ILMU HUKUM - S-1 ILMU POLITIK - S-1 ILMU PEMERINTAHAN - S-1 KEBIJAKAN PUBLIK - S-1 PSIKOLOGI | 571 | 20 | - | 48 | 639 | UNIT PUSAT DAN WILAYAH",
+        "bbox": [
+          0,
+          425.74,
+          842.04,
+          527.88
+        ]
+      },
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 13,
+        "section": "Lampiran I · Alokasi",
+        "table_title": "Lampiran I · Alokasi",
+        "raw_text": "- S-1 HUBUNGAN INTERNASIONAL - S-1 MANAJEMEN - S-1 SASTRA INGGRIS - S-1 ADMINISTRASI NEGARA - S-1 ADMINISTRASI PUBLIK - S-1 ILMU EKONOMI",
+        "bbox": [
+          0,
+          136.58,
+          842.04,
+          265.99
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-66a74e5b3e71ad17e2",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+    "unit": "Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "1 | Analis Anggaran Ahli Pertama | Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | S-1 EKONOMI/ S-1 AKUNTANSI/ S-1 MANAJEMEN KEUANGAN/ S- 1 ADMINISTRASI | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          150.98,
+          936.0,
+          203.45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-9a84a723671e18848b",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi",
+    "unit": "Sekretariat Deputi Bidang Pengawasan Koperasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Sekretariat Deputi Bidang Pengawasan Koperasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi | S-1 EKONOMI/ S-1 AKUNTANSI/ S-1 MANAJEMEN KEUANGAN/ S- 1 ADMINISTRASI | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          203.45,
+          936.0,
+          242.93
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-7cdd61840dbe331a85",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+    "unit": "Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | S-1 EKONOMI/ S-1 AKUNTANSI/ S-1 MANAJEMEN KEUANGAN/ S- 1 ADMINISTRASI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          242.93,
+          936.0,
+          308.47
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-e0aaa90244ee234759",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Sekretariat Deputi Bidang Pengembangan Usaha Koperasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Sekretariat Deputi Bidang Pengembangan Usaha Koperasi",
+    "unit": "Sekretariat Deputi Bidang Pengembangan Usaha Koperasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Sekretariat Deputi Bidang Pengembangan Usaha Koperasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Sekretariat Deputi Bidang Pengembangan Usaha Koperasi | S-1 EKONOMI/ S-1 AKUNTANSI/ S-1 MANAJEMEN KEUANGAN/ S- 1 ADMINISTRASI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          308.47,
+          936.0,
+          361.03
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-a003a4619291601438",
+    "name": "Kementerian Koperasi | Inspektorat",
+    "raw_name": "Kementerian Koperasi | Inspektorat",
+    "unit": "Inspektorat",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Inspektorat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Inspektorat | S-1 EKONOMI/ S-1 AKUNTANSI/ S-1 MANAJEMEN KEUANGAN/ S- 1 ADMINISTRASI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          361.03,
+          936.0,
+          395.95
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-6f4f60e639a0538fea",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan",
+    "unit": "Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan | S-1 EKONOMI/ S-1 AKUNTANSI/ S-1 MANAJEMEN KEUANGAN/ S- 1 ADMINISTRASI | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          395.95,
+          936.0,
+          435.58
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-8cdd1f09889d96cd72",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan",
+    "unit": "Biro Umum dan Keuangan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Umum dan Keuangan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | S-1 EKONOMI/ S-1 AKUNTANSI/ S-1 MANAJEMEN KEUANGAN/ S- 1 ADMINISTRASI/ S-1 EKONOMI SYARIAH | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          435.58,
+          936.0,
+          482.02
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-995cdd2af94dfab7d3",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum",
+    "unit": "Asisten Deputi Organisasi dan Badan Hukum",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Organisasi dan Badan Hukum"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "2 | Analis Hukum Ahli Pertama | Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum | S-1 HUKUM/ S-1 ILMU HUKUM/ S- 1 HUKUM EKONOMI SYARIAH/ S- 1 HUKUM PUBLIK | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          482.02,
+          936.0,
+          528.6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-2c304329a0f52ac4fd",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama",
+    "unit": "Biro Hukum dan Kerja Sama",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Hukum dan Kerja Sama"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 9,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama | S-1 HUKUM/ S-1 ILMU HUKUM/ S- 1 HUKUM EKONOMI SYARIAH/ S- | 7 | - | 1 | - | 8",
+        "bbox": [
+          0,
+          528.6,
+          936.0,
+          555.12
+        ]
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 10,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "1 HUKUM PUBLIK",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          80.78
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-342a56c5d60dae5033",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi",
+    "unit": "Asisten Deputi Digitalisasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Digitalisasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 10,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "3 | Analis Kebijakan Ahli Pertama | Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          80.78,
+          936.0,
+          161.78
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-f8da96d90b060ae96f",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Pengelolaan Data",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Pengelolaan Data",
+    "unit": "Asisten Deputi Pengelolaan Data",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Pengelolaan Data"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 10,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Pengelolaan Data | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          242.81,
+          936.0,
+          323.83
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-24dc4fb543232ac03f",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi",
+    "unit": "Asisten Deputi Restrukturisasi dan Revitalisasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Restrukturisasi dan Revitalisasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 10,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          323.83,
+          936.0,
+          404.86
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-353d9cf4d95efe3779",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Tata Kelola dan Manajemen Risiko",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Tata Kelola dan Manajemen Risiko",
+    "unit": "Asisten Deputi Tata Kelola dan Manajemen Risiko",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Tata Kelola dan Manajemen Risiko"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 10,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Tata Kelola dan Manajemen Risiko | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 2 | - | 1 | - | 3",
+        "bbox": [
+          0,
+          404.86,
+          936.0,
+          485.86
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-d0bd7099805c278ea3",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan",
+    "unit": "Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 10,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          485.86,
+          936.0,
+          555.36
+        ]
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 11,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "KEBIJAKAN PUBLIK",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          93.74
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-0150057481a6ffb329",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pelindungan Anggota",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pelindungan Anggota",
+    "unit": "Asisten Deputi Pelindungan Anggota",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Pelindungan Anggota"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 11,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pelindungan Anggota | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          93.74,
+          936.0,
+          174.77
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-3bbc044eb2afc90bff",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pemeriksaan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pemeriksaan",
+    "unit": "Asisten Deputi Pemeriksaan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Pemeriksaan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 11,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pemeriksaan | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 2 | - | 1 | - | 3",
+        "bbox": [
+          0,
+          174.77,
+          936.0,
+          255.77
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-135329667db723d7db",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pengawasan Penataan Usaha",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pengawasan Penataan Usaha",
+    "unit": "Asisten Deputi Pengawasan Penataan Usaha",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Pengawasan Penataan Usaha"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 11,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pengawasan Penataan Usaha | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          255.77,
+          936.0,
+          336.79
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-f519f8f66c2b3cfeae",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Literasi dan Penyuluhan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Literasi dan Penyuluhan",
+    "unit": "Asisten Deputi Literasi dan Penyuluhan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Literasi dan Penyuluhan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 11,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Literasi dan Penyuluhan | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          336.79,
+          936.0,
+          417.82
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-e6d831b2c0e777914d",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran",
+    "unit": "Asisten Deputi Pemasaran",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Pemasaran"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 11,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          417.82,
+          936.0,
+          498.82
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-951ae389203a169a44",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pembiayaan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pembiayaan",
+    "unit": "Asisten Deputi Pembiayaan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Pembiayaan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 11,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pembiayaan | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          498.82,
+          936.0,
+          556.8
+        ]
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          93.74
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-14bc823247a5168b49",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta",
+    "unit": "Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          93.74,
+          936.0,
+          174.77
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-ebf7184071db44343b",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Rantai Pasok",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Rantai Pasok",
+    "unit": "Asisten Deputi Rantai Pasok",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Rantai Pasok"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Rantai Pasok | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          174.77,
+          936.0,
+          255.77
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-1288b6e99d5e743e45",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Akselerasi Jaringan Usaha",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Akselerasi Jaringan Usaha",
+    "unit": "Asisten Deputi Akselerasi Jaringan Usaha",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Asisten Deputi Akselerasi Jaringan Usaha"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Akselerasi Jaringan Usaha | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          255.77,
+          936.0,
+          336.79
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-54230354458deb585d",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Kemitraan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Kemitraan",
+    "unit": "Asisten Deputi Kemitraan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Asisten Deputi Kemitraan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Kemitraan | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          336.79,
+          936.0,
+          417.82
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-45829c5f83f1063b3e",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha",
+    "unit": "Asisten Deputi Pemetaan Potensi Usaha",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Asisten Deputi Pemetaan Potensi Usaha"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          417.82,
+          936.0,
+          498.82
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-f68f4776c05d032a82",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pengembangan Produksi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pengembangan Produksi",
+    "unit": "Asisten Deputi Pengembangan Produksi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Asisten Deputi Pengembangan Produksi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 12,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pengembangan Produksi | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          498.82,
+          936.0,
+          556.8
+        ]
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 13,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          93.74
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-332d9d887f755b0388",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi;",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi;",
+    "unit": "Biro Sumber Daya Manusia dan Organisasi;",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Sumber Daya Manusia dan Organisasi;"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 13,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi; | S-1 ADMINISTRASI/ S-1 AKUNTANSI/ S-1 BISNIS/ S-1 EKONOMI/ S-1 MANAJEMEN/ S-1 EKONOMI PEMBANGUNAN/ D-IV AKUNTANSI KEUANGAN PUBLIK/ D-IV MANAJEMEN DAN KEBIJAKAN PUBLIK | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          255.77,
+          936.0,
+          336.79
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-34261cbb0525538a01",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi",
+    "unit": "Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 20,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | D-III ADMINISTRASI NEGARA/ D- III ADMINISTRASI PUBLIK/ D-III TEKNOLOGI INFORMASI/ D-III TEKNOLOGI KOMPUTER/ D-III PERPUSTAKAAN/ D-III BAHASA INGGRIS | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          193.25,
+          936.0,
+          262.73
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-00b8db85062787b614",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Protokol, Arsip dan Tata Usaha | Subbagian Protokol",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Protokol, Arsip dan Tata Usaha | Subbagian Protokol",
+    "unit": "Subbagian Protokol",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi",
+      "Bagian Protokol, Arsip dan Tata Usaha",
+      "Subbagian Protokol"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 21,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "14 | PENATA KEPROTOKOLA N | Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Protokol, Arsip dan Tata Usaha | Subbagian Protokol | D-IV ADMINISTRASI NEGARA/ D- IV KOMUNIKASI MASSA/ S-1 ADMINISTRASI NEGARA/ S-1 ADMINISTRASI PUBLIK/ S-1 HUBUNGAN INTERNASIONAL/ S- 1 ILMU KOMUNIKASI | 5 | - | - | - | 5",
+        "bbox": [
+          0,
+          454.3,
+          936.0,
+          523.8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-00f003801bd1a121e2",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum | Bidang Badan Hukum",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum | Bidang Badan Hukum",
+    "unit": "Bidang Badan Hukum",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Organisasi dan Badan Hukum",
+      "Bidang Badan Hukum"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 22,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "16 | PENELAAH TEKNIS KEBIJAKAN | Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum | Bidang Badan Hukum | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          401.86,
+          936.0,
+          454.3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-a9ef3a0c58697be753",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum | Bidang Organisasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum | Bidang Organisasi",
+    "unit": "Bidang Organisasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Organisasi dan Badan Hukum",
+      "Bidang Organisasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 22,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Organisasi dan Badan Hukum | Bidang Organisasi | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          454.3,
+          936.0,
+          506.86
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-7dd4b9f457194395b9",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi | Bidang Restrukturisasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi | Bidang Restrukturisasi",
+    "unit": "Bidang Restrukturisasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Restrukturisasi dan Revitalisasi",
+      "Bidang Restrukturisasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 23,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi | Bidang Restrukturisasi | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          106.82
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-dc2ce448a472c39933",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Tata Kelola dan Manajemen Risiko | Bidang Perencanaan dan Pengembangan Tata Kelola Dan Manajemen Risiko",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Tata Kelola dan Manajemen Risiko | Bidang Perencanaan dan Pengembangan Tata Kelola Dan Manajemen Risiko",
+    "unit": "Bidang Perencanaan dan Pengembangan Tata Kelola Dan Manajemen Risiko",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Tata Kelola dan Manajemen Risiko",
+      "Bidang Perencanaan dan Pengembangan Tata Kelola Dan Manajemen Risiko"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 23,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Tata Kelola dan Manajemen Risiko | Bidang Perencanaan dan Pengembangan Tata Kelola Dan Manajemen Risiko | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          106.82,
+          936.0,
+          185.33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-8f9478fa6082b18dc9",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | Bidang Kepatuhan Prinsip",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | Bidang Kepatuhan Prinsip",
+    "unit": "Bidang Kepatuhan Prinsip",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan",
+      "Bidang Kepatuhan Prinsip"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 23,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | Bidang Kepatuhan Prinsip | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          185.33,
+          936.0,
+          237.77
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-86fce85e8af205876f",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pelindungan Anggota | Bidang Perencanaan dan Pengembangan Pelindungan Anggota",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pelindungan Anggota | Bidang Perencanaan dan Pengembangan Pelindungan Anggota",
+    "unit": "Bidang Perencanaan dan Pengembangan Pelindungan Anggota",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Pelindungan Anggota",
+      "Bidang Perencanaan dan Pengembangan Pelindungan Anggota"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 23,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pelindungan Anggota | Bidang Perencanaan dan Pengembangan Pelindungan Anggota | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          237.77,
+          936.0,
+          295.75
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-c93ef468fa3596576d",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pemeriksaan | Bidang Perencanaan dan Pengembangan Pemeriksaan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pemeriksaan | Bidang Perencanaan dan Pengembangan Pemeriksaan",
+    "unit": "Bidang Perencanaan dan Pengembangan Pemeriksaan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Pemeriksaan",
+      "Bidang Perencanaan dan Pengembangan Pemeriksaan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 23,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pemeriksaan | Bidang Perencanaan dan Pengembangan Pemeriksaan | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          295.75,
+          936.0,
+          348.31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-db41dea7e7a1f808a4",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pengawasan Penataan Usaha | Bidang Perencanaan dan Pengembangan Pengawasan Penataan Usaha",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pengawasan Penataan Usaha | Bidang Perencanaan dan Pengembangan Pengawasan Penataan Usaha",
+    "unit": "Bidang Perencanaan dan Pengembangan Pengawasan Penataan Usaha",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Pengawasan Penataan Usaha",
+      "Bidang Perencanaan dan Pengembangan Pengawasan Penataan Usaha"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 23,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pengawasan Penataan Usaha | Bidang Perencanaan dan Pengembangan Pengawasan Penataan Usaha | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          348.31,
+          936.0,
+          413.86
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-f333e03edb7881e2a5",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran | Bidang Perluasan Pemasaran",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran | Bidang Perluasan Pemasaran",
+    "unit": "Bidang Perluasan Pemasaran",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Pemasaran",
+      "Bidang Perluasan Pemasaran"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 23,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran | Bidang Perluasan Pemasaran | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          413.86,
+          936.0,
+          466.3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-2613ab147800c05700",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran | Bidang Strategi Pemasaran",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran | Bidang Strategi Pemasaran",
+    "unit": "Bidang Strategi Pemasaran",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Pemasaran",
+      "Bidang Strategi Pemasaran"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 23,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pemasaran | Bidang Strategi Pemasaran | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          466.3,
+          936.0,
+          518.88
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-52c4e44eed8794246b",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pembiayaan | Bidang Perencanaan dan Pengembangan Pembiayaan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pembiayaan | Bidang Perencanaan dan Pengembangan Pembiayaan",
+    "unit": "Bidang Perencanaan dan Pengembangan Pembiayaan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Pembiayaan",
+      "Bidang Perencanaan dan Pengembangan Pembiayaan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 24,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Pembiayaan | Bidang Perencanaan dan Pengembangan Pembiayaan | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          119.78
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-faefa41001f093fab9",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Rantai Pasok | Bidang Perencanaan dan Pengembangan Rantai Pasok",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Rantai Pasok | Bidang Perencanaan dan Pengembangan Rantai Pasok",
+    "unit": "Bidang Perencanaan dan Pengembangan Rantai Pasok",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Rantai Pasok",
+      "Bidang Perencanaan dan Pengembangan Rantai Pasok"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 24,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Rantai Pasok | Bidang Perencanaan dan Pengembangan Rantai Pasok | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          119.78,
+          936.0,
+          185.33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-e4a2232f82c6c825d1",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Akselerasi Jaringan Usaha | Bidang Perencanaan dan Pengembangan Akselerasi Jaringan Usaha",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Akselerasi Jaringan Usaha | Bidang Perencanaan dan Pengembangan Akselerasi Jaringan Usaha",
+    "unit": "Bidang Perencanaan dan Pengembangan Akselerasi Jaringan Usaha",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Asisten Deputi Akselerasi Jaringan Usaha",
+      "Bidang Perencanaan dan Pengembangan Akselerasi Jaringan Usaha"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 24,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Akselerasi Jaringan Usaha | Bidang Perencanaan dan Pengembangan Akselerasi Jaringan Usaha | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          185.33,
+          936.0,
+          250.85
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-2b1d3acd08909156f9",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Kemitraan | Bidang Pengembangan Kemitraan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Kemitraan | Bidang Pengembangan Kemitraan",
+    "unit": "Bidang Pengembangan Kemitraan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Asisten Deputi Kemitraan",
+      "Bidang Pengembangan Kemitraan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 24,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Kemitraan | Bidang Pengembangan Kemitraan | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          250.85,
+          936.0,
+          303.31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-7b33377cbf91518400",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha | Bidang Perencanaan dan Pengembangan Pemetaan Potensi Usaha",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha | Bidang Perencanaan dan Pengembangan Pemetaan Potensi Usaha",
+    "unit": "Bidang Perencanaan dan Pengembangan Pemetaan Potensi Usaha",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Asisten Deputi Pemetaan Potensi Usaha",
+      "Bidang Perencanaan dan Pengembangan Pemetaan Potensi Usaha"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 24,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha | Bidang Perencanaan dan Pengembangan Pemetaan Potensi Usaha | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          303.31,
+          936.0,
+          368.83
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-51ff56e83ab318ea2e",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pengembangan Produksi | Bidang Perencanaan dan Pengembangan Produksi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pengembangan Produksi | Bidang Perencanaan dan Pengembangan Produksi",
+    "unit": "Bidang Perencanaan dan Pengembangan Produksi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Asisten Deputi Pengembangan Produksi",
+      "Bidang Perencanaan dan Pengembangan Produksi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 24,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pengembangan Produksi | Bidang Perencanaan dan Pengembangan Produksi | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          368.83,
+          936.0,
+          421.3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-e3dbea58ce92e82bae",
+    "name": "Kementerian Koperasi | Inspektorat | Bagian Umum",
+    "raw_name": "Kementerian Koperasi | Inspektorat | Bagian Umum",
+    "unit": "Bagian Umum",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Inspektorat",
+      "Bagian Umum"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 24,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Inspektorat | Bagian Umum | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 3 | - | 1 | - | 4",
+        "bbox": [
+          0,
+          421.3,
+          936.0,
+          467.86
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-d293e01a34cf1b2577",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama | Bagian Advokasi dan Pertimbangan Hukum",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama | Bagian Advokasi dan Pertimbangan Hukum",
+    "unit": "Bagian Advokasi dan Pertimbangan Hukum",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Hukum dan Kerja Sama",
+      "Bagian Advokasi dan Pertimbangan Hukum"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 25,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama | Bagian Advokasi dan Pertimbangan Hukum | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          100.7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-b1a2266eb42f3d8db2",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama | Bagian Perundang-undangan dan Kerja Sama",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama | Bagian Perundang-undangan dan Kerja Sama",
+    "unit": "Bagian Perundang-undangan dan Kerja Sama",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Hukum dan Kerja Sama",
+      "Bagian Perundang-undangan dan Kerja Sama"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 25,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama | Bagian Perundang-undangan dan Kerja Sama | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          100.7,
+          936.0,
+          153.26
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-669c3e421e7d2f3006",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan | Bagian Dukungan Strategis Pimpinan",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan | Bagian Dukungan Strategis Pimpinan",
+    "unit": "Bagian Dukungan Strategis Pimpinan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan",
+      "Bagian Dukungan Strategis Pimpinan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 25,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan | Bagian Dukungan Strategis Pimpinan | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          153.26,
+          936.0,
+          205.73
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-20ff9de9e87ab227db",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan | Bagian Perencanaan dan Evaluasi",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan | Bagian Perencanaan dan Evaluasi",
+    "unit": "Bagian Perencanaan dan Evaluasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan",
+      "Bagian Perencanaan dan Evaluasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 25,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Manajemen Kinerja dan Dukungan Strategis Pimpinan | Bagian Perencanaan dan Evaluasi | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          205.73,
+          936.0,
+          258.29
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-2aa54122c479bfa638",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi; | Bagian Organisasi, Tata Laksana, dan Reformasi Birokrasi",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi; | Bagian Organisasi, Tata Laksana, dan Reformasi Birokrasi",
+    "unit": "Bagian Organisasi, Tata Laksana, dan Reformasi Birokrasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Sumber Daya Manusia dan Organisasi;",
+      "Bagian Organisasi, Tata Laksana, dan Reformasi Birokrasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 25,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi; | Bagian Organisasi, Tata Laksana, dan Reformasi Birokrasi | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 3 | - | - | - | 3",
+        "bbox": [
+          0,
+          258.29,
+          936.0,
+          310.75
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-db15d52479e0a027f7",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Keuangan",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Keuangan",
+    "unit": "Bagian Keuangan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Umum dan Keuangan",
+      "Bagian Keuangan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 25,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Keuangan | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          310.75,
+          936.0,
+          357.31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-7e7637e105a2ffc51a",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Pengadaan Barang/Jasa",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Pengadaan Barang/Jasa",
+    "unit": "Bagian Pengadaan Barang/Jasa",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Umum dan Keuangan",
+      "Bagian Pengadaan Barang/Jasa"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 25,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Pengadaan Barang/Jasa | S-1 MANAJEMEN/ S-1 TEKNIK INFORMATIKA/ S-1 EKONOMI/ S- 1 EKONOMI PEMBANGUNAN/ S-1 PENDIDIKAN EKONOMI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          357.31,
+          936.0,
+          403.78
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-b02a51949adda79746",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi | Bidang Perencanaan dan Pengembangan Digitalisasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi | Bidang Perencanaan dan Pengembangan Digitalisasi",
+    "unit": "Bidang Perencanaan dan Pengembangan Digitalisasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Digitalisasi",
+      "Bidang Perencanaan dan Pengembangan Digitalisasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 39,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "21 | PENGOLAH DATA DAN INFORMASI | Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi | Bidang Perencanaan dan Pengembangan Digitalisasi | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          232.73,
+          936.0,
+          302.35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-3a98f35780d28c8a83",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Pengelolaan Data | Bidang Perencanaan dan Pengembangan Pengelolaan Data",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Pengelolaan Data | Bidang Perencanaan dan Pengembangan Pengelolaan Data",
+    "unit": "Bidang Perencanaan dan Pengembangan Pengelolaan Data",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Pengelolaan Data",
+      "Bidang Perencanaan dan Pengembangan Pengelolaan Data"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 39,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Pengelolaan Data | Bidang Perencanaan dan Pengembangan Pengelolaan Data | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          371.83,
+          936.0,
+          441.34
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-1267bab45ec8cec22d",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi | Bidang Revitalisasi",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi | Bidang Revitalisasi",
+    "unit": "Bidang Revitalisasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Asisten Deputi Restrukturisasi dan Revitalisasi",
+      "Bidang Revitalisasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 39,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Restrukturisasi dan Revitalisasi | Bidang Revitalisasi | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          499.3,
+          936.0,
+          557.4
+        ]
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 40,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "INFORMATIKA",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          106.82
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-0291f41560905cb8c8",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Bagian Manajemen Kinerja",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Bagian Manajemen Kinerja",
+    "unit": "Bagian Manajemen Kinerja",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Bagian Manajemen Kinerja"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 40,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Bagian Manajemen Kinerja | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMASI/ D-III TEKNIK INFORMATIKA | 2 | - | - | - | 2",
+        "bbox": [
+          0,
+          185.33,
+          936.0,
+          266.33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-52f05be06aa38c695f",
+    "name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Bagian Umum",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Bagian Umum",
+    "unit": "Bagian Umum",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi",
+      "Bagian Umum"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 40,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Bagian Umum | D-III ADMINISTRASI BISNIS/ D-III MANAJEMEN PERKANTORAN/ D- III TEKNOLOGI INFORMASI/ D-III SISTEM INFORMASI AKUNTANSI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          266.33,
+          936.0,
+          312.79
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-32a90cb94fdf16291c",
+    "name": "dan Keuangan",
+    "raw_name": "dan Keuangan",
+    "unit": "dan Keuangan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "dan Keuangan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 40,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "dan Keuangan | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 4 | - | 1 | - | 5",
+        "bbox": [
+          0,
+          312.79,
+          936.0,
+          382.27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-f70e9d8c3cfd072bc9",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | Bidang Penilaian Kesehatan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | Bidang Penilaian Kesehatan",
+    "unit": "Bidang Penilaian Kesehatan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan",
+      "Bidang Penilaian Kesehatan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 40,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Kepatuhan Prinsip dan Penilaian Kesehatan | Bidang Penilaian Kesehatan | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          451.78,
+          936.0,
+          521.4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-2b087e5339d255302b",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi | Bagian Manajemen Kinerja",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi | Bagian Manajemen Kinerja",
+    "unit": "Bagian Manajemen Kinerja",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengawasan Koperasi",
+      "Sekretariat Deputi Bidang Pengawasan Koperasi",
+      "Bagian Manajemen Kinerja"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 41,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi | Bagian Manajemen Kinerja | D-III TEKNIK INFORMASI KOMUNIKASI/ D-III SISTEM INFORMATIKA/ D-III MATEMATIKA/ D-III AKUNTANSI/ D-III SISTEM INFORMASI | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          262.73,
+          936.0,
+          320.83
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-9a44ed5730ca50835a",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Literasi dan Penyuluhan | Bidang Perencanaan dan Pengembangan Literasi dan Penyuluhan",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Literasi dan Penyuluhan | Bidang Perencanaan dan Pengembangan Literasi dan Penyuluhan",
+    "unit": "Bidang Perencanaan dan Pengembangan Literasi dan Penyuluhan",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Literasi dan Penyuluhan",
+      "Bidang Perencanaan dan Pengembangan Literasi dan Penyuluhan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 41,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Literasi dan Penyuluhan | Bidang Perencanaan dan Pengembangan Literasi dan Penyuluhan | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          320.83,
+          936.0,
+          390.31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-f740e0f49b9ab93c87",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta | Bidang Pelatihan Perkoperasian",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta | Bidang Pelatihan Perkoperasian",
+    "unit": "Bidang Pelatihan Perkoperasian",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta",
+      "Bidang Pelatihan Perkoperasian"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 42,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Peningkatan Kapasitas Sumber Daya Manusia dan Talenta | Bidang Pelatihan Perkoperasian | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          123.74
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-df636a548b4a4c23cb",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Bagian Manajemen Kinerja",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Bagian Manajemen Kinerja",
+    "unit": "Bagian Manajemen Kinerja",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi",
+      "Bagian Manajemen Kinerja"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 42,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Sekretariat Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Bagian Manajemen Kinerja | D-III ADMINISTRASI KEARSIPAN/ D-III ADMINISTRASI KESEKRETARIATAN/ D-III TEKNIK INFORMASI KOMUNIKASI/ D-III AKUNTANSI/ D-III MATEMATIKA | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          193.25,
+          936.0,
+          262.73
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-359a9b608c5262e15e",
+    "name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Sekretariat Deputi Bidang Pengembangan Usaha Koperasi | Bagian Manajemen Kinerja",
+    "raw_name": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Sekretariat Deputi Bidang Pengembangan Usaha Koperasi | Bagian Manajemen Kinerja",
+    "unit": "Bagian Manajemen Kinerja",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Deputi Bidang Pengembangan Usaha Koperasi",
+      "Sekretariat Deputi Bidang Pengembangan Usaha Koperasi",
+      "Bagian Manajemen Kinerja"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 43,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Sekretariat Deputi Bidang Pengembangan Usaha Koperasi | Bagian Manajemen Kinerja | D-III SISTEM INFORMATIKA/ D-III MATEMATIKA/ D-III AKUNTANSI | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          54.26,
+          936.0,
+          112.22
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-4fab4b633eac0d69f0",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Data dan Teknologi Informasi",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Data dan Teknologi Informasi",
+    "unit": "Bagian Data dan Teknologi Informasi",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi",
+      "Bagian Data dan Teknologi Informasi"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 43,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Data dan Teknologi Informasi | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          181.73,
+          936.0,
+          251.33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-4ba5fd0e26fd6b6e10",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Hubungan Masyarakat",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Hubungan Masyarakat",
+    "unit": "Bagian Hubungan Masyarakat",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi",
+      "Bagian Hubungan Masyarakat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 43,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi | Bagian Hubungan Masyarakat | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          251.33,
+          936.0,
+          320.83
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-2b3abd78126b4d67b0",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi; | Bagian Sumber Daya Manusia Aparatur",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi; | Bagian Sumber Daya Manusia Aparatur",
+    "unit": "Bagian Sumber Daya Manusia Aparatur",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Sumber Daya Manusia dan Organisasi;",
+      "Bagian Sumber Daya Manusia Aparatur"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 44,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi; | Bagian Sumber Daya Manusia Aparatur | D-III MANAJEMEN INFORMATIKA/ D-III SISTEM INFORMASI/ D-III MATEMATIKA/ D-III STATISTIKA/ D-III AKUNTANSI/ D-III TEKNIK INFORMATIKA | 1 | - | - | - | 1",
+        "bbox": [
+          0,
+          193.25,
+          936.0,
+          262.73
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-d861c8755b8faf6cad",
+    "name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Rumah Tangga dan Barang Milik Negara | Subbagian Rumah Tangga",
+    "raw_name": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Rumah Tangga dan Barang Milik Negara | Subbagian Rumah Tangga",
+    "unit": "Subbagian Rumah Tangga",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Kementerian Koperasi",
+      "Sekretariat Kementerian",
+      "Biro Umum dan Keuangan",
+      "Bagian Rumah Tangga dan Barang Milik Negara",
+      "Subbagian Rumah Tangga"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 44,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": "Lampiran I · Alokasi unit",
+        "raw_text": "Kementerian Koperasi | Sekretariat Kementerian | Biro Umum dan Keuangan | Bagian Rumah Tangga dan Barang Milik Negara | Subbagian Rumah Tangga | D-III TEKNIK KOMPUTER/ D-III TEKNIK ELEKTRO/ D-III TEKNIK MESIN | 1 | - | 1 | - | 2",
+        "bbox": [
+          0,
+          401.86,
+          936.0,
+          454.3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-5d6114af76cd7ebc4e",
+    "name": "Unit Pusat",
+    "raw_name": "Unit Pusat",
+    "unit": "Unit Pusat",
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unit",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Unit Pusat"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 12,
+        "section": "Lampiran · Alokasi",
+        "table_title": "Lampiran · Alokasi",
+        "raw_text": "1. | Dosen Asisten Ahli | S-2 Ilmu Hukum S-2 Hukum | Unit Pusat | 2 | 1 | 0 | 0 | 3",
+        "bbox": [
+          0,
+          243.65,
+          936.0,
+          281.45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-5e24bbdca09c5604a2",
+    "name": "Unit Pusat dan Balai Pelatihan Hukum",
+    "raw_name": "Unit Pusat dan Balai Pelatihan Hukum",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unspecified",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Unit Pusat dan Balai Pelatihan Hukum"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 12,
+        "section": "Lampiran · Alokasi",
+        "table_title": "Lampiran · Alokasi",
+        "raw_text": "2. | Widyaiswara Ahli Pertama | S-2 Sistem Informasi S-2 Kebijakan Publik S-2 Hukum S-2 Ilmu Politik S-2 Psikologi S-2 Ilmu Informatika S-2 Sistem Informasi Manajemen S-2 Ilmu Komputer S-2 Teknologi Informasi S-2 Ilmu Manajemen S-2 Teknik Komputer | Unit Pusat dan Balai Pelatihan Hukum | 31 | 1 | 0 | 0 | 32",
+        "bbox": [
+          0,
+          281.45,
+          936.0,
+          430.18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-c0d6f27e650028c843",
+    "name": "Unit Pusat dan Kantor Wilayah",
+    "raw_name": "Unit Pusat dan Kantor Wilayah",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unspecified",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Unit Pusat dan Kantor Wilayah"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 12,
+        "section": "Lampiran · Alokasi",
+        "table_title": "Lampiran · Alokasi",
+        "raw_text": "3. | Perancang Peraturan Perundang-undangan Ahli Pertama | S-1 Hukum S-1 Ilmu Hukum | Unit Pusat dan Kantor Wilayah | 120 | 3 | 4 | 4 | 131",
+        "bbox": [
+          0,
+          430.18,
+          936.0,
+          480.58
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-3e1c55812ee50b9714",
+    "name": "Unit Pusat Inggris",
+    "raw_name": "Unit Pusat Inggris",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unspecified",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Unit Pusat Inggris"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 14,
+        "section": "Lampiran · Alokasi",
+        "table_title": "Lampiran · Alokasi",
+        "raw_text": "10. | Penerjemah Ahli Pertama | S-1 Bahasa Inggris S-1 Sastra Inggris S-1 Bahasa dan Kebudayaan | Unit Pusat Inggris | 2 | 1 | 0 | 0 | 3",
+        "bbox": [
+          0,
+          509.38,
+          936.0,
+          559.92
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-6b6919cb6d63527b50",
+    "name": "Unit Pusat dan Kantor Wilayah Informatika",
+    "raw_name": "Unit Pusat dan Kantor Wilayah Informatika",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unspecified",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Unit Pusat dan Kantor Wilayah Informatika"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 15,
+        "section": "Lampiran · Alokasi",
+        "table_title": "Lampiran · Alokasi",
+        "raw_text": "11. | Pranata Komputer Ahli Pertama | D-IV Sistem Informasi D-IV Ilmu Komputer D-IV Teknologi Informasi D-IV Teknik Komputer D-IV Teknik Informatika D-IV Ilmu Informatika D-IV Teknik Komputer dan S-1 Teknologi Informasi S-1 Teknik Informatika S-1 Ilmu Komputer S-1 Informatika S-1 Teknik Komputer S-1 Ilmu Informatika S-1 Sistem Informasi | Unit Pusat dan Kantor Wilayah Informatika | 186 | 5 | 6 | 3 | 200",
+        "bbox": [
+          0,
+          136.46,
+          936.0,
+          326.11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "placement-bd453f2d467663ea31",
+    "name": "Satuan kerja Mahkamah Agung dan Badan Peradilan",
+    "raw_name": "Satuan kerja Mahkamah Agung dan Badan Peradilan",
+    "unit": null,
+    "region": null,
+    "island": null,
+    "province": null,
+    "city": null,
+    "scope": "unspecified",
+    "alternative_locations": [],
+    "alternative_provinces": [],
+    "organization_path": [
+      "Satuan kerja Mahkamah Agung dan Badan Peradilan"
+    ],
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 2,
+        "section": "Alokasi berkode",
+        "table_title": "Alokasi berkode",
+        "raw_text": "1 | Analis Perkara Peradilan/Calon Hakim Peradilan Umum (S-1) | CHU | S-1 HUKUM S-1 ILMU HUKUM | 842 | - | 8 | 850",
+        "bbox": [
+          0,
+          213.84,
+          612.0,
+          254.16
+        ]
+      },
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 1,
+        "section": "Penetapan kebutuhan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  }
+]

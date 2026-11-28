@@ -1,0 +1,12 @@
+{
+  "crossPageQualifications": {
+    "parts": ["S-1 ILMU KOMPUTER/ D-", "IV TEKNIK INFORMATIKA/ D-IV SISTEM INFORMASI"],
+    "keys": ["s1-ilmu-komputer", "d4-teknik-informatika", "d4-sistem-informasi"]
+  },
+  "cells": {"dash": "-", "empty": "", "explicitZero": "0", "groupedNumber": "4.430"},
+  "linkOnlyCompensation": "Dapat dilihat pada tautan https://sscasn.bkn.go.id/",
+  "revisionProfiles": {
+    "source": {"abbr": "Instansi uji", "date": "2026-11-26", "official": 100},
+    "revision": {"abbr": "Instansi uji", "date": "2026-11-27", "official": 110, "supersedes": "source"}
+  }
+}

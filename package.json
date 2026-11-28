@@ -1,0 +1,59 @@
+{
+  "name": "cpns-formasi-explorer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:e2e": "playwright test",
+    "data:extract": "python scripts/extraction/pipeline.py extract",
+    "data:normalize": "python scripts/extraction/pipeline.py normalize",
+    "data:validate": "python scripts/extraction/pipeline.py validate",
+    "data:index": "python scripts/extraction/pipeline.py index",
+    "data:stats": "python scripts/extraction/pipeline.py stats",
+    "data:sync": "python scripts/extraction/pipeline.py sync"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tanstack/react-table": "^8.21.3",
+    "@tanstack/react-virtual": "^3.14.28",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "exceljs": "^4.4.0",
+    "fuse.js": "^7.5.0",
+    "geist": "^1.9.2",
+    "lucide-react": "^1.83.0",
+    "next": "^16.4.6",
+    "next-themes": "^0.4.6",
+    "nuqs": "^2.10.3",
+    "pdfjs-dist": "^6.5.438",
+    "postcss": "^8.5.34",
+    "radix-ui": "^1.8.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.2",
+    "tailwind-merge": "^3.7.1",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "11.1.1"
+    }
+  }
+}
