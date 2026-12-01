@@ -11,6 +11,8 @@
 
 Verifikasi snapshot mencakup checksum sumber dan salinan viewer, sinkronisasi berulang, validasi skema dan relasi, serta kecocokan KPI. Uji browser mencakup pencarian berbasis URL, filter seluler, ekspor, dokumen sumber, dan privasi profil.
 
+Halaman profil memuat indeks formasi publik melalui `/api/profil` setelah dibuka. Build terbaru menghasilkan HTML profil 23.322 byte dari sebelumnya 30.101.047 byte. Pencocokan tetap berjalan di browser.
+
 Kondisi persyaratan yang belum stabil untuk dinormalisasi tetap disimpan bersama kutipan sumber. Revisi yang mengganti sebagian alokasi masih memerlukan adapter dan pemeriksaan cakupan. Tesseract tersedia sebagai jalur ekstraksi opsional. Dataset saat ini memakai text layer dan transkripsi visual terverifikasi untuk dua area.
 
 ## Menjalankan pemeriksaan

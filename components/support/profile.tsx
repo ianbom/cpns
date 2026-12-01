@@ -1,12 +1,44 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
-import { assessProfile, type ProfileRow } from "@/lib/local/profile-match";
+import { useEffect, useState } from "react";
+import { assessProfile, type ProfileIndex, type ProfileRow } from "@/lib/local/profile-match";
 import { emptyProfile, updateProfile, useLocal } from "@/lib/local/store";
 import { actionClass, Empty, fieldClass, linkClass, number, Panel } from "./ui";
 
-export default function ProfileForm({ rows }: { rows: ProfileRow[] }) {
+export default function ProfileForm() {
+  const [rows, setRows] = useState<ProfileRow[] | null>();
+  const [retry, setRetry] = useState(0);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/api/profil", { signal: controller.signal })
+      .then(async response => {
+        if (!response.ok) throw new Error("Data profil gagal dimuat.");
+        const index: ProfileIndex = await response.json();
+        return index.rows.map(({ education, gpaNotApplicable, ...row }): ProfileRow => ({
+          ...row,
+          education: index.qualifications[education],
+          field_status: gpaNotApplicable ? { minimum_gpa: "not_applicable" } : {},
+        }));
+      })
+      .then(loaded => { if (!controller.signal.aborted) setRows(loaded); })
+      .catch(() => { if (!controller.signal.aborted) setRows(null); });
+    return () => controller.abort();
+  }, [retry]);
+
+  if (!rows) return <Panel title="Kriteria pribadi">
+    {rows === null ? <div className="space-y-2 text-sm">
+      <p role="alert">Data formasi gagal dimuat.</p>
+      <button type="button" className={actionClass} onClick={() => {
+        setRows(undefined);
+        setRetry(value => value + 1);
+      }}>Coba lagi</button>
+    </div> : <p role="status" className="text-sm text-muted-foreground">Memuat data formasi…</p>}
+  </Panel>;
+  return <ProfileFields rows={rows} />;
+}
+
+function ProfileFields({ rows }: { rows: ProfileRow[] }) {
   const { profile } = useLocal();
   const [limit, setLimit] = useState(20);
   const education = new Map(rows.flatMap((row) => row.education.map(({ key, level, program }) => [key, [level, program].filter(Boolean).join(" ")] as const)));

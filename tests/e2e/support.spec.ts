@@ -37,9 +37,9 @@ test("keeps bookmark edits, comparison, and profile on the browser", async ({ pa
     bookmark: { group: "Pertimbangan", priority: "tinggi", notes: "Periksa persyaratan pada PDF." },
   });
 
-  await page.goto("/profil");
   const outbound: string[] = [];
   page.on("request", (request) => outbound.push([decodeURIComponent(request.url()), request.postData()].join(" ")));
+  await page.goto("/profil");
   await page.getByLabel("Usia saat melamar").fill("27");
   await page.getByLabel("IPK", { exact: true }).fill("3.77");
   const level = await page.getByLabel("Jenjang pendidikan").selectOption({ index: 1 });
@@ -57,6 +57,19 @@ test("keeps bookmark edits, comparison, and profile on the browser", async ({ pa
   await expect(page.getByLabel("Penghasilan minimum (Rp)")).toHaveValue("6543210");
   await expect(page).toHaveURL(/\/profil$/);
   expect(outbound.filter((request) => request.includes("3.77") || request.includes("6543210"))).toEqual([]);
+});
+
+test("keeps the profile page and its public index within deployment limits", async ({ request }) => {
+  const page = await request.get("/profil");
+  expect(page.ok()).toBe(true);
+  expect((await page.body()).byteLength).toBeLessThan(200_000);
+  const response = await request.get("/api/profil");
+  expect(response.ok()).toBe(true);
+  expect((await response.body()).byteLength).toBeLessThan(4_500_000);
+  const { qualifications, rows } = await response.json();
+  expect(qualifications.length).toBeGreaterThan(0);
+  expect(rows.length).toBeGreaterThan(0);
+  expect(rows.every(({ education }: { education: number }) => Array.isArray(qualifications[education]))).toBe(true);
 });
 
 test("opens the referenced PDF page with a direct PDF fallback", async ({ page, request }) => {

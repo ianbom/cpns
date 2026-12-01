@@ -3,6 +3,10 @@ import { relatedLevel, relatedProgram } from "@/lib/data/education";
 import type { Profile } from "./store";
 
 export type ProfileRow = Pick<ListingRow, "id" | "position" | "agency" | "agency_id" | "agency_short" | "education" | "province" | "city" | "placement" | "alternative_provinces" | "need_type" | "minimum_age" | "maximum_age" | "minimum_gpa" | "compensation_min" | "compensation_max" | "field_status">;
+export type ProfileIndex = {
+  qualifications: ProfileRow["education"][];
+  rows: (Omit<ProfileRow, "education" | "field_status"> & { education: number; gpaNotApplicable?: true })[];
+};
 const same = (a: string, b: string | null) => !!b && a.trim().toLocaleLowerCase("id") === b.trim().toLocaleLowerCase("id");
 const amount = new Intl.NumberFormat("id-ID", { style: "currency", currency: "IDR", maximumFractionDigits: 0 });
 const validNumber = (value: string) => value.trim() && Number.isFinite(Number(value));
