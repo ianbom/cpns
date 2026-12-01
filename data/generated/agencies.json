@@ -201,6 +201,63 @@
     ]
   },
   {
+    "id": "kemenhut",
+    "name": "Kementerian Kehutanan Republik Indonesia",
+    "abbreviation": "Kemenhut",
+    "kind": "Kementerian",
+    "address": null,
+    "website": "https://www.kehutanan.go.id",
+    "recruitment_website": "https://casn.kehutanan.go.id/pengumuman.html?id=7646a6d6-d057-4609-8fd0-f7a4ac1fb988",
+    "email": null,
+    "phone": null,
+    "official_quota": 70000,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-e8c15625095d76d035",
+        "file_name": "KEMENHUT.pdf",
+        "page_number": 1,
+        "section": "Pengumuman resmi pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kemenkes",
+    "name": "Kementerian Kesehatan Republik Indonesia",
+    "abbreviation": "Kemenkes",
+    "kind": "Kementerian",
+    "address": null,
+    "website": "https://kemkes.go.id",
+    "recruitment_website": "https://casn.kemkes.go.id/Pengumuman.rpd",
+    "email": "casn@kemkes.go.id",
+    "phone": "0811-8858-593",
+    "official_quota": 12612,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 1,
+        "section": "Ringkasan kebutuhan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 10,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
     "id": "kemenkop",
     "name": "Kementerian Koperasi",
     "abbreviation": "Kemenkop",
@@ -278,6 +335,72 @@
         "file_name": "KEMENKUM.pdf",
         "page_number": 17,
         "section": "Lampiran · Alokasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kementan",
+    "name": "Kementerian Pertanian Republik Indonesia",
+    "abbreviation": "Kementan",
+    "kind": "Kementerian",
+    "address": "Jalan Harsono RM Nomor 3, Pasar Minggu, Jakarta 12550",
+    "website": "https://pertanian.go.id",
+    "recruitment_website": "https://casn.pertanian.go.id/2026",
+    "email": null,
+    "phone": null,
+    "official_quota": 2364,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 15,
+        "section": "Persyaratan dan mekanisme",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kemlu",
+    "name": "Kementerian Luar Negeri Republik Indonesia",
+    "abbreviation": "Kemlu",
+    "kind": "Kementerian",
+    "address": null,
+    "website": "https://kemlu.go.id",
+    "recruitment_website": "https://e-casn.kemlu.go.id/pengumuman/detail/343243399",
+    "email": null,
+    "phone": null,
+    "official_quota": 285,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-b8c461d449c9dfa074",
+        "file_name": "KEMLU.pdf",
+        "page_number": 1,
+        "section": "Pengumuman dan lampiran pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-b8c461d449c9dfa074",
+        "file_name": "KEMLU.pdf",
+        "page_number": 7,
+        "section": "Pengumuman dan lampiran pengadaan",
         "table_title": null,
         "raw_text": null,
         "bbox": null

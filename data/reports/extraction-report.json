@@ -1,6 +1,6 @@
 {
-  "files_found": 10,
-  "files_processed": 10,
+  "files_found": 17,
+  "files_processed": 17,
   "documents": [
     {
       "document_id": "doc-55ce1a4ef625bda8ac",
@@ -59,6 +59,46 @@
       "duplicate_of": null
     },
     {
+      "document_id": "doc-65289c5bcc5bb4e0b2",
+      "file_name": "KEMENHUT-1.pdf",
+      "pages": 630,
+      "checksum": "59199ea1962ad3d3c1fd2edda615a3c1985d2656307aefa0d108db7d0b7a43fd",
+      "adapter": "KEMENHUT-1",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-e8c15625095d76d035",
+      "file_name": "KEMENHUT.pdf",
+      "pages": 19,
+      "checksum": "06dae9934beb5e88edb792046514c2529619c404409ba423b98597380b8612f4",
+      "adapter": "KEMENHUT",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-b38e01fa0a99ed6828",
+      "file_name": "KEMENKES-1.pdf",
+      "pages": 2,
+      "checksum": "348212462dc9cf009d038cbcb11ce43081c1cefe909115d97b4bea49ad7adcd7",
+      "adapter": "KEMENKES-1",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-59c2ab828924c4964c",
+      "file_name": "KEMENKES-2.pdf",
+      "pages": 21,
+      "checksum": "07526317be1f42cc8d3f369055bb74ba202cfeeaaf598baa54c7a3e0ee3c545e",
+      "adapter": "KEMENKES-2",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-a800c7463a4c7e3868",
+      "file_name": "KEMENKES.pdf",
+      "pages": 10,
+      "checksum": "ca60dc317f271b2685ef4ae025c88f63f278b969dc7c7282b1e29bbf25f16c18",
+      "adapter": "KEMENKES",
+      "duplicate_of": null
+    },
+    {
       "document_id": "doc-070d0efd6b0e8599f1",
       "file_name": "KEMENKOP.pdf",
       "pages": 55,
@@ -75,6 +115,22 @@
       "duplicate_of": null
     },
     {
+      "document_id": "doc-81b54b017f3c541e0a",
+      "file_name": "KEMENTAN.pdf",
+      "pages": 17,
+      "checksum": "771334f0a8187e53897a5c4a18ace1f6f27bfba1e5cd8dd0b0a573d679a1d53a",
+      "adapter": "KEMENTAN",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-b8c461d449c9dfa074",
+      "file_name": "KEMLU.pdf",
+      "pages": 26,
+      "checksum": "fb6683cd901937f5376a8bdf5e90fceba4ad95dc8329a278b6593aa589e4c2cc",
+      "adapter": "KEMLU",
+      "duplicate_of": null
+    },
+    {
       "document_id": "doc-0b9e909ab75b4bc96a",
       "file_name": "MA.pdf",
       "pages": 17,
@@ -83,6 +139,6 @@
       "duplicate_of": null
     }
   ],
-  "pages": 227,
+  "pages": 952,
   "failures": []
 }

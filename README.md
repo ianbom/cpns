@@ -43,8 +43,7 @@ npm run build
 
 ## Sumber dan batas data
 
-Sepuluh PDF memuat delapan pengumuman dan dua lampiran BPKP. Dataset pencarian merekonsiliasi 12.532 kebutuhan pada 1.176 alokasi. Lampiran III BPKP dan Lampiran I satuan kerja Mahkamah Agung masih absen dari berkas lokal. [Laporan kualitas data](docs/data-quality-report.md)
-
+Pembaruan 1 Desember 2026 mencakup Kemenhut, Kementan, Kemlu, Kemenkes, serta pengumuman web Kemenag dan Polri. Formasi Kementan bersumber dari tabel web yang dirujuk PDF resminya. [Laporan kualitas data](docs/data-quality-report.md)
 CPNS Formasi Explorer adalah alat bantu independen. Pendaftaran resmi dan keputusan administrasi mengikuti SSCASN dan pengumuman instansi. Kecocokan profil membantu membaca persyaratan dan tidak menjamin kelayakan atau kelulusan. [SSCASN](https://sscasn.bkn.go.id/)
 
 ## Dokumentasi

@@ -11,6 +11,7 @@ export const sourceSchema = z.object({
   document_id: id, file_name: id, page_number: z.int().positive(),
   section: text, table_title: text, raw_text: text,
   bbox: z.array(z.number()).nullable().optional(),
+  url: z.url({ protocol: /^https$/ }).optional(),
 });
 export const needSchema = z.object({ raw: id, normalized: id });
 export const educationMatchSchema = z.object({

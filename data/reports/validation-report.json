@@ -1,11 +1,11 @@
 {
-  "documents": 10,
-  "pages": 227,
-  "issues": 3,
-  "positive_allocations": 1176,
-  "verified_quota": 12532,
+  "documents": 17,
+  "pages": 952,
+  "issues": 5,
+  "positive_allocations": 5995,
+  "verified_quota": 85181,
   "by_status": {
-    "verified": 7,
-    "needs_review": 3
+    "verified": 12,
+    "needs_review": 5
   }
 }

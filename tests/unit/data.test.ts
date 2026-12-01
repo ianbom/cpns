@@ -6,9 +6,9 @@ const data = getData();
 
 describe('snapshot sumber CPNS', () => {
   it('covers every page and retains source-backed active leaves', () => {
-    expect(data.reports.coverage).toHaveLength(227);
+    expect(data.reports.coverage).toHaveLength(data.documents.reduce((n, doc) => n + doc.total_pages, 0));
     const documents = new Map(data.documents.map(doc => [doc.id, doc]));
-    expect(documents.size).toBe(10);
+    expect(documents.size).toBe(data.manifest.documents);
     const leafIds = new Set(data.listing.map(row => row.id));
     expect(leafIds.size).toBe(data.listing.length);
     for (const { id, source_references } of data.listing) {
@@ -21,12 +21,31 @@ describe('snapshot sumber CPNS', () => {
   });
 
   it('keeps reported and extracted quotas separate', () => {
-    expect(data.statistics.official_quota).toBe(12_532);
-    expect(data.statistics.quota).toBe(12_532);
+    expect(data.statistics.official_quota).toBe(data.documents.filter(doc => doc.active)
+      .reduce((n, doc) => n + (doc.official_quota ?? 0), 0));
+    expect(data.statistics.quota).toBe(data.listing.filter(row => row.verification_status === 'verified')
+      .reduce((n, row) => n + row.quota, 0));
     expect(data.reports.reconciliation.find(row => row.agency_id === 'bpkp')).toMatchObject({
       official_quota: 2_007, extracted_quota: 2_007, difference: 0,
     });
     expect(data.listing.filter(row => row.agency_id === 'bpk').reduce((n, row) => n + row.quota, 0)).toBe(952);
+  });
+
+  it('reconciles new official web and PDF allocations without counting annexes twice', () => {
+    for (const [agency, quota] of [['kementan', 2364], ['kemenhut', 70000], ['kemlu', 285]] as const) {
+      const rows = data.listing.filter(row => row.agency_id === agency);
+      expect(rows.reduce((n, row) => n + row.quota, 0)).toBe(quota);
+      expect(data.reports.reconciliation.find(row => row.agency_id === agency)).toMatchObject({
+        official_quota: quota, extracted_quota: quota, difference: 0,
+      });
+      expect(rows.every(row => row.source_references.some(ref =>
+        agency === 'kementan' ? ref.url?.startsWith('https://casn.pertanian.go.id/2026/formasi?page=') :
+          ref.file_name === (agency === 'kemenhut' ? 'KEMENHUT-1.pdf' : 'KEMLU.pdf')))).toBe(true);
+      if (agency === 'kementan') expect(rows).toHaveLength(1013);
+    }
+    expect(data.reports.reconciliation.find(row => row.agency_id === 'kemenkes')).toMatchObject({
+      official_quota: 12612, extracted_quota: 0, difference: 12612,
+    });
   });
 
   it('links BPKP appendices to one announcement and counts all placement leaves once', () => {

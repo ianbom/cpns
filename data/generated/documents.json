@@ -622,6 +622,286 @@
     ]
   },
   {
+    "id": "doc-65289c5bcc5bb4e0b2",
+    "agency_id": "kemenhut",
+    "file_name": "KEMENHUT-1.pdf",
+    "relative_path": "Formasi/KEMENHUT-1.pdf",
+    "title": "Lampiran rincian formasi CPNS Kementerian Kehutanan",
+    "number": "PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026",
+    "announcement_date": "2026-11-27",
+    "recruitment_year": 2026,
+    "total_pages": 630,
+    "checksum": "59199ea1962ad3d3c1fd2edda615a3c1985d2656307aefa0d108db7d0b7a43fd",
+    "pdf_url": "/documents/59199ea1962ad3d3c1fd2edda615a3c1985d2656307aefa0d108db7d0b7a43fd.pdf",
+    "extracted_at": "2026-12-01T05:18:27Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "verified",
+    "signatory": null,
+    "official_quota": null,
+    "extracted_quota": 0,
+    "source_url": "https://drive.google.com/file/d/1oWU0_95r63Z-cK3gv5Hf_9cbAFV45FY2/view",
+    "source_links": [],
+    "appendix_of": "doc-e8c15625095d76d035",
+    "source_references": [
+      {
+        "document_id": "doc-65289c5bcc5bb4e0b2",
+        "file_name": "KEMENHUT-1.pdf",
+        "page_number": 1,
+        "section": "Rincian penempatan dan kualifikasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-e8c15625095d76d035",
+    "agency_id": "kemenhut",
+    "file_name": "KEMENHUT.pdf",
+    "relative_path": "Formasi/KEMENHUT.pdf",
+    "title": "Pengadaan Calon Pegawai Negeri Sipil Kementerian Kehutanan Tahun Anggaran 2026",
+    "number": "PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026",
+    "announcement_date": "2026-11-27",
+    "recruitment_year": 2026,
+    "total_pages": 19,
+    "checksum": "06dae9934beb5e88edb792046514c2529619c404409ba423b98597380b8612f4",
+    "pdf_url": "/documents/06dae9934beb5e88edb792046514c2529619c404409ba423b98597380b8612f4.pdf",
+    "extracted_at": "2026-12-01T05:19:03Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "verified",
+    "signatory": "Dr. Ir. Mahfudz, M.P.",
+    "official_quota": 70000,
+    "extracted_quota": 70000,
+    "source_url": "https://drive.google.com/file/d/1I1fNjdkKrQl8Hs0q2OzSr9_CaiVfAyhz/view",
+    "source_links": [
+      {
+        "page_number": 11,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 16,
+        "url": "http://casn.kehutanan.go.id"
+      },
+      {
+        "page_number": 16,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 17,
+        "url": "http://casn.kehutanan.go.id"
+      },
+      {
+        "page_number": 18,
+        "url": "http://casn.kehutanan.go.id"
+      },
+      {
+        "page_number": 19,
+        "url": "http://casn.kehutanan.go.id"
+      },
+      {
+        "page_number": 19,
+        "url": "https://sscasn.bkn.go.id/"
+      }
+    ],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-e8c15625095d76d035",
+        "file_name": "KEMENHUT.pdf",
+        "page_number": 1,
+        "section": "Pengumuman resmi pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-b38e01fa0a99ed6828",
+    "agency_id": "kemenkes",
+    "file_name": "KEMENKES-1.pdf",
+    "relative_path": "Formasi/KEMENKES-1.pdf",
+    "title": "Lampiran I · Format surat keterangan penyandang disabilitas Kemenkes",
+    "number": "KP.01.02/A/19423/2026",
+    "announcement_date": "2026-11-30",
+    "recruitment_year": 2026,
+    "total_pages": 2,
+    "checksum": "348212462dc9cf009d038cbcb11ce43081c1cefe909115d97b4bea49ad7adcd7",
+    "pdf_url": "/documents/348212462dc9cf009d038cbcb11ce43081c1cefe909115d97b4bea49ad7adcd7.pdf",
+    "extracted_at": "2026-12-01T05:19:03Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "verified",
+    "signatory": null,
+    "official_quota": null,
+    "extracted_quota": 0,
+    "source_url": "https://casn.kemkes.go.id/documents26/cpns/Lampiran_1_CPNS_FORMAT_SURAT_KETERANGAN_PENYANDANG_DISABILITAS.pdf",
+    "source_links": [],
+    "appendix_of": "doc-a800c7463a4c7e3868",
+    "source_references": [
+      {
+        "document_id": "doc-b38e01fa0a99ed6828",
+        "file_name": "KEMENKES-1.pdf",
+        "page_number": 1,
+        "section": "Lampiran I · Format surat keterangan disabilitas",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-59c2ab828924c4964c",
+    "agency_id": "kemenkes",
+    "file_name": "KEMENKES-2.pdf",
+    "relative_path": "Formasi/KEMENKES-2.pdf",
+    "title": "Lampiran II · Kualifikasi dan Surat Tanda Registrasi tenaga kesehatan",
+    "number": "KP.01.02/A/19423/2026",
+    "announcement_date": "2026-11-30",
+    "recruitment_year": 2026,
+    "total_pages": 21,
+    "checksum": "07526317be1f42cc8d3f369055bb74ba202cfeeaaf598baa54c7a3e0ee3c545e",
+    "pdf_url": "/documents/07526317be1f42cc8d3f369055bb74ba202cfeeaaf598baa54c7a3e0ee3c545e.pdf",
+    "extracted_at": "2026-12-01T05:19:07Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "verified",
+    "signatory": null,
+    "official_quota": null,
+    "extracted_quota": 0,
+    "source_url": "https://casn.kemkes.go.id/documents26/cpns/Lampiran_2_SE_Persyaratan_Kualdik_dan_STR_CPNS_2026.pdf",
+    "source_links": [
+      {
+        "page_number": 21,
+        "url": "http://www.tcpdf.org"
+      }
+    ],
+    "appendix_of": "doc-a800c7463a4c7e3868",
+    "source_references": [
+      {
+        "document_id": "doc-59c2ab828924c4964c",
+        "file_name": "KEMENKES-2.pdf",
+        "page_number": 1,
+        "section": "Lampiran II · Persyaratan kualifikasi dan STR",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-a800c7463a4c7e3868",
+    "agency_id": "kemenkes",
+    "file_name": "KEMENKES.pdf",
+    "relative_path": "Formasi/KEMENKES.pdf",
+    "title": "Pengadaan calon pegawai negeri sipil di lingkungan kementerian kesehatan",
+    "number": "KP.01.02/A/19423/2026",
+    "announcement_date": "2026-11-30",
+    "recruitment_year": 2026,
+    "total_pages": 10,
+    "checksum": "ca60dc317f271b2685ef4ae025c88f63f278b969dc7c7282b1e29bbf25f16c18",
+    "pdf_url": "/documents/ca60dc317f271b2685ef4ae025c88f63f278b969dc7c7282b1e29bbf25f16c18.pdf",
+    "extracted_at": "2026-12-01T05:19:09Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "needs_review",
+    "signatory": "Kunta Wibawa Dasa Nugraha",
+    "official_quota": 12612,
+    "extracted_quota": 0,
+    "source_url": "https://casn.kemkes.go.id/documents26/cpns/Pengumuman_Pengadaan_CPNS_2026.pdf",
+    "source_links": [
+      {
+        "page_number": 1,
+        "url": "https://casn.kemkes.go.id"
+      },
+      {
+        "page_number": 2,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 3,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 4,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 5,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 5,
+        "url": "https://casn.kemkes.go.id"
+      },
+      {
+        "page_number": 6,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 7,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 7,
+        "url": "https://casn.kemkes.go.id"
+      },
+      {
+        "page_number": 8,
+        "url": "https://casn.kemkes.go.id"
+      },
+      {
+        "page_number": 9,
+        "url": "https://casn.kemkes.go.id"
+      },
+      {
+        "page_number": 10,
+        "url": "http://www.tcpdf.org"
+      },
+      {
+        "page_number": 10,
+        "url": "https://casn.kemkes.go.id"
+      },
+      {
+        "page_number": 10,
+        "url": "https://sscasn.bkn.go.id"
+      }
+    ],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 1,
+        "section": "Ringkasan kebutuhan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 10,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
     "id": "doc-070d0efd6b0e8599f1",
     "agency_id": "kemenkop",
     "file_name": "KEMENKOP.pdf",
@@ -789,6 +1069,170 @@
         "file_name": "KEMENKUM.pdf",
         "page_number": 17,
         "section": "Lampiran · Alokasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-81b54b017f3c541e0a",
+    "agency_id": "kementan",
+    "file_name": "KEMENTAN.pdf",
+    "relative_path": "Formasi/KEMENTAN.pdf",
+    "title": "Seleksi pengadaan calon pegawai negeri sipil kementerian pertanian republik indonesia",
+    "number": "B-3728/KP.110/A2/11/2026",
+    "announcement_date": "2026-11-29",
+    "recruitment_year": 2026,
+    "total_pages": 17,
+    "checksum": "771334f0a8187e53897a5c4a18ace1f6f27bfba1e5cd8dd0b0a573d679a1d53a",
+    "pdf_url": "/documents/771334f0a8187e53897a5c4a18ace1f6f27bfba1e5cd8dd0b0a573d679a1d53a.pdf",
+    "extracted_at": "2026-12-01T05:19:29Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "verified",
+    "signatory": "Nurwahida",
+    "official_quota": 2364,
+    "extracted_quota": 2364,
+    "source_url": "https://casn.pertanian.go.id/berkas/01a229d1-adaa-7c41-9d0c-3d29e7ffad16/pengumuman-cpns-kementan-tahun-2026.pdf",
+    "source_links": [
+      {
+        "page_number": 1,
+        "url": "https://pertanian.go.id"
+      },
+      {
+        "page_number": 3,
+        "url": "https://casn.pertanian.go.id"
+      },
+      {
+        "page_number": 7,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 7,
+        "url": "https://banpt.or.id"
+      },
+      {
+        "page_number": 10,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 11,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 11,
+        "url": "https://ssc"
+      },
+      {
+        "page_number": 12,
+        "url": "https://casn.pertanian.go.id"
+      },
+      {
+        "page_number": 13,
+        "url": "https://ssc"
+      },
+      {
+        "page_number": 14,
+        "url": "https://ssc"
+      },
+      {
+        "page_number": 14,
+        "url": "https://casn.pertanian.go.id"
+      },
+      {
+        "page_number": 15,
+        "url": "https://casn.pertanian.go.id"
+      },
+      {
+        "page_number": 16,
+        "url": "https://ssc"
+      },
+      {
+        "page_number": 17,
+        "url": "http://www.tcpdf.org"
+      },
+      {
+        "page_number": 17,
+        "url": "https://casn.pertanian.go.id"
+      }
+    ],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 15,
+        "section": "Persyaratan dan mekanisme",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-b8c461d449c9dfa074",
+    "agency_id": "kemlu",
+    "file_name": "KEMLU.pdf",
+    "relative_path": "Formasi/KEMLU.pdf",
+    "title": "Seleksi Pengadaan Calon Pegawai Negeri Sipil Kementerian Luar Negeri Tahun Anggaran 2026",
+    "number": "PENGUMUMAN/00006/KP/11/2026/03",
+    "announcement_date": "2026-11-28",
+    "recruitment_year": 2026,
+    "total_pages": 26,
+    "checksum": "fb6683cd901937f5376a8bdf5e90fceba4ad95dc8329a278b6593aa589e4c2cc",
+    "pdf_url": "/documents/fb6683cd901937f5376a8bdf5e90fceba4ad95dc8329a278b6593aa589e4c2cc.pdf",
+    "extracted_at": "2026-12-01T05:19:57Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "needs_review",
+    "signatory": null,
+    "official_quota": 285,
+    "extracted_quota": 285,
+    "source_url": "https://e-casn.kemlu.go.id/assets/lib/2026/00006-PENGUMUMAN%20PEMBUKAAN%20SELEKSI%20PENGADAAN%20CPNS%20KEMLU%20TA%202026-signed.pdf",
+    "source_links": [
+      {
+        "page_number": 12,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 18,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 18,
+        "url": "https://e-casn.kemlu.go.id"
+      }
+    ],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-b8c461d449c9dfa074",
+        "file_name": "KEMLU.pdf",
+        "page_number": 1,
+        "section": "Pengumuman dan lampiran pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-b8c461d449c9dfa074",
+        "file_name": "KEMLU.pdf",
+        "page_number": 7,
+        "section": "Pengumuman dan lampiran pengadaan",
         "table_title": null,
         "raw_text": null,
         "bbox": null

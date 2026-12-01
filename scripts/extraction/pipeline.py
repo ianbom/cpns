@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import gzip
 import json
 import os
 import re
@@ -66,7 +67,10 @@ def inventory(extract_new=False):
             checksum = digest(path.read_bytes())
             family = configs.get(checksum)
             cache = raw_path(checksum)
-            raw = read_json(cache) if cache.exists() else None
+            compressed = mappings.get(family, {}).get("compact_raw", False)
+            if compressed:
+                cache = cache.with_suffix(".json.gz")
+            raw = (json.loads(gzip.decompress(cache.read_bytes())) if compressed else read_json(cache)) if cache.exists() else None
             version = extractor_version()
             if not raw or raw.get("extractor_version") != version:
                 if not extract_new:
@@ -76,7 +80,7 @@ def inventory(extract_new=False):
                 raw = extract(path, checksum, mapping.get("adapter", family), mapping.get("visual", {}))
                 raw["extracted_at"] = old_time or raw["extracted_at"]
                 raw["extractor_version"] = version
-                atomic_write(cache, encode(raw))
+                atomic_write(cache, gzip.compress(encode(raw),mtime=0) if compressed else encode(raw))
             result.append({"path": path, "relative": relative, "checksum": checksum, "family": family, "raw": raw})
             print(f"{relative}: {len(raw['pages'])} halaman", flush=True)
         except Exception as exc:

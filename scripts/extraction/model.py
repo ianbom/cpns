@@ -35,7 +35,10 @@ def make_source(doc, pages, n, text=None, bbox=None, table=None):
             "table_title": table, "raw_text": text or None, "bbox": bbox}
 
 def source_from(doc, pages, data):
-    return make_source(doc, pages, data["page"], data.get("raw"), data.get("bbox"), data.get("table"))
+    ref = make_source(doc, pages, data["page"], data.get("raw"), data.get("bbox"), data.get("table"))
+    if data.get("url"):
+        ref["url"] = data["url"]
+    return ref
 
 def title_from(text):
     found = re.search(r"(?is)\bTENTANG\b(.*?)(?:\bTAHUN(?:\s+ANGGARAN)?\s+20\d{2}\b|\n\s*Berdasarkan\b)", text)

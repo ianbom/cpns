@@ -502,6 +502,53 @@
     ]
   },
   {
+    "document_id": "doc-e8c15625095d76d035",
+    "agency_id": "kemenhut",
+    "official_quota": 70000,
+    "extracted_quota": 70000,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 69274,
+      "disability": 26,
+      "papua": 700
+    },
+    "by_position": [],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 26,
+        "allocations": 26
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 69274,
+        "allocations": 3250
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 700,
+        "allocations": 506
+      }
+    ]
+  },
+  {
+    "document_id": "doc-a800c7463a4c7e3868",
+    "agency_id": "kemenkes",
+    "official_quota": 12612,
+    "extracted_quota": 0,
+    "difference": 12612,
+    "status": "unresolved",
+    "official_by_need": {},
+    "by_position": [],
+    "by_region": [],
+    "by_need": []
+  },
+  {
     "document_id": "doc-070d0efd6b0e8599f1",
     "agency_id": "kemenkop",
     "official_quota": 986,
@@ -814,6 +861,83 @@
         "label": "Putra/Putri Papua",
         "quota": 26,
         "allocations": 8
+      }
+    ]
+  },
+  {
+    "document_id": "doc-81b54b017f3c541e0a",
+    "agency_id": "kementan",
+    "official_quota": 2364,
+    "extracted_quota": 2364,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 2274,
+      "cumlaude": 31,
+      "disability": 48,
+      "papua": 11
+    },
+    "by_position": [],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "cumlaude",
+        "label": "Lulusan Terbaik (Cum Laude)",
+        "quota": 31,
+        "allocations": 24
+      },
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 48,
+        "allocations": 46
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 2274,
+        "allocations": 935
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 11,
+        "allocations": 8
+      }
+    ]
+  },
+  {
+    "document_id": "doc-b8c461d449c9dfa074",
+    "agency_id": "kemlu",
+    "official_quota": 285,
+    "extracted_quota": 285,
+    "difference": 0,
+    "status": "verified",
+    "official_by_need": {
+      "general": 273,
+      "papua": 6,
+      "disability": 6
+    },
+    "by_position": [],
+    "by_region": [],
+    "by_need": [
+      {
+        "key": "disability",
+        "label": "Penyandang Disabilitas",
+        "quota": 6,
+        "allocations": 1
+      },
+      {
+        "key": "general",
+        "label": "Umum",
+        "quota": 273,
+        "allocations": 22
+      },
+      {
+        "key": "papua",
+        "label": "Putra/Putri Papua",
+        "quota": 6,
+        "allocations": 1
       }
     ]
   },

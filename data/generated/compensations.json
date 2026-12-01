@@ -1460,5 +1460,1611 @@
         ]
       }
     ]
+  },
+  {
+    "id": "compensation-32ad1e4884b3075ffc",
+    "position_id": "position-b7cd28503b5f2b37b1",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 99 · Analis Anggaran Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · D-IV EKONOMI / S-1 EKONOMI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=1"
+      }
+    ]
+  },
+  {
+    "id": "compensation-9b5d6a75a0f7ec3a34",
+    "position_id": "position-3b11f43e60a997e44a",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 112 · Analis Hukum Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · S-1 HUKUM",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=1"
+      }
+    ]
+  },
+  {
+    "id": "compensation-52b5a103f567a22254",
+    "position_id": "position-ecf4986a4725f1393b",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 115 · Analis Kebijakan Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · D-IV MANAJEMEN / S-1 ADMINISTRASI NEGARA / S-1 ADMINISTRASI PEMERINTAHAN / S-1 ADMINISTRASI PUBLIK / S-1 AGRONOMI / S-1 HUKUM / S-1 MANAJEMEN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=2"
+      }
+    ]
+  },
+  {
+    "id": "compensation-57944f96a1f63eb784",
+    "position_id": "position-3fd36cbd4c0eab15d3",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 129 · Analis Kerja Sama Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN · 1 kebutuhan · S-1 ADMINISTRASI NEGARA / S-1 ADMINISTRASI PUBLIK / S-1 HUBUNGAN INTERNASIONAL / S-1 HUKUM / S-1 ILMU KOMUNIKASI / S-1 SASTRA INGGRIS / S-1 SASTRA JEPANG",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=2"
+      }
+    ]
+  },
+  {
+    "id": "compensation-d6373acba62e42960e",
+    "position_id": "position-fedb7e2926e9cd0fa5",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 136 · Analis Pasar Hasil Pertanian Ahli Pertama · Umum · DIREKTORAT HILIRISASI HASIL TANAMAN PANGAN · 1 kebutuhan · S-1 AGRIBISNIS / S-1 EKONOMI PERTANIAN / S-1 SOSIAL EKONOMI PERTANIAN / S-1 TEKNOLOGI HASIL PERTANIAN / S-1 TEKNOLOGI PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=2"
+      }
+    ]
+  },
+  {
+    "id": "compensation-862b609bb03c9d4e00",
+    "position_id": "position-3a40c4a8b59b0d2a36",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 137 · Analis Pemanfaatan Ilmu Pengetahuan dan Teknologi Ahli Pertama · Umum · BALAI BESAR PERPUSTAKAAN DAN LITERASI PERTANIAN · 1 kebutuhan · S-1 DESAIN KOMUNIKASI VISUAL / S-1 MULTIMEDIA",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=2"
+      }
+    ]
+  },
+  {
+    "id": "compensation-2b2a78257d5d7c08e2",
+    "position_id": "position-2afa7d28b663105ab2",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 148 · Analis Pengelolaan Keuangan APBN Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · D-IV AKUNTANSI / D-IV EKONOMI / D-IV PERPAJAKAN / S-1 AKUNTANSI / S-1 EKONOMI / S-1 EKONOMI PEMBANGUNAN / S-1 MANAJEMEN EKONOMI / S-1 PERPAJAKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=3"
+      }
+    ]
+  },
+  {
+    "id": "compensation-ffeab661137af7be7f",
+    "position_id": "position-e8ad0675cafc586ae0",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 161 · Analis Pengembangan Kompetensi ASN Ahli Pertama · Umum · PUSAT PENILAIAN DAN PENGEMBANGAN KOMPETENSI APARATUR SIPIL NEGARA PERTANIAN · 2 kebutuhan · S-1 ADMINISTRASI PUBLIK / S-1 EKONOMI / S-1 HUBUNGAN INTERNASIONAL / S-1 MANAJEMEN / S-1 MANAJEMEN PENDIDIKAN / S-1 TEKNOLOGI PENDIDIKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=3"
+      }
+    ]
+  },
+  {
+    "id": "compensation-d6292805a031553acd",
+    "position_id": "position-00350e4a33a4c92d2d",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 164 · Analis Prasarana dan Sarana Pertanian Ahli Pertama · Umum · DIREKTORAT PUPUK · 8 kebutuhan · S-1 ILMU TANAH / S-1 KIMIA / S-1 MANAJEMEN SUMBER DAYA LAHAN / S-1 PENGELOLAAN SUMBER DAYA ALAM DAN LINGKUNGAN / S-1 TEKNIK KIMIA / S-1 TEKNIK LINGKUNGAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=4"
+      }
+    ]
+  },
+  {
+    "id": "compensation-042bbe683c9e263af5",
+    "position_id": "position-c321a00a96fd3dc2ff",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 187 · Analis Sumber Daya Manusia Aparatur Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL PRASARANA DAN SARANA PERTANIAN · 1 kebutuhan · S-1 ADMINISTRASI PUBLIK / S-1 ILMU PEMERINTAHAN / S-1 MANAJEMEN SUMBER DAYA MANUSIA",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=5"
+      }
+    ]
+  },
+  {
+    "id": "compensation-bc6c1bb694a12645f2",
+    "position_id": "position-7de88cecfc59d1d3a0",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 202 · Apoteker Ahli Pertama · Umum · BIRO UMUM DAN PENGADAAN · 1 kebutuhan · PROFESI APOTEKER",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=5"
+      }
+    ]
+  },
+  {
+    "id": "compensation-d25360973468e69345",
+    "position_id": "position-493ff43ec6f7232d08",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 209 · Arsiparis Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL PERKEBUNAN · 1 kebutuhan · D-IV KEARSIPAN / D-IV KEARSIPAN DIGITAL / D-IV MANAJEMEN REKOD DAN ARSIP / D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=6"
+      }
+    ]
+  },
+  {
+    "id": "compensation-3aff27925ab1b15f28",
+    "position_id": "position-255518face355f7143",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 264 · Arsiparis Terampil · Umum · SEKRETARIAT DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN · 1 kebutuhan · D-III ADMINISTRASI PERKANTORAN / D-III AGRIBISNIS / D-III KEARSIPAN / D-III PERPUSTAKAAN / D-III SEKRETARIS",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=8"
+      }
+    ]
+  },
+  {
+    "id": "compensation-c3b68ba022e265230a",
+    "position_id": "position-570de9ba56748f4c7b",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 266 · Asesor Sumber Daya Manusia Aparatur Ahli Pertama · Umum · PUSAT PENILAIAN DAN PENGEMBANGAN KOMPETENSI APARATUR SIPIL NEGARA PERTANIAN · 1 kebutuhan · S-1 PSIKOLOGI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=8"
+      }
+    ]
+  },
+  {
+    "id": "compensation-50cc25be8f683f7d10",
+    "position_id": "position-96feb67b6c365f5606",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 270 · Asisten Perpustakaan Terampil · Umum · SEKOLAH MENENGAH KEJURUAN - PERTANIAN PEMBANGUNAN NEGERI KUPANG · 1 kebutuhan · D-III MANAJEMEN INFORMASI DAN PERPUSTAKAAN / D-III PERPUSTAKAAN / D-III TEKNIK PERPUSTAKAAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=9"
+      }
+    ]
+  },
+  {
+    "id": "compensation-1ee477fa627b78b669",
+    "position_id": "position-7c7096f5c07107168e",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 284 · Auditor Ahli Pertama · Umum · INSPEKTORAT IV · 1 kebutuhan · S-1 TEKNIK INFORMATIKA / S-1 TEKNIK SIPIL",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=9"
+      }
+    ]
+  },
+  {
+    "id": "compensation-f1b44f5bc1ea5d6c36",
+    "position_id": "position-d0974cd4ffb01a3097",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 289 · Auditor Terampil · Umum · INSPEKTORAT IV · 2 kebutuhan · D-III TEKNIK INFORMATIKA / D-III TEKNIK SIPIL",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=9"
+      }
+    ]
+  },
+  {
+    "id": "compensation-a94be4eaa9ded679d7",
+    "position_id": "position-8d26c0fe27c69a0ef0",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 79 · Dokter Ahli Pertama - Dokter (Umum) · Umum · BIRO UMUM DAN PENGADAAN · 1 kebutuhan · PROFESI DOKTER",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=9"
+      }
+    ]
+  },
+  {
+    "id": "compensation-7ae70eca2149b9a025",
+    "position_id": "position-203939b9e5000176a3",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 80 · Dokter Gigi Ahli Pertama - Dokter Gigi (Umum) · Umum · BIRO UMUM DAN PENGADAAN · 1 kebutuhan · PROFESI DOKTER GIGI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=9"
+      }
+    ]
+  },
+  {
+    "id": "compensation-2e495b823b374cb872",
+    "position_id": "position-b6ba51b7d9b218b8ec",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 293 · DOKUMENTALIS HUKUM · Umum · SEKRETARIAT DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN · 1 kebutuhan · D-III ADMINISTRASI PERKANTORAN / D-III HUKUM / D-III MANAJEMEN PERKANTORAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=10"
+      }
+    ]
+  },
+  {
+    "id": "compensation-b1aa5805460cc9a8d8",
+    "position_id": "position-7531fc146ca69f76b4",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 899 · Dosen Asisten Ahli · Umum · POLITEKNIK PEMBANGUNAN PERTANIAN YOGYAKARTA - MAGELANG · 14 kebutuhan · S-2 AGRONOMI / S-2 EKONOMI PERTANIAN (AGRIBISNIS) / S-2 ILMU PENYULUHAN / S-2 KEDOKTERAN HEWAN / S-2 PEMULIAAN TANAMAN / S-2 PENYULUHAN PERTANIAN / S-2 PRODUKSI DAN TEKNOLOGI PAKAN TERNAK / S-2 SAIN VETERINER / S-2 TEKNOLOGI BENIH",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=10"
+      }
+    ]
+  },
+  {
+    "id": "compensation-e07df9be15404ab328",
+    "position_id": "position-001068f9c5da395159",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 304 · Guru Ahli Pertama - GURU AGRIBISNIS PENGOLAHAN HASIL PERTANIAN · Umum · SEKOLAH MENENGAH KEJURUAN - PERTANIAN PEMBANGUNAN NEGERI KUPANG · 1 kebutuhan · S-1 PENDIDIKAN TEKNOLOGI AGROINDUSTRI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=10"
+      }
+    ]
+  },
+  {
+    "id": "compensation-f8b389ee6584f85cc6",
+    "position_id": "position-9c9e36f2d66951d360",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 305 · Guru Ahli Pertama - GURU AGRIBISNIS TERNAK · Umum · SEKOLAH MENENGAH KEJURUAN - PERTANIAN PEMBANGUNAN NEGERI KUPANG · 1 kebutuhan · S-1 PENDIDIKAN TEKNOLOGI AGROINDUSTRI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=10"
+      }
+    ]
+  },
+  {
+    "id": "compensation-58aba6fba701b12e29",
+    "position_id": "position-b16b9e9949c73cdbd5",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 306 · Guru Ahli Pertama - GURU BAHASA INGGRIS · Umum · SEKOLAH MENENGAH KEJURUAN - PERTANIAN PEMBANGUNAN NEGERI BANJARBARU · 1 kebutuhan · S-1 PENDIDIKAN BAHASA DAN SASTRA BAHASA INGGRIS / S-1 PENDIDIKAN BAHASA INGGRIS / S-1 PENDIDIKAN BAHASA INGGRIS DAN SASTRA SENI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=10"
+      }
+    ]
+  },
+  {
+    "id": "compensation-e3a3cddc32182fe5eb",
+    "position_id": "position-b807b208eb02ae4193",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 308 · Guru Ahli Pertama - GURU BIMBINGAN KONSELING · Umum · SEKOLAH MENENGAH KEJURUAN - PERTANIAN PEMBANGUNAN NEGERI KUPANG · 1 kebutuhan · D-IV PENDIDIKAN BIMBINGAN KONSELING / S-1 PENDIDIKAN BIMBINGAN DAN KONSELING",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=10"
+      }
+    ]
+  },
+  {
+    "id": "compensation-d416c69dc9cb33f2a8",
+    "position_id": "position-2cdaec02e798ec071e",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 309 · Guru Ahli Pertama - GURU PENDIDIKAN JASMANI, OLAHRAGA DAN KESEHATAN · Umum · SEKOLAH MENENGAH KEJURUAN - PERTANIAN PEMBANGUNAN NEGERI BANJARBARU · 1 kebutuhan · S-1 PENDIDIKAN OLAH RAGA DAN KESEHATAN / S-1 PENDIDIKAN OLAHRAGA / S-1 PENDIDIKAN OLAHRAGA DAN REKREASI / S-1 PENDIDIKAN OLAHRAGA KESEHATAN / S-1 PENDIDIKAN OLAHRAGA, JASMANI, KESEHATAN DAN REKREASI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=10"
+      }
+    ]
+  },
+  {
+    "id": "compensation-2dca290ae729e29513",
+    "position_id": "position-f054fc01dca354a98e",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 92 · Medik Veteriner Ahli Pertama · Umum · DIREKTORAT KESEHATAN MASYARAKAT VETERINER · 3 kebutuhan · PROFESI DOKTER HEWAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=11"
+      }
+    ]
+  },
+  {
+    "id": "compensation-f39606d45679ee7076",
+    "position_id": "position-203fdd79710dd48685",
+    "min": 2184000,
+    "max": 5318250,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.184.000 – Rp5.318.250",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 939 · Paramedik Veteriner Pemula · Umum · BALAI VETERINER SUBANG · 1 kebutuhan · SMK PETERNAKAN / SPP PETERNAKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=12"
+      }
+    ]
+  },
+  {
+    "id": "compensation-b29a353dd809ff0b49",
+    "position_id": "position-442f21effa24d32f50",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 311 · Paramedik Veteriner Terampil · Umum · BALAI VETERINER LAMPUNG · 3 kebutuhan · D-III KESEHATAN HEWAN / D-III KESEHATAN TERNAK / D-III PARAMEDIK VETERINER / D-III TEKNISI MEDIS VETERINER",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=12"
+      }
+    ]
+  },
+  {
+    "id": "compensation-a8aefb4c5aed5fc786",
+    "position_id": "position-a87b44607637cc052d",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 324 · Pemeriksa Perlindungan Varietas Tanaman Ahli Pertama · Umum · PUSAT PELINDUNGAN VARIETAS TANAMAN DAN PERIZINAN PERTANIAN · 2 kebutuhan · D-IV AGROTEKNOLOGI / D-IV PROTEKSI TANAMAN / S-1 AGROTEKNOLOGI / S-1 PROTEKSI TANAMAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=12"
+      }
+    ]
+  },
+  {
+    "id": "compensation-e3892b15eaea80d77a",
+    "position_id": "position-ce4fee1b78b3b7779a",
+    "min": 2785700,
+    "max": 6701650,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp6.701.650",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 339 · PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 2 kebutuhan · D-IV ILMU KOMPUTER / D-IV SISTEM INFORMASI / D-IV TEKNIK INFORMATIKA / D-IV TEKNOLOGI INFORMASI / S-1 ILMU KOMPUTER / S-1 SISTEM INFORMASI / S-1 TEKNIK INFORMATIKA / S-1 TEKNOLOGI INFORMASI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=13"
+      }
+    ]
+  },
+  {
+    "id": "compensation-69095bae24b394bbbb",
+    "position_id": "position-c00474df37146dad46",
+    "min": 2785700,
+    "max": 6701650,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp6.701.650",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 361 · Penata Laksana Barang Terampil · Umum · SEKRETARIAT DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN · 1 kebutuhan · D-III AKUNTANSI / D-III MANAJEMEN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=15"
+      }
+    ]
+  },
+  {
+    "id": "compensation-211da6a50425c76b15",
+    "position_id": "position-3b4633aa28bac7579f",
+    "min": 2785700,
+    "max": 6701650,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp6.701.650",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 385 · Penata Laksana Sumber Daya Air Terampil · Umum · DIREKTORAT PEMETAAN LAHAN DAN IRIGASI PERTANIAN · 2 kebutuhan · D-III PENGELOLAAN SUMBER DAYA PERAIRAN / D-III TEKNIK LINGKUNGAN / D-III TEKNIK PENGAIRAN / D-III TEKNIK SIPIL / D-III TEKNOLOGI KONSTRUKSI BANGUNAN AIR",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=15"
+      }
+    ]
+  },
+  {
+    "id": "compensation-54920350668dc20101",
+    "position_id": "position-fe70c243326ad95b3d",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 396 · Penata Perizinan Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN · 1 kebutuhan · S-1 ILMU KOMPUTER / S-1 SISTEM DAN TEKNOLOGI INFORMASI / S-1 SISTEM INFORMASI / S-1 TEKNOLOGI INFORMASI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=16"
+      }
+    ]
+  },
+  {
+    "id": "compensation-4b1b02a5192892de10",
+    "position_id": "position-7618df11cc9a1bfc05",
+    "min": 2785700,
+    "max": 6701650,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp6.701.650",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 433 · PENELAAH TEKNIS KEBIJAKAN · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · D-IV EKONOMI / S-1 ADMINISTRASI NEGARA / S-1 ADMINISTRASI PUBLIK / S-1 EKONOMI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=20"
+      }
+    ]
+  },
+  {
+    "id": "compensation-7c33628f1b00d8e314",
+    "position_id": "position-5a534195ce2eb0ed56",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 479 · Penerjemah Ahli Pertama - PENERJEMAH BAHASA INGGRIS · Umum · SEKRETARIAT DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN · 1 kebutuhan · S-1 BAHASA INGGRIS",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=20"
+      }
+    ]
+  },
+  {
+    "id": "compensation-59568855d4155f46f3",
+    "position_id": "position-6e00bb3de70e659c2c",
+    "min": 2184000,
+    "max": 5318250,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.184.000 – Rp5.318.250",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 970 · PENGADMINISTRASI PERKANTORAN · Umum · SEKRETARIAT DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN · 1 kebutuhan · SLTA SEDERAJAT",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=22"
+      }
+    ]
+  },
+  {
+    "id": "compensation-ede562657b1d655c61",
+    "position_id": "position-5fc757c8910230ef3c",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 480 · Pengawas Alat Dan Mesin Pertanian Ahli Pertama · Umum · DIREKTORAT ALAT DAN MESIN PERTANIAN PRAPANEN · 2 kebutuhan · S-1 MEKANISASI PERTANIAN / S-1 TEKNIK INDUSTRI / S-1 TEKNIK INDUSTRI PERTANIAN / S-1 TEKNIK MESIN / S-1 TEKNIK PERTANIAN / S-1 TEKNOLOGI HASIL PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=23"
+      }
+    ]
+  },
+  {
+    "id": "compensation-450ad631b0322abf65",
+    "position_id": "position-dcb08a250cdb1c8e12",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 488 · Pengawas Benih Tanaman Ahli Pertama · Umum · PUSAT PELINDUNGAN VARIETAS TANAMAN DAN PERIZINAN PERTANIAN · 2 kebutuhan · D-IV AGROTEKNOLOGI / D-IV PROTEKSI TANAMAN / S-1 AGROTEKNOLOGI / S-1 PROTEKSI TANAMAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=23"
+      }
+    ]
+  },
+  {
+    "id": "compensation-826e5d301297d5eac2",
+    "position_id": "position-0cab3b4772761dcd68",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 496 · Pengawas Benih Tanaman Terampil · Umum · BALAI PERAKITAN DAN PENGUJIAN TANAMAN ANEKA UMBI · 1 kebutuhan · D-III AGRONOMI / D-III BUDI DAYA TANAMAN PANGAN / D-III PERBENIHAN / D-III TEKNOLOGI PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=23"
+      }
+    ]
+  },
+  {
+    "id": "compensation-eb4d5a07a4f2e40dc2",
+    "position_id": "position-4643be800e72b33e26",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 502 · Pengawas Bibit Ternak Ahli Pertama · Umum · DIREKTORAT PERBIBITAN DAN PRODUKSI TERNAK · 4 kebutuhan · D-IV PETERNAKAN / S-1 PETERNAKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=24"
+      }
+    ]
+  },
+  {
+    "id": "compensation-545e109a0cd6d1227f",
+    "position_id": "position-2e9a232e6b961ef7de",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 516 · Pengawas Bibit Ternak Terampil · Umum · BALAI PEMBIBITAN TERNAK UNGGUL DAN HIJAUAN PAKAN TERNAK SIBORONGBORONG · 7 kebutuhan · D-III PETERNAKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=24"
+      }
+    ]
+  },
+  {
+    "id": "compensation-55b012124e967ef49b",
+    "position_id": "position-629134ebce11e36c09",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 528 · Pengawas Mutu Hasil Pertanian Ahli Pertama · Umum · DIREKTORAT TANAMAN SEMUSIM DAN TAHUNAN · 1 kebutuhan · D-IV AGRIBISNIS / S-1 AGRIBISNIS / S-1 AGROEKOTEKNOLOGI / S-1 AGRONOMI / S-1 AGROTEKNOLOGI / S-1 BIOLOGI / S-1 TEKNOLOGI HASIL PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=25"
+      }
+    ]
+  },
+  {
+    "id": "compensation-65e9d651a43fd2928b",
+    "position_id": "position-17da6627f706eb8208",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 535 · Pengawas Mutu Pakan Ahli Pertama · Umum · DIREKTORAT PAKAN · 4 kebutuhan · D-IV PETERNAKAN / S-1 PETERNAKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=25"
+      }
+    ]
+  },
+  {
+    "id": "compensation-fd6bebb38aca204f2e",
+    "position_id": "position-fe2033e654989fecfb",
+    "min": 2184000,
+    "max": 5318250,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.184.000 – Rp5.318.250",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 1009 · Pengawas Mutu Pakan Pemula · Umum · BALAI PENGUJIAN MUTU DAN SERTIFIKASI PAKAN · 1 kebutuhan · SMK AGROBISNIS PRODUKSI TERNAK / SMK PETERNAKAN / SPP PETERNAKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=25"
+      }
+    ]
+  },
+  {
+    "id": "compensation-3b2331cb4e1b19b079",
+    "position_id": "position-d6090379883a6e26a6",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 542 · Pengawas Mutu Pakan Terampil · Umum · BALAI PENGUJIAN MUTU DAN SERTIFIKASI PAKAN · 2 kebutuhan · D-III PETERNAKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=26"
+      }
+    ]
+  },
+  {
+    "id": "compensation-0af7a5f86889f204a3",
+    "position_id": "position-d6d776a54e1ab35ea9",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 543 · PENGELOLA KEPROTOKOLAN · Umum · BIRO KOMUNIKASI DAN LAYANAN INFORMASI · 3 kebutuhan · D-III ADMINISTRASI NEGARA / D-III ADMINISTRASI PUBLIK / D-III HUBUNGAN MASYARAKAT / D-III ILMU KOMUNIKASI / D-III MANAJEMEN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=26"
+      }
+    ]
+  },
+  {
+    "id": "compensation-826ddba60882e78a12",
+    "position_id": "position-658098f7ed39a9e38d",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 544 · Pengelola Pengadaan Barang/Jasa Ahli Pertama · Umum · BIRO UMUM DAN PENGADAAN · 12 kebutuhan · S-1 AKUNTANSI / S-1 ARSITEKTUR / S-1 ILMU LINGKUNGAN / S-1 ILMU PEMERINTAHAN / S-1 ILMU PERTANIAN / S-1 TEKNIK KOMPUTER / S-1 TEKNIK SIPIL / S-1 TEKNOLOGI INDUSTRI PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=26"
+      }
+    ]
+  },
+  {
+    "id": "compensation-b6e228dad945e5dc64",
+    "position_id": "position-ebe12151c7232850ad",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 550 · Pengelola Sumber Daya Air Ahli Pertama · Umum · DIREKTORAT PENYEDIAAN LAHAN · 2 kebutuhan · D-IV ILMU PERTANIAN / D-IV TEKNIK ARSITEKTUR / D-IV TEKNIK FISIKA / D-IV TEKNIK GEODESI / D-IV TEKNIK GEOLOGI / D-IV TEKNIK INDUSTRI / D-IV TEKNIK LINGKUNGAN / D-IV TEKNIK PENGAIRAN / D-IV TEKNIK PERENCANAAN WILAYAH DAN KOTA / D-IV TEKNIK PERTANIAN / D-IV TEKNIK PLANOLOGI / D-IV TEKNIK SIPIL / S-1 ILMU PERTANIAN / S-1 PERENCANAAN WILAYAH DAN KOTA / S-1 TEKNIK ARSITEKTUR / S-1 TEKNIK FISIKA / S-1 TEKNIK GEODESI / S-1 TEKNIK GEOLOGI / S-1 TEKNIK INDUSTRI / S-1 TEKNIK LINGKUNGAN / S-1 TEKNIK PENGAIRAN / S-1 TEKNIK PERTANIAN / S-1 TEKNIK PLANOLOGI / S-1 TEKNIK SIPIL",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=26"
+      }
+    ]
+  },
+  {
+    "id": "compensation-d060397f4fe323b754",
+    "position_id": "position-8dfb40d700945a3aa2",
+    "min": 2785700,
+    "max": 6701650,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp6.701.650",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 558 · Pengembang Teknologi Pembelajaran Ahli Pertama · Umum · PUSAT PENILAIAN DAN PENGEMBANGAN KOMPETENSI APARATUR SIPIL NEGARA PERTANIAN · 2 kebutuhan · S-1 PENDIDIKAN FISIKA / S-1 PENDIDIKAN MATEMATIKA / S-1 TEKNOLOGI PENDIDIKAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=27"
+      }
+    ]
+  },
+  {
+    "id": "compensation-a9bb5af4d1e4d1e788",
+    "position_id": "position-e01b25c7048a95bbc6",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 575 · Pengendali Organisme Pengganggu Tumbuhan Ahli Pertama · Umum · DIREKTORAT PELINDUNGAN PERKEBUNAN · 3 kebutuhan · D-IV AGROEKOTEKNOLOGI / D-IV AGRONOMI / D-IV AGROTEKNOLOGI / D-IV BIOLOGI / D-IV PROTEKSI TANAMAN / S-1 AGROEKOTEKNOLOGI / S-1 AGRONOMI / S-1 AGROTEKNOLOGI / S-1 BIOLOGI / S-1 HAMA PENYAKIT TUMBUHAN / S-1 PROTEKSI TANAMAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=27"
+      }
+    ]
+  },
+  {
+    "id": "compensation-123ab9f7bec0862c65",
+    "position_id": "position-b3937e1ff51b73038c",
+    "min": 2184000,
+    "max": 5318250,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.184.000 – Rp5.318.250",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 1012 · Pengendali Organisme Pengganggu Tumbuhan Pemula · Umum · BALAI PELINDUNGAN TANAMAN PERKEBUNAN PONTIANAK · 1 kebutuhan · SMA IPA / SMK PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=27"
+      }
+    ]
+  },
+  {
+    "id": "compensation-2dee82cb8056d69b3a",
+    "position_id": "position-a39003d1dcb0c09eeb",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 583 · Pengendali Organisme Pengganggu Tumbuhan Terampil · Umum · BALAI PERAKITAN DAN PENGUJIAN TANAMAN ANEKA KACANG · 1 kebutuhan · D-III BUDI DAYA TANAMAN PANGAN / D-III HAMA DAN PENYAKIT TANAMAN / D-III TEKNOLOGI INDUSTRI BENIH",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=28"
+      }
+    ]
+  },
+  {
+    "id": "compensation-13142716db615d9e5c",
+    "position_id": "position-0532a5b746c6c73737",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 621 · PENGOLAH DATA DAN INFORMASI · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · D-III ADMINISTRASI / D-III EKONOMI / D-III MANAJEMEN / D-III SISTEM INFORMASI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=32"
+      }
+    ]
+  },
+  {
+    "id": "compensation-9ec36c595760260cd5",
+    "position_id": "position-e354733f83a1d11262",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 674 · Penyuluh Pertanian Ahli Pertama · Umum · BALAI BESAR PENERAPAN MODERNISASI PERTANIAN YOGYAKARTA · 14 kebutuhan · D-IV PENYULUHAN PERKEBUNAN PRESISI / D-IV PENYULUHAN PERTANIAN BERKELANJUTAN / D-IV PENYULUHAN PETERNAKAN DAN KESEJAHTERAAN HEWAN / S-1 PENYULUHAN PERTANIAN / S-1 SOSIAL EKONOMI PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=33"
+      }
+    ]
+  },
+  {
+    "id": "compensation-eb2a34019f6d9406df",
+    "position_id": "position-845895c4a6e7561581",
+    "min": 2785700,
+    "max": 6701650,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp6.701.650",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 703 · PENYUSUN MATERI HUKUM DAN PERUNDANG-UNDANGAN · Umum · SEKRETARIAT DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN · 1 kebutuhan · S-1 HUKUM / S-1 HUKUM TATA NEGARA / S-1 ILMU HUKUM",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=33"
+      }
+    ]
+  },
+  {
+    "id": "compensation-233fb1da88fcf2ddac",
+    "position_id": "position-07749896c35b225975",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 706 · Perancang Peraturan Perundang-undangan Ahli Pertama · Umum · PUSAT PELINDUNGAN VARIETAS TANAMAN DAN PERIZINAN PERTANIAN · 1 kebutuhan · S-1 ILMU HUKUM",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=34"
+      }
+    ]
+  },
+  {
+    "id": "compensation-1b278c63ae460cada0",
+    "position_id": "position-5992b7612d4a88dde5",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 707 · Perekam Medis Terampil · Umum · BIRO UMUM DAN PENGADAAN · 1 kebutuhan · D-III REKAM MEDIK / D-III REKAM MEDIK DAN INFORMASI KESEHATAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=34"
+      }
+    ]
+  },
+  {
+    "id": "compensation-7e79a7ed60ee90de63",
+    "position_id": "position-ef3ae1fa97909ffdc2",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 907 · Perekayasa Ahli Pertama · Umum · PUSAT PERAKITAN DAN MODERNISASI PETERNAKAN DAN KESEHATAN HEWAN · 1 kebutuhan · S-2 BIOTEKNOLOGI PETERNAKAN / S-2 ILMU PETERNAKAN / S-2 SAINS VETERINER / S-2 TEKNIK PERTANIAN / S-2 TEKNOLOGI PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=35"
+      }
+    ]
+  },
+  {
+    "id": "compensation-1d60f661de0fdfa000",
+    "position_id": "position-1791c3aac594503879",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 720 · Perencana Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL PRASARANA DAN SARANA PERTANIAN · 1 kebutuhan · S-1 AGRIBISNIS / S-1 PERENCANAAN WILAYAH DAN KOTA / S-1 PLANOLOGI / S-1 SISTEM INFORMASI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=36"
+      }
+    ]
+  },
+  {
+    "id": "compensation-94e5ac5a39a0474f04",
+    "position_id": "position-db6862a9e2fde32ac5",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 730 · Pranata Hubungan Masyarakat Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL PERKEBUNAN · 1 kebutuhan · S-1 DESAIN KOMUNIKASI VISUAL / S-1 HUBUNGAN MASYARAKAT / S-1 ILMU KOMUNIKASI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=36"
+      }
+    ]
+  },
+  {
+    "id": "compensation-04680054044643f7fc",
+    "position_id": "position-c7129fb22043bf48cc",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 768 · Pranata Hubungan Masyarakat Terampil · Umum · SEKRETARIAT DIREKTORAT JENDERAL PRASARANA DAN SARANA PERTANIAN · 1 kebutuhan · D-III HUBUNGAN MASYARAKAT",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=37"
+      }
+    ]
+  },
+  {
+    "id": "compensation-62028c35d7333193b0",
+    "position_id": "position-57b58d1535691db170",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 794 · Pranata Keuangan APBN Terampil · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · D-III SISTEM INFORMASI AKUNTANSI",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=39"
+      }
+    ]
+  },
+  {
+    "id": "compensation-64812dd2d902527eb5",
+    "position_id": "position-d526d8dc1d24f90ab6",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 830 · Pranata Komputer Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · S-1 ILMU KOMPUTER / S-1 SISTEM INFORMASI / S-1 TEKNIK KOMPUTER / S-1 TEKNOLOGI KOMPUTER",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=40"
+      }
+    ]
+  },
+  {
+    "id": "compensation-7f9c6df88584b1a345",
+    "position_id": "position-2399c50623d0570654",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 850 · Pranata Komputer Terampil · Umum · PUSAT PENDIDIKAN PERTANIAN · 1 kebutuhan · D-III ILMU KOMPUTER / D-III SISTEM INFORMASI / D-III TEKNIK INFORMATIKA",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=41"
+      }
+    ]
+  },
+  {
+    "id": "compensation-c0f5026e6cb067b806",
+    "position_id": "position-7f20386a183465dcc6",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 853 · Pranata Laboratorium Kesehatan Terampil · Umum · BIRO UMUM DAN PENGADAAN · 1 kebutuhan · D-III ANALIS KESEHATAN / D-III TEKNOLOGI LABORATORIUM MEDIS",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=41"
+      }
+    ]
+  },
+  {
+    "id": "compensation-eda103f74af2f7c91b",
+    "position_id": "position-543b89aadc723d9c28",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 855 · Pranata Laboratorium Pendidikan Terampil · Umum · POLITEKNIK PEMBANGUNAN PERTANIAN MEDAN · 2 kebutuhan · D-III AGRIBISNIS / D-III AGROEKOTEKNOLOGI / D-III BUDIDAYA PERTANIAN / D-III KESEHATAN HEWAN / D-III PENYULUHAN PERTANIAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=41"
+      }
+    ]
+  },
+  {
+    "id": "compensation-90e7f79bd6ae9247a2",
+    "position_id": "position-45a4bb4c8c6933f16b",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 874 · Pranata Sumber Daya Manusia Aparatur Terampil · Umum · SEKRETARIAT DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN · 1 kebutuhan · D-III ADMINISTRASI NEGARA / D-III ADMINISTRASI PUBLIK / D-III MANAJEMEN INFORMATIKA / D-III MANAJEMEN SUMBER DAYA MANUSIA",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=42"
+      }
+    ]
+  },
+  {
+    "id": "compensation-700f5b38126c3cc439",
+    "position_id": "position-cb1e59c91c02fd8fc0",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 879 · Pustakawan Ahli Pertama · Umum · PUSAT PENILAIAN DAN PENGEMBANGAN KOMPETENSI APARATUR SIPIL NEGARA PERTANIAN · 1 kebutuhan · S-1 PERPUSTAKAAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=42"
+      }
+    ]
+  },
+  {
+    "id": "compensation-59cc1add84ce0f049b",
+    "position_id": "position-bfde0d3c6c23994519",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 884 · Statistisi Ahli Pertama · Umum · SEKRETARIAT DIREKTORAT JENDERAL TANAMAN PANGAN · 1 kebutuhan · D-IV SAINS DATA TERAPAN / S-1 MATEMATIKA / S-1 SAINS DATA / S-1 SAINS DATA SPASIAL / S-1 STATISTIKA / S-1 STATISTIKA TERAPAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=42"
+      }
+    ]
+  },
+  {
+    "id": "compensation-2effc11ac91ac91c93",
+    "position_id": "position-bee7fc86362349c340",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 888 · Teknisi Penelitian dan Perekayasaan Terampil · Umum · BALAI PERAKITAN DAN PENGUJIAN TANAMAN PALMA · 3 kebutuhan · D-III ANALIS LABORATORIUM / D-III TEKNOLOGI ELEKTRONIKA / D-III TEKNOLOGI HASIL PERTANIAN / D-III TEKNOLOGI KIMIA / D-III TEKNOLOGI MEKANISASI PERTANIAN / D-III TEKNOLOGI MESIN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=42"
+      }
+    ]
+  },
+  {
+    "id": "compensation-a978bb1a47f3e3605a",
+    "position_id": "position-f57047a3f1c2d5f4b6",
+    "min": 2485900,
+    "max": 5996300,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.485.900 – Rp5.996.300",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 893 · Terapis Gigi dan Mulut Terampil · Umum · BIRO UMUM DAN PENGADAAN · 1 kebutuhan · D-III KEPERAWATAN GIGI / D-III KESEHATAN GIGI / D-III TERAPIS GIGI DAN MULUT",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=42"
+      }
+    ]
+  },
+  {
+    "id": "compensation-43eae9e4a3da708b7c",
+    "position_id": "position-c2d8121c806d6f451d",
+    "min": 2785700,
+    "max": 7380850,
+    "currency": "IDR",
+    "period": null,
+    "raw_text": "Estimasi gaji SSCASN: Rp2.785.700 – Rp7.380.850",
+    "url": "https://casn.pertanian.go.id/2026/formasi",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": "Tabel formasi resmi Kementerian Pertanian",
+        "raw_text": "ID 926 · Widyaiswara Ahli Pertama · Umum · BALAI PELATIHAN PERTANIAN LAMPUNG · 1 kebutuhan · S-2 AGRIBISNIS / S-2 AGRIBISNIS HASIL PERTANIAN / S-2 BUDIDAYA PERTANIAN / S-2 BUDIDAYA TANAMAN / S-2 BUDIDAYA TANAMAN PERKEBUNAN / S-2 HAMA PENYAKIT TANAMAN / S-2 ILMU HAMA PENYAKIT TANAMAN / S-2 ILMU HAMA PENYAKIT TUMBUHAN / S-2 ILMU HAMA TANAMAN (ENTOMOLOGY) / S-2 ILMU HAMA TUMBUHAN / S-2 ILMU PENYULUHAN DAN KOMUNIKASI PEMBANGUNAN / S-2 ILMU PERKEBUNAN / S-2 ILMU PERTANIAN / S-2 ILMU TANAH / S-2 ILMU TANAMAN / S-2 MEKANISASI PERTANIAN / S-2 PENYULUH PERTANIAN / S-2 PENYULUHAN PERTANIAN / S-2 PERTANIAN BERKELANJUTAN / S-2 PERTANIAN LAHAN KERING / S-2 PROTEKSI TANAMAN",
+        "bbox": null,
+        "url": "https://casn.pertanian.go.id/2026/formasi?page=43"
+      }
+    ]
   }
 ]

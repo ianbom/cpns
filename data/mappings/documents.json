@@ -1,4 +1,68 @@
 {
+  "KEMENTAN": {
+    "checksum": "771334f0a8187e53897a5c4a18ace1f6f27bfba1e5cd8dd0b0a573d679a1d53a",
+    "agency": "Kementerian Pertanian Republik Indonesia", "abbr": "Kementan", "kind": "Kementerian",
+    "number": "B-3728/KP.110/A2/11/2026", "date": "2026-11-29", "signatory": "Nurwahida", "sign_page": 15,
+    "official": 2364, "official_page": 1, "main_pages": 15, "schedule_pages": [16],
+    "need_totals": {"general": 2274, "cumlaude": 31, "disability": 48, "papua": 11},
+    "source_url": "https://casn.pertanian.go.id/berkas/01a229d1-adaa-7c41-9d0c-3d29e7ffad16/pengumuman-cpns-kementan-tahun-2026.pdf",
+    "website": "https://pertanian.go.id", "recruitment": "https://casn.pertanian.go.id/2026",
+    "application_url": "https://sscasn.bkn.go.id",
+    "address": "Jalan Harsono RM Nomor 3, Pasar Minggu, Jakarta 12550"
+  },
+  "KEMENHUT": {
+    "checksum": "06dae9934beb5e88edb792046514c2529619c404409ba423b98597380b8612f4",
+    "agency": "Kementerian Kehutanan Republik Indonesia", "abbr": "Kemenhut", "kind": "Kementerian",
+    "title": "Pengadaan Calon Pegawai Negeri Sipil Kementerian Kehutanan Tahun Anggaran 2026",
+    "number": "PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026", "date": "2026-11-27", "signatory": "Dr. Ir. Mahfudz, M.P.",
+    "official": 70000, "official_page": 1, "main_pages": 19,
+    "need_totals": {"general": 69274, "disability": 26, "papua": 700},
+    "source_url": "https://drive.google.com/file/d/1I1fNjdkKrQl8Hs0q2OzSr9_CaiVfAyhz/view",
+    "website": "https://www.kehutanan.go.id", "recruitment": "https://casn.kehutanan.go.id/pengumuman.html?id=7646a6d6-d057-4609-8fd0-f7a4ac1fb988",
+    "application_url": "https://sscasn.bkn.go.id",
+    "registration_web": {"start_date":"2026-11-27","end_date":"2026-12-21","url":"https://casn.kehutanan.go.id/pengumuman.html?id=7646a6d6-d057-4609-8fd0-f7a4ac1fb988"}
+  },
+  "KEMENHUT-1": {
+    "checksum": "59199ea1962ad3d3c1fd2edda615a3c1985d2656307aefa0d108db7d0b7a43fd",
+    "abbr": "Kemenhut", "number": "PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026", "date": "2026-11-27",
+    "appendix_of": "KEMENHUT", "title": "Lampiran rincian formasi CPNS Kementerian Kehutanan",
+    "source_url": "https://drive.google.com/file/d/1oWU0_95r63Z-cK3gv5Hf_9cbAFV45FY2/view", "compact_raw": true
+  },
+  "KEMENKES": {
+    "checksum": "ca60dc317f271b2685ef4ae025c88f63f278b969dc7c7282b1e29bbf25f16c18",
+    "agency": "Kementerian Kesehatan Republik Indonesia", "abbr": "Kemenkes", "kind": "Kementerian",
+    "number": "KP.01.02/A/19423/2026", "date": "2026-11-30", "signatory": "Kunta Wibawa Dasa Nugraha", "sign_page": 10,
+    "official": 12612, "official_page": 1, "schedule_pages": [5,6], "main_pages": 10,
+    "source_url": "https://casn.kemkes.go.id/documents26/cpns/Pengumuman_Pengadaan_CPNS_2026.pdf",
+    "website": "https://kemkes.go.id", "recruitment": "https://casn.kemkes.go.id/Pengumuman.rpd",
+    "email": "casn@kemkes.go.id", "phone": "0811-8858-593",
+    "issues": [{"code":"allocation_web_unavailable","page":1,"message":"PDF memuat total 12.612 dan merujuk SSCASN untuk rincian. Kuota belum terurai per jabatan atau penempatan."}]
+  },
+  "KEMENKES-1": {
+    "checksum": "348212462dc9cf009d038cbcb11ce43081c1cefe909115d97b4bea49ad7adcd7",
+    "abbr": "Kemenkes", "number": "KP.01.02/A/19423/2026", "date": "2026-11-30",
+    "appendix_of": "KEMENKES", "title": "Lampiran I · Format surat keterangan penyandang disabilitas Kemenkes",
+    "source_url": "https://casn.kemkes.go.id/documents26/cpns/Lampiran_1_CPNS_FORMAT_SURAT_KETERANGAN_PENYANDANG_DISABILITAS.pdf"
+  },
+  "KEMENKES-2": {
+    "checksum": "07526317be1f42cc8d3f369055bb74ba202cfeeaaf598baa54c7a3e0ee3c545e",
+    "abbr": "Kemenkes", "number": "KP.01.02/A/19423/2026", "date": "2026-11-30",
+    "appendix_of": "KEMENKES", "title": "Lampiran II · Kualifikasi dan Surat Tanda Registrasi tenaga kesehatan",
+    "source_url": "https://casn.kemkes.go.id/documents26/cpns/Lampiran_2_SE_Persyaratan_Kualdik_dan_STR_CPNS_2026.pdf"
+  },
+  "KEMLU": {
+    "checksum": "fb6683cd901937f5376a8bdf5e90fceba4ad95dc8329a278b6593aa589e4c2cc",
+    "agency": "Kementerian Luar Negeri Republik Indonesia", "abbr": "Kemlu", "kind": "Kementerian",
+    "title": "Seleksi Pengadaan Calon Pegawai Negeri Sipil Kementerian Luar Negeri Tahun Anggaran 2026",
+    "number": "PENGUMUMAN/00006/KP/11/2026/03", "date": "2026-11-28",
+    "official": 285, "official_page": 7, "main_pages": 26,
+    "need_totals": {"general": 273, "papua": 6, "disability": 6},
+    "website": "https://kemlu.go.id", "recruitment": "https://e-casn.kemlu.go.id/pengumuman/detail/343243399",
+    "application_url": "https://sscasn.bkn.go.id",
+    "registration_web": {"start_date":"2026-11-27","end_date":"2026-12-21","page":17},
+    "source_url": "https://e-casn.kemlu.go.id/assets/lib/2026/00006-PENGUMUMAN%20PEMBUKAAN%20SELEKSI%20PENGADAAN%20CPNS%20KEMLU%20TA%202026-signed.pdf",
+    "issues": [{"code":"shared_placement_units","page":7,"message":"Untuk kuota bersama beberapa unit, penempatan akhir ditetapkan panitia."}]
+  },
   "BPK": {
     "checksum": "c75bffcc7aaf201a45bbfb7c0090db9afdd5341d7cb3277c0e30247b9790eb4f",
     "agency": "Badan Pemeriksa Keuangan Republik Indonesia", "abbr": "BPK",

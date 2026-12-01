@@ -1,0 +1,97 @@
+[
+  {
+    "id": "issue-03ccf72bc91e40262d",
+    "document_id": "doc-ff0446db590d002f39",
+    "agency_id": "bpkp",
+    "code": "missing_appendix_iii",
+    "message": "Lampiran III yang dirujuk untuk surat pernyataan dan lamaran tidak tersedia pada PDF lokal.",
+    "verification_status": "unresolved",
+    "source_references": [
+      {
+        "document_id": "doc-ff0446db590d002f39",
+        "file_name": "BPKP.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran dan seleksi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "issue-03a4f77b948ded3284",
+    "document_id": "doc-8d877319d74d7dcfac",
+    "agency_id": "bssn",
+    "code": "shared_locations",
+    "message": "Jakarta, Depok, Bogor, Yogyakarta, dan Batam disebut sebagai alternatif. Kuota tiap lokasi tidak dirinci.",
+    "verification_status": "needs_review",
+    "source_references": [
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 13,
+        "section": "Lampiran I · Alokasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "issue-9c6f2063d8664f5081",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "agency_id": "kemenkes",
+    "code": "allocation_web_unavailable",
+    "message": "PDF memuat total 12.612 dan merujuk SSCASN untuk rincian. Kuota belum terurai per jabatan atau penempatan.",
+    "verification_status": "unresolved",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 1,
+        "section": "Ringkasan kebutuhan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "issue-47d8e047d1b5b31535",
+    "document_id": "doc-b8c461d449c9dfa074",
+    "agency_id": "kemlu",
+    "code": "shared_placement_units",
+    "message": "Untuk kuota bersama beberapa unit, penempatan akhir ditetapkan panitia.",
+    "verification_status": "unresolved",
+    "source_references": [
+      {
+        "document_id": "doc-b8c461d449c9dfa074",
+        "file_name": "KEMLU.pdf",
+        "page_number": 7,
+        "section": "Pengumuman dan lampiran pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "issue-dbd7a1114e9f0c7e60",
+    "document_id": "doc-0b9e909ab75b4bc96a",
+    "agency_id": "ma",
+    "code": "missing_placement_appendix",
+    "message": "Lampiran I satuan kerja Mahkamah Agung dan badan peradilan tidak terdapat dalam PDF lokal. Kuota tetap dihitung pada tingkat jabatan dan kategori sumber.",
+    "verification_status": "unresolved",
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 1,
+        "section": "Penetapan kebutuhan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  }
+]

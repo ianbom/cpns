@@ -1,0 +1,27 @@
+{
+  "notes": "Transkripsi visual PDF resmi. Kolom: halaman, nomor, jabatan, umum, Papua, disabilitas, unit tunggal, pendidikan. Unit untuk kuota bersama ditetapkan panitia (hlm. 7).",
+  "rows": [
+    [2,"1.1","Diplomat Ahli Pertama",30,6,0,null,"S-1 Hubungan Internasional"],
+    [2,"1.2","Diplomat Ahli Pertama",32,0,0,null,"S-1 Hukum / S-1 Hukum Bisnis / S-1 Hukum Internasional"],
+    [3,"1.3","Diplomat Ahli Pertama",26,0,0,null,"S-1 Ekonomi / S-1 Ekonomi Pembangunan / S-1 Manajemen Bisnis Internasional / S-1 Ekonomi Sumber Daya / S-1 Perdagangan Internasional"],
+    [3,"1.4","Diplomat Ahli Pertama",7,0,0,null,"S-1 Hubungan Masyarakat / S-1 Manajemen Komunikasi / S-1 Komunikasi / S-1 Jurnalistik / S-1 Sastra Inggris / S-1 Bahasa Inggris"],
+    [3,"1.5","Diplomat Ahli Pertama",10,0,0,null,"S-1 Ilmu Politik / S-1 Administrasi Publik / S-1 Manajemen dan Kebijakan Publik / S-1 Kesejahteraan Sosial / S-1 Ilmu Pemerintahan"],
+    [4,"1.6","Diplomat Ahli Pertama",2,0,0,"Direktorat Jenderal Asia Pasifik dan Afrika","S-1 Bahasa Mandarin dan Kebudayaan Tiongkok / S-1 Bahasa Mandarin"],
+    [4,"1.7","Diplomat Ahli Pertama",2,0,0,"Direktorat Jenderal Amerika dan Eropa","S-1 Sastra Rusia / S-1 Bahasa Rusia"],
+    [4,"1.8","Diplomat Ahli Pertama",3,0,0,"Direktorat Jenderal Asia Pasifik dan Afrika","S-1 Sastra Arab / S-1 Bahasa Arab / S-1 Bahasa dan Kebudayaan Arab"],
+    [4,"1.9","Diplomat Ahli Pertama",2,0,0,"Direktorat Jenderal Amerika dan Eropa","S-1 Sastra Prancis / S-1 Bahasa Prancis / S-1 Bahasa dan Kebudayaan Prancis"],
+    [4,"2.1","Penata Kanselerai Ahli Pertama",40,0,0,null,"S-1 Manajemen / S-1 Akuntansi / S-1 Ekonomi / S-1 Administrasi Bisnis / S-1 Administrasi Niaga / S-1 Administrasi Fiskal / S-1 Administrasi Perpajakan / S-1 Administrasi Publik / S-1 Administrasi Negara"],
+    [5,"3.1","Pranata Informasi Diplomatik Ahli Pertama",40,0,0,"Sekretariat Jenderal","S-1 Ilmu Komputer / S-1 Teknik Komputer / S-1 Teknik Informatika / S-1 Sistem Informasi / S-1 Rekayasa Perangkat Lunak / S-1 Ilmu Statistik / S-1 Matematika"],
+    [5,"4.1","Auditor Ahli Pertama",16,0,0,"Inspektorat Jenderal","S-1 Akuntansi / S-1 Manajemen / S-1 Administrasi Bisnis"],
+    [5,"5.1","Analis Sumber Daya Manusia Aparatur Ahli Pertama",10,0,0,null,"S-1 Administrasi Publik / S-1 Manajemen / S-1 Ilmu Pemerintahan / S-1 Ilmu Administrasi Negara"],
+    [5,"6.1","Perencana Ahli Pertama",10,0,0,null,"S-1 Ilmu Administrasi Negara / S-1 Administrasi Publik / S-1 Manajemen / S-1 Ilmu Pemerintahan"],
+    [6,"7.1","Arsiparis Ahli Pertama",5,0,0,null,"S-1 Kearsipan / D-IV Kearsipan / D-IV Pengelolaan Arsip dan Rekaman Informasi / D-IV Kearsipan Digital / D-IV Perpustakaan dan Sains Informasi"],
+    [6,"8.1","Analis Pengembangan Kompetensi ASN Ahli Pertama",8,0,0,"Sekretariat Jenderal","S-1 Manajemen / S-1 Psikologi / S-1 Teknologi Pendidikan"],
+    [6,"9.1","Pengelola Pengadaan Barang/Jasa Ahli Pertama",5,0,0,"Sekretariat Jenderal","S-1 Akuntansi / S-1 Manajemen / S-1 Administrasi Bisnis / S-1 Administrasi Publik / S-1 Administrasi Negara"],
+    [6,"10.1","Perancang Peraturan Perundang-Undangan Ahli Pertama",2,0,0,"Sekretariat Jenderal","S-1 Hukum"],
+    [6,"11.1","Dokter Ahli Pertama",2,0,0,"Sekretariat Jenderal","Profesi Dokter"],
+    [6,"12.1","Terapis Gigi dan Mulut Ahli Pertama",1,0,0,"Sekretariat Jenderal","D-IV Terapis Gigi dan Mulut / D-IV Keperawatan Gigi / D-IV Kesehatan Gigi / D-IV Terapi Gigi"],
+    [7,"13.1","Asisten Apoteker Terampil",1,0,0,"Sekretariat Jenderal","D-III Farmasi"],
+    [7,"14.1","Pengolah Data dan Informasi",19,0,6,null,"D-III Akuntansi / D-III Manajemen / D-III Administrasi Perkantoran / D-III Kearsipan"]
+  ]
+}

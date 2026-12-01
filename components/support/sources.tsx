@@ -23,6 +23,7 @@ export function Sources({ references, documents, quote = false }: { references: 
             {reference.file_name}, hlm. {reference.page_number}
           </Link>
           {document && <a className={linkClass} href={`${document.pdf_url}#page=${reference.page_number}`} target="_blank" rel="noreferrer">PDF asli</a>}
+          {reference.url && <a className={linkClass} href={reference.url} target="_blank" rel="noreferrer">Sumber web resmi</a>}
         </div>
         {quote && <>
           {(reference.section || reference.table_title) && <p className="text-sm text-muted-foreground">{[reference.section, reference.table_title].filter(Boolean).join(" · ")}</p>}

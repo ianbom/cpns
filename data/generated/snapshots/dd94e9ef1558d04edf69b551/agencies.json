@@ -1,0 +1,443 @@
+[
+  {
+    "id": "bpk",
+    "name": "Badan Pemeriksa Keuangan Republik Indonesia",
+    "abbreviation": "BPK",
+    "kind": "Lembaga negara",
+    "address": "Jl. Jenderal Gatot Subroto Kav. 31, Jakarta Pusat 10210",
+    "website": null,
+    "recruitment_website": "https://rekrutmen-asn.bpk.go.id/",
+    "email": "panitiacasn@bpk.go.id",
+    "phone": "(021) 25549000",
+    "official_quota": 952,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 1,
+        "section": "Ringkasan alokasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 9,
+        "section": "Penempatan, ketentuan, dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-55ce1a4ef625bda8ac",
+        "file_name": "BPK.pdf",
+        "page_number": 2,
+        "section": "Ringkasan alokasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "bpkp",
+    "name": "Badan Pengawasan Keuangan dan Pembangunan",
+    "abbreviation": "BPKP",
+    "kind": "Lembaga pemerintah nonkementerian",
+    "address": "Jalan Pramuka Nomor 33, Jakarta 13120",
+    "website": "https://www.bpkp.go.id/",
+    "recruitment_website": "https://rekrutmen.bpkp.go.id/",
+    "email": "rekrutmen@bpkp.go.id",
+    "phone": "(021) 85910031",
+    "official_quota": 2007,
+    "announced_roles": 10,
+    "source_references": [
+      {
+        "document_id": "doc-ff0446db590d002f39",
+        "file_name": "BPKP.pdf",
+        "page_number": 1,
+        "section": "Alokasi · Persyaratan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-ff0446db590d002f39",
+        "file_name": "BPKP.pdf",
+        "page_number": 6,
+        "section": "Ketentuan lanjutan dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "bssn",
+    "name": "Badan Siber dan Sandi Negara",
+    "abbreviation": "BSSN",
+    "kind": "Lembaga pemerintah nonkementerian",
+    "address": "Jalan Raya Muchtar Nomor 70, Kel. Duren Mekar, Kec. Bojong Sari, Depok 16518",
+    "website": "https://bssn.go.id/",
+    "recruitment_website": "https://www.bssn.go.id/cpns-bssn-2026/",
+    "email": "cpns@bssn.go.id",
+    "phone": "+62 823-1627-3795",
+    "official_quota": 200,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 1,
+        "section": "Kriteria dan persyaratan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 12,
+        "section": "Ketentuan dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-8d877319d74d7dcfac",
+        "file_name": "BSSN.pdf",
+        "page_number": 13,
+        "section": "Lampiran I · Alokasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kejaksaan",
+    "name": "Kejaksaan Republik Indonesia",
+    "abbreviation": "Kejaksaan",
+    "kind": "Lembaga pemerintah",
+    "address": "Jl. Sultan Hasanuddin Nomor 1, Kebayoran Baru, Jakarta Selatan",
+    "website": "https://www.kejaksaan.go.id/",
+    "recruitment_website": null,
+    "email": "aduan.casn@kejaksaan.go.id",
+    "phone": "08111919414",
+    "official_quota": 1660,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 1,
+        "section": "Matriks formasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 23,
+        "section": "Ketentuan dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-a810026f69436a2ded",
+        "file_name": "Kejaksaan.pdf",
+        "page_number": 3,
+        "section": "Matriks formasi · Deskripsi jabatan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kemenham",
+    "name": "Kementerian Hak Asasi Manusia Republik Indonesia",
+    "abbreviation": "KemenHAM",
+    "kind": "Kementerian",
+    "address": "Jalan H.R. Rasuna Said Kav. 4–5 Kuningan, Jakarta Selatan 12940",
+    "website": "https://kemenham.go.id/",
+    "recruitment_website": null,
+    "email": "setjen@kemenham.go.id",
+    "phone": "150145",
+    "official_quota": 1000,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 1,
+        "section": "Unit dan wilayah",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 11,
+        "section": "Jadwal dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-ef40b6a9734876ca9a",
+        "file_name": "KEMENHAM.pdf",
+        "page_number": 15,
+        "section": "Lampiran I · Alokasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kemenhut",
+    "name": "Kementerian Kehutanan Republik Indonesia",
+    "abbreviation": "Kemenhut",
+    "kind": "Kementerian",
+    "address": null,
+    "website": "https://www.kehutanan.go.id",
+    "recruitment_website": "https://casn.kehutanan.go.id/pengumuman.html?id=7646a6d6-d057-4609-8fd0-f7a4ac1fb988",
+    "email": null,
+    "phone": null,
+    "official_quota": 70000,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-e8c15625095d76d035",
+        "file_name": "KEMENHUT.pdf",
+        "page_number": 1,
+        "section": "Pengumuman resmi pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kemenkes",
+    "name": "Kementerian Kesehatan Republik Indonesia",
+    "abbreviation": "Kemenkes",
+    "kind": "Kementerian",
+    "address": null,
+    "website": "https://kemkes.go.id",
+    "recruitment_website": "https://casn.kemkes.go.id/Pengumuman.rpd",
+    "email": "casn@kemkes.go.id",
+    "phone": "0811-8858-593",
+    "official_quota": 12612,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 1,
+        "section": "Ringkasan kebutuhan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 10,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kemenkop",
+    "name": "Kementerian Koperasi",
+    "abbreviation": "Kemenkop",
+    "kind": "Kementerian",
+    "address": "Jl. H.R. Rasuna Said, Kav. 3–4, Jakarta Selatan 12940",
+    "website": "https://www.kop.go.id/",
+    "recruitment_website": null,
+    "email": "info@kop.go.id",
+    "phone": "1500 587",
+    "official_quota": 986,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 1,
+        "section": "Dasar hukum dan ringkasan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 8,
+        "section": "Ketentuan dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 53,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kemenkum",
+    "name": "Kementerian Hukum Republik Indonesia",
+    "abbreviation": "Kemenkum",
+    "kind": "Kementerian",
+    "address": "Jalan H.R. Rasuna Said Kav. 6–7, Kuningan, Jakarta Selatan",
+    "website": "https://www.kemenkum.go.id/",
+    "recruitment_website": "https://casn.kemenkum.go.id/",
+    "email": "birosdm@kemenkum.go.id",
+    "phone": "(021) 5253004",
+    "official_quota": 1297,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 1,
+        "section": "Unit, alokasi, dan jenis kebutuhan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 11,
+        "section": "Ketentuan dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-ba716bcf431cf2ed07",
+        "file_name": "KEMENKUM.pdf",
+        "page_number": 17,
+        "section": "Lampiran · Alokasi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kementan",
+    "name": "Kementerian Pertanian Republik Indonesia",
+    "abbreviation": "Kementan",
+    "kind": "Kementerian",
+    "address": "Jalan Harsono RM Nomor 3, Pasar Minggu, Jakarta 12550",
+    "website": "https://pertanian.go.id",
+    "recruitment_website": "https://casn.pertanian.go.id/2026",
+    "email": null,
+    "phone": null,
+    "official_quota": 2364,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 15,
+        "section": "Persyaratan dan mekanisme",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "kemlu",
+    "name": "Kementerian Luar Negeri Republik Indonesia",
+    "abbreviation": "Kemlu",
+    "kind": "Kementerian",
+    "address": null,
+    "website": "https://kemlu.go.id",
+    "recruitment_website": "https://e-casn.kemlu.go.id/pengumuman/detail/343243399",
+    "email": null,
+    "phone": null,
+    "official_quota": 285,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-b8c461d449c9dfa074",
+        "file_name": "KEMLU.pdf",
+        "page_number": 1,
+        "section": "Pengumuman dan lampiran pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-b8c461d449c9dfa074",
+        "file_name": "KEMLU.pdf",
+        "page_number": 7,
+        "section": "Pengumuman dan lampiran pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "ma",
+    "name": "Mahkamah Agung Republik Indonesia",
+    "abbreviation": "MA",
+    "kind": "Lembaga negara",
+    "address": null,
+    "website": "https://www.mahkamahagung.go.id/",
+    "recruitment_website": null,
+    "email": "rekrutmen.casn@mahkamahagung.go.id",
+    "phone": "0822-11011-667",
+    "official_quota": 4430,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 1,
+        "section": "Penetapan kebutuhan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-0b9e909ab75b4bc96a",
+        "file_name": "MA.pdf",
+        "page_number": 17,
+        "section": "Ketentuan dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  }
+]

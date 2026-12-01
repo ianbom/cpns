@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import unicodedata
@@ -27,6 +28,13 @@ FAMILY_RANGES = {
              (4, 5, "Bobot seleksi dan jadwal"), (5, 6, "Ketentuan lanjutan dan kontak")],
     "BPKP-1": [(1, 6, "Lampiran I · Jabatan, pendidikan, deskripsi, dan penghasilan")],
     "BPKP-2": [(1, 35, "Lampiran II · Rincian alokasi penempatan")],
+    "KEMENTAN": [(1, 1, "Rujukan tabel formasi resmi"), (2, 15, "Persyaratan dan mekanisme"), (16, 17, "Jadwal seleksi")],
+    "KEMENKES": [(1, 1, "Ringkasan kebutuhan"), (2, 10, "Persyaratan dan jadwal seleksi")],
+    "KEMENKES-1": [(1, 2, "Lampiran I · Format surat keterangan disabilitas")],
+    "KEMENKES-2": [(1, 21, "Lampiran II · Persyaratan kualifikasi dan STR")],
+    "KEMENHUT": [(1, 19, "Pengumuman resmi pengadaan")],
+    "KEMENHUT-1": [(1, 630, "Rincian penempatan dan kualifikasi")],
+    "KEMLU": [(1, 26, "Pengumuman dan lampiran pengadaan")],
     "BSSN": [(1, 4, "Kriteria dan persyaratan"), (4, 6, "Pendaftaran dan dokumen"),
              (7, 10, "Tahapan dan sistem kelulusan"), (11, 12, "Ketentuan dan kontak"),
              (13, 13, "Lampiran I · Alokasi"), (14, 14, "Lampiran II · Jadwal")],
@@ -85,9 +93,12 @@ def recover_text(page):
     words = page.get_text("words")
     if len(native.strip()) >= 100 and native.count("\ufffd") < 5:
         return native, words, "text"
-    if shutil.which("tesseract"):
+    bundled_data = ROOT / ".venv" / "tessdata"
+    tessdata = os.environ.get("TESSDATA_PREFIX") or (str(bundled_data) if (bundled_data / "ind.traineddata").is_file() and
+                                                   (bundled_data / "eng.traineddata").is_file() else None)
+    if tessdata or shutil.which("tesseract"):
         try:
-            ocr = page.get_textpage_ocr(language="ind+eng", dpi=250, full=True)
+            ocr = page.get_textpage_ocr(language="ind+eng", dpi=180, full=True, tessdata=tessdata)
             candidate = page.get_text(textpage=ocr)
             if len(candidate.strip()) > len(native.strip()):
                 return candidate, page.get_text("words", textpage=ocr), "ocr"
@@ -111,12 +122,12 @@ def page_edges(page):
                     edges.extend([(rect.x0, rect.x1, rect.y0), (rect.x0, rect.x1, rect.y1)])
     return edges
 
-def table_cells(page, plumber_page, family_sections):
+def table_cells(page, plumber_page, family_sections, primary_only=False):
     found = []
     for table in page.find_tables().tables:
         found.append({"method": "pymupdf", "bbox": list(table.bbox), "cells": table.extract(),
                       "row_boxes": [list(row.cells) for row in table.rows]})
-    if family_sections and (found or any("alokasi" in s.casefold() or "matriks" in s.casefold()
+    if (not primary_only or not found) and family_sections and (found or any("alokasi" in s.casefold() or "matriks" in s.casefold()
                                          for s in family_sections)):
         for table in plumber_page.find_tables():
             found.append({"method": "pdfplumber", "bbox": list(table.bbox), "cells": table.extract(),
@@ -137,13 +148,14 @@ def extract(path, checksum, family, visual):
                 "width": page.rect.width, "height": page.rect.height, "rotation": page.rotation,
                 "links": [dict(link, **{"from": list(link["from"])}) for link in page.get_links()],
                 "images": page.get_image_info(), "edges": page_edges(page),
-                "tables": table_cells(page, plumber_page, sections),
+                "tables": table_cells(page, plumber_page, sections, primary_only=family=="KEMENHUT-1"),
                 "headings": [clean(line) for line in text.splitlines()
                              if re.match(r"^\s*(?:[IVX]+\.\s*\S|[A-Z]\.\s*\S|Lampiran\b)", line, re.I)],
                 "footnotes": [clean(line) for line in text.splitlines() if line.lstrip().startswith(("*", "Catatan"))],
                 "sections": sections, "text_method": method,
                 "visual_transcriptions": visual.get(str(n), []),
             })
+            plumber_page.close()
         return {"checksum": checksum, "extracted_at": now(), "metadata": pdf.metadata,
                 "outline": pdf.get_toc(), "pages": pages}
 

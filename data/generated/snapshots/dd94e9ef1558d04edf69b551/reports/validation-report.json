@@ -1,0 +1,11 @@
+{
+  "documents": 17,
+  "pages": 952,
+  "issues": 5,
+  "positive_allocations": 5995,
+  "verified_quota": 85181,
+  "by_status": {
+    "verified": 12,
+    "needs_review": 5
+  }
+}

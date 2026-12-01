@@ -137,6 +137,72 @@
     "structured": {}
   },
   {
+    "id": "section-68789c59e020c7cef8",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "position_id": null,
+    "need_type": null,
+    "title": "Sistem kelulusan",
+    "raw_text": "1. \nKelulusan seleksi administrasi berdasarkan hasil verifikasi dokumen yang diunggah sesuai \ndengan persyaratan pelamaran. \n2. \nPenilaian SKB \na. \nBagi pelamar jabatan Tenaga Medis: \n1) CAT BKN dengan bobot 65%; \n2) SKB Tambahan portofolio dengan bobot 25%; \n3) SKB Tambahan wawancara dengan bobot 10%. \nb. Bagi pelamar jabatan Tenaga Kesehatan hanya mengikuti SKB CAT dengan bobot \n100%.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 8,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": null,
+        "raw_text": "1. \nKelulusan seleksi administrasi berdasarkan hasil verifikasi dokumen yang diunggah sesuai \ndengan persyaratan pelamaran. \n2. \nPenilaian SKB \na. \nBagi pelamar jabatan Tenaga Medis: \n1) CAT BKN dengan bobot 65%; \n2) SKB Tambahan portofolio dengan bobot 25%; \n3) SKB Tambahan wawancara dengan bobot 10%. \nb. Bagi pelamar jabatan Tenaga Kesehatan hanya mengikuti SKB CAT dengan bobot \n100%.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-a5eeefc68f2848a1ba",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "position_id": null,
+    "need_type": null,
+    "title": "Sistem kelulusan",
+    "raw_text": "-9- \n \n3. \nPenetapan kelulusan CPNS \na. \nPengolahan hasil integrasi nilai SKD dan SKB: \n1) Pengolahan hasil integrasi nilai SKD dan SKB dilakukan oleh Ketua Panselnas. \n2) Integrasi nilai SKD dan SKB sesuai ketentuan sebagai berikut: \na) SKD dengan bobot 40%; dan \nb) SKB dengan bobot 60%; \nb. \nDalam hal peserta seleksi memperoleh hasil pembobotan nilai SKD dan SKB yang \nsama, penentuan kelulusan akhir secara berurutan didasarkan pada: \n1) Nilai kumulatif SKD yang tertinggi; \n2) Jika nilai sebagaimana dimaksud dalam angka 1) sama, penentuan kelulusan \nakhir didasarkan secara berurutan mulai dari nilai tes karakteristik pribadi, tes \ninteligensia umum, sampai dengan tes wawasan kebangsaan yang tertinggi;  \n3) Jika nilai sebagaimana dimaksud dalam angka 2) masih sama, penentuan \nkelulusan akhir didasarkan pada nilai indeks prestasi kumulatif tertinggi; dan  \n4) Jika nilai sebagaimana dimaksud dalam angka 3) masih sama, penentuan \nkelulusan didasarkan pada usia pelamar yang tertinggi. \nc. Dalam hal terdapat kebutuhan yang belum terpenuhi setelah dilakukan penentuan \nkelulusan akhir mengacu pada ketentuan Peraturan Menteri Pendayagunaan \nAparatur Negara dan Reformasi Birokrasi Nomor 18 Tahun 2026 tentang Pengadaan \nPegawai Aparatur Sipil Negara. \nF. KETENTUAN LAIN \n1. \nSeleksi Pengadaan CPNS Kementerian Kesehatan Tahun 2026 tidak dipungut biaya \n2. \nKementerian Kesehatan tidak bertanggung jawab atas pungutan atau tawaran berupa \napapun oleh oknum yang mengatasnamakan Kementerian Kesehatan atau Panitia Seleksi. \n3. \nDalam hal peserta seleksi sudah dinyatakan lulus tahap akhir seleksi, tetapi di kemudian \nhari meninggal dunia/mengundurkan diri/dianggap mengundurkan diri karena tidak \nmenyampaikan kelengkapan dokumen dalam batas waktu yang ditentukan/terbukti \nkualifikasi pendidikannya tidak sesuai dengan yang telah disyaratkan/tidak memenuhi \npersyaratan lainnya, maka kelulusan yang bersangkutan dibatalkan dan dapat digantikan \noleh peserta lainnya dari peringkat tertinggi di bawah peserta yang dibatalkan \nkelulusannya, yang selanjutnya diumumkan melalui laman https://casn.kemkes.go.id.  \n4. \nPeserta seleksi dilarang mengajukan pindah ke unit kerja manapun di lingkungan \nKementerian Kesehatan dan dilarang mengajukan pindah ke Instansi Pemerintah lain \nkarena alasan pribadi selama 5 (lima) tahun sejak diangkat sebagai CPNS. Apabila tetap \nmengajukan pindah maka yang bersangkutan dianggap mengundurkan diri. \n5. \nPeserta yang sudah dinyatakan lulus tahap akhir seleksi dan/atau sudah mendapatkan \nnomor induk calon PNS kemudian mengundurkan diri, kepada yang bersangkutan dikenai \nsanksi tidak boleh melamar pada pengadaan ASN untuk 2 (dua) tahun anggaran \nPengadaan Pegawai ASN berikutnya. \n6. \nApabila dikemudian hari pelamar terbukti memberikan data/dokumen yang tidak sesuai \ndengan yang disyaratkan/sengaja melakukan manipulasi data/dokumen baik pada setiap \ntahapan seleksi maupun setelah diangkat menjadi CPNS/PNS maka kelulusan yang \nbersangkutan dinyatakan batal dan/atau memberhentikan yang bersangkutan sebagai",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 9,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": null,
+        "raw_text": "-9- \n \n3. \nPenetapan kelulusan CPNS \na. \nPengolahan hasil integrasi nilai SKD dan SKB: \n1) Pengolahan hasil integrasi nilai SKD dan SKB dilakukan oleh Ketua Panselnas. \n2) Integrasi nilai SKD dan SKB sesuai ketentuan sebagai berikut: \na) SKD dengan bobot 40%; dan \nb) SKB dengan bobot 60%; \nb. \nDalam hal peserta seleksi memperoleh hasil pembobotan nilai SKD dan SKB yang \nsama, penentuan kelulusan akhir secara berurutan didasarkan pada: \n1) Nilai kumulatif SKD yang tertinggi; \n2) Jika nilai sebagaimana dimaksud dalam angka 1) sama, penentuan kelulusan \nakhir didasarkan secara berurutan mulai dari nilai tes karakteristik pribadi, tes \ninteligensia umum, sampai dengan tes wawasan kebangsaan yang tertinggi;  \n3) Jika nilai sebagaimana dimaksud dalam angka 2) masih sama, penentuan \nkelulusan akhir didasarkan pada nilai indeks prestasi kumulatif tertinggi; dan  \n4) Jika nilai sebagaimana dimaksud dalam angka 3) masih sama, penentuan \nkelulusan didasarkan pada usia pelamar yang tertinggi. \nc. Dalam hal terdapat kebutuhan yang belum terpenuhi setelah dilakukan penentuan \nkelulusan akhir mengacu pada ketentuan Peraturan Menteri Pendayagunaan \nAparatur Negara dan Reformasi Birokrasi Nomor 18 Tahun 2026 tentang Pengadaan \nPegawai Aparatur Sipil Negara. \nF. KETENTUAN LAIN \n1. \nSeleksi Pengadaan CPNS Kementerian Kesehatan Tahun 2026 tidak dipungut biaya \n2. \nKementerian Kesehatan tidak bertanggung jawab atas pungutan atau tawaran berupa \napapun oleh oknum yang mengatasnamakan Kementerian Kesehatan atau Panitia Seleksi. \n3. \nDalam hal peserta seleksi sudah dinyatakan lulus tahap akhir seleksi, tetapi di kemudian \nhari meninggal dunia/mengundurkan diri/dianggap mengundurkan diri karena tidak \nmenyampaikan kelengkapan dokumen dalam batas waktu yang ditentukan/terbukti \nkualifikasi pendidikannya tidak sesuai dengan yang telah disyaratkan/tidak memenuhi \npersyaratan lainnya, maka kelulusan yang bersangkutan dibatalkan dan dapat digantikan \noleh peserta lainnya dari peringkat tertinggi di bawah peserta yang dibatalkan \nkelulusannya, yang selanjutnya diumumkan melalui laman https://casn.kemkes.go.id.  \n4. \nPeserta seleksi dilarang mengajukan pindah ke unit kerja manapun di lingkungan \nKementerian Kesehatan dan dilarang mengajukan pindah ke Instansi Pemerintah lain \nkarena alasan pribadi selama 5 (lima) tahun sejak diangkat sebagai CPNS. Apabila tetap \nmengajukan pindah maka yang bersangkutan dianggap mengundurkan diri. \n5. \nPeserta yang sudah dinyatakan lulus tahap akhir seleksi dan/atau sudah mendapatkan \nnomor induk calon PNS kemudian mengundurkan diri, kepada yang bersangkutan dikenai \nsanksi tidak boleh melamar pada pengadaan ASN untuk 2 (dua) tahun anggaran \nPengadaan Pegawai ASN berikutnya. \n6. \nApabila dikemudian hari pelamar terbukti memberikan data/dokumen yang tidak sesuai \ndengan yang disyaratkan/sengaja melakukan manipulasi data/dokumen baik pada setiap \ntahapan seleksi maupun setelah diangkat menjadi CPNS/PNS maka kelulusan yang \nbersangkutan dinyatakan batal dan/atau memberhentikan yang bersangkutan sebagai",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-3791e1264c1b62aae2",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "position_id": null,
+    "need_type": null,
+    "title": "Sistem kelulusan",
+    "raw_text": "-10- \n \nCPNS/PNS. \n7. \nPelamar dilarang membantu dan/atau melakukan kecurangan pada seluruh tahapan \nPengadaan Pegawai ASN. Apabila pelamar terbukti membantu dan/atau melakukan \nkecurangan dimaksud, maka pelamar dinyatakan gugur dan tidak boleh melamar pada \npengadaan ASN selama 3 (tiga) tahun sesuai dengan ketentuan peraturan perundang-\nundangan. \n8. \nPanitia tidak bertanggung jawab terhadap dokumen yang tidak dapat dibaca dengan jelas \ndan/atau data yang tidak sesuai dengan dokumen yang diunggah. Hal tersebut dapat \nmengakibatkan pelamar tidak lulus seleksi dan merupakan kelalaian pelamar. \n9. \nKelalaian pelamar dalam membaca dan memahami pengumuman menjadi tanggung jawab \npelamar. \n10. Keputusan panitia seleksi Pengadaan Pegawai ASN Kementerian Kesehatan Tahun 2026 \nbersifat mutlak dan tidak dapat diganggu gugat. \n11. Setiap \nPNS \nKemenkes \nmemiliki \nkesempatan \nuntuk \npeningkatan \nkompetensi, \npengembangan karir dan mobilitas talenta sesuai dengan ketentuan yang berlaku. \n12. Pelamar agar mengikuti perkembangan informasi pengadaan CPNS di lingkungan \nKementerian Kesehatan Tahun 2026 melalui laman https://casn.kemkes.go.id dan \nhttps://sscasn.bkn.go.id.  \n13. Apabila terdapat hal-hal yang kurang jelas terkait pelaksanaan pengadaan CPNS di \nlingkungan Kementerian Kesehatan Tahun 2026, pelamar dapat membaca dan memahami \nFrequently Asked Questions (FAQ) di laman https://casn.kemkes.go.id. \n14. Pelayanan dan penjelasan informasi terkait pelaksanaan pengadaan CPNS di lingkungan \nKementerian Kesehatan Tahun 2026 melalui Help Desk Biro Organisasi dan Sumber Daya \nManusia melalui nomor WhatsApp 0811-8858-593 (pukul 07.30 – 16.00 WIB selain hari \nSabtu, Minggu dan Hari Libur Nasional). \n15. Pengaduan adanya dugaan pelanggaran pelaksanaan seleksi CPNS di lingkungan \nKementerian \nKesehatan \nTahun \n2026 \ndapat \ndisampaikan \nmelalui \nemail \ncasn@kemkes.go.id.  \n \nDemikian pengumuman ini untuk diketahui dan dipedomani sebagaimana mestinya. \n \n \n \n \n    Jakarta, ${tanggal_naskah} \nSekretaris Jenderal \nSelaku Ketua Panitia Seleksi Pengadaan \nCPNS Kementerian Kesehatan Tahun 2026, \n \n \n \n           ${ttd_pengirim} \n \n \n \n    ${nama_pengirim} \n \n30 November 2026\nKunta Wibawa Dasa Nugraha\n${ttd}\nPowered by TCPDF (www.tcpdf.org)\nPowered by TCPDF (www.tcpdf.org)",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 10,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": null,
+        "raw_text": "-10- \n \nCPNS/PNS. \n7. \nPelamar dilarang membantu dan/atau melakukan kecurangan pada seluruh tahapan \nPengadaan Pegawai ASN. Apabila pelamar terbukti membantu dan/atau melakukan \nkecurangan dimaksud, maka pelamar dinyatakan gugur dan tidak boleh melamar pada \npengadaan ASN selama 3 (tiga) tahun sesuai dengan ketentuan peraturan perundang-\nundangan. \n8. \nPanitia tidak bertanggung jawab terhadap dokumen yang tidak dapat dibaca dengan jelas \ndan/atau data yang tidak sesuai dengan dokumen yang diunggah. Hal tersebut dapat \nmengakibatkan pelamar tidak lulus seleksi dan merupakan kelalaian pelamar. \n9. \nKelalaian pelamar dalam membaca dan memahami pengumuman menjadi tanggung jawab \npelamar. \n10. Keputusan panitia seleksi Pengadaan Pegawai ASN Kementerian Kesehatan Tahun 2026 \nbersifat mutlak dan tidak dapat diganggu gugat. \n11. Setiap \nPNS \nKemenkes \nmemiliki \nkesempatan \nuntuk \npeningkatan \nkompetensi, \npengembangan karir dan mobilitas talenta sesuai dengan ketentuan yang berlaku. \n12. Pelamar agar mengikuti perkembangan informasi pengadaan CPNS di lingkungan \nKementerian Kesehatan Tahun 2026 melalui laman https://casn.kemkes.go.id dan \nhttps://sscasn.bkn.go.id.  \n13. Apabila terdapat hal-hal yang kurang jelas terkait pelaksanaan pengadaan CPNS di \nlingkungan Kementerian Kesehatan Tahun 2026, pelamar dapat membaca dan memahami \nFrequently Asked Questions (FAQ) di laman https://casn.kemkes.go.id. \n14. Pelayanan dan penjelasan informasi terkait pelaksanaan pengadaan CPNS di lingkungan \nKementerian Kesehatan Tahun 2026 melalui Help Desk Biro Organisasi dan Sumber Daya \nManusia melalui nomor WhatsApp 0811-8858-593 (pukul 07.30 – 16.00 WIB selain hari \nSabtu, Minggu dan Hari Libur Nasional). \n15. Pengaduan adanya dugaan pelanggaran pelaksanaan seleksi CPNS di lingkungan \nKementerian \nKesehatan \nTahun \n2026 \ndapat \ndisampaikan \nmelalui \nemail \ncasn@kemkes.go.id.  \n \nDemikian pengumuman ini untuk diketahui dan dipedomani sebagaimana mestinya. \n \n \n \n \n    Jakarta, ${tanggal_naskah} \nSekretaris Jenderal \nSelaku Ketua Panitia Seleksi Pengadaan \nCPNS Kementerian Kesehatan Tahun 2026, \n \n \n \n           ${ttd_pengirim} \n \n \n \n    ${nama_pengirim} \n \n30 November 2026\nKunta Wibawa Dasa Nugraha\n${ttd}\nPowered by TCPDF (www.tcpdf.org)\nPowered by TCPDF (www.tcpdf.org)",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
     "id": "section-a7534ed970fda300c1",
     "agency_id": "kemenkum",
     "document_id": "doc-ba716bcf431cf2ed07",
@@ -242,6 +308,50 @@
         "section": "Tahapan dan penilaian · Jadwal",
         "table_title": null,
         "raw_text": "No. \nUraian Kegiatan \nTanggal Pelaksanaan \n1. \nPengumuman Seleksi \n25 November s.d. 9 Desember 2026 \n2. \nPendaftaran Seleksi \n27 November s.d. 21 Desember 2026 \n3. \nSeleksi Administrasi \n27 November 2026 s.d. 4 Januari 2027 \n4. \nPengumuman Hasil Seleksi Administrasi \n5 s.d. 8 Januari 2027 \n5. \nMasa Sanggah Seleksi Administrasi \n9 s.d. 11 Januari 2027 \n6. \nJawab Sanggah Seleksi Administrasi \n9 s.d. 13 Januari 2027 \n7. \nPengumuman Pasca Masa Sanggah \nKelulusan Akhir \n14 s.d. 16 Januari 2027",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-80cc44718e28f47153",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Sistem kelulusan",
+    "raw_text": "1.\nKelulusan Seleksi Administrasi didasarkan pada kesesuaian antara data yang\ndiisi  dengan  dokumen  persyaratan  yang  diunggah\n pada \nportal\nhttps://ssc\n \n as\n  n.bkn.go.id\n \n  sebagaimana dalam pengumuman. Khusus penyandang\ndisabilitas, selain berdasarkan kesesuaian data dan dokumen juga didasarkan\npada  hasil  verifikasi  kesesuaian  formasi  dengan  jenis  dan  derajat\nkedisabilitasannya;\n2.\nPeserta  yang  dinyatakan lulus  Seleksi Administrasi akan diumumkan dan\ndiberikan Kartu Peserta Ujian (KPU) untuk dapat mengikuti Seleksi Kompetensi\nDasar (SKD);\n3.\nPeserta yang tidak lulus Seleksi Administrasi diberikan waktu untuk melakukan\nsanggahan terhadap Pengumuman Hasil Seleksi Administrasi selama 3 (tiga)\nhari dari diterbitkannya Pengumuman Kelulusan Seleksi Administrasi;\n4.\nUntuk Penyandang Disabilitas kelulusan Seleksi Administrasi didasarkan pada\nhasil verifikasi dokumen dan tingkat disabilitas;\n5.\nPenentuan kelulusan peserta SKD didasarkan pada nilai ambang batas kelulusan\n(passing grade) yang diatur dalam Keputusan Menteri Pendayagunaan Aparatur\nNegara dan Reformasi Birokrasi Nomor 674 Tahun 2026;\n6.\nPeserta SKB adalah peserta yang lulus SKD dan secara peringkat tidak melebihi\n3 (tiga) kali alokasi formasi yang dibutuhkan;\n7.\nKelulusan akhir ditentukan berdasarkan hasil integrasi SKD dan SKB oleh Panitia\nSeleksi Nasional Pengadaan Aparatur Sipil Negara (Panselnas);\n8.\nPelamar  yang  keberatan  terhadap  pengumuman  hasil  akhir  seleksi,  dapat\nmengajukan  sanggahan  paling  lama  3  (tiga)  hari  sejak  hasil  akhir  seleksi\ndiumumkan melalui SSCASN;\n9.\nPanitia Pengadaan CPNS Kementerian Pertanian dapat menerima atau menolak\nalasan sanggahan yang diajukan oleh pelamar. Dalam hal Panitia Pengadaan\nCPNS Kementerian Pertanian menerima alasan sanggahan, Panitia Pengadaan\nCPNS  Kementerian  Pertanian melaporkan  kepada  ketua  Panselnas  untuk\nmendapatkan persetujuan perubahan pengumuman hasil akhir seleksi;\n10. Panitia  Pengadaan  CPNS  Kementerian  Pertanian  berdasarkan  persetujuan\nKetua Panselnas, mengumumkan ulang hasil akhir seleksi paling lama 7 (tujuh)\nhari sejak berakhirnya waktu pengajuan sanggah;\n11. Panitia  Pengadaan CPNS  Kementerian  Pertanian  dapat  menerima  alasan\nsanggahan dalam hal kesalahan tersebut bukan berasal dari pelamar;\nPeserta SKB adalah peserta yang lulus SKD dan secara peringkat paling banyak 3\n(tiga) kali jumlah formasi yang dibutuhkan pada satu jabatan.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 13,
+        "section": "Persyaratan dan mekanisme",
+        "table_title": null,
+        "raw_text": "1.\nKelulusan Seleksi Administrasi didasarkan pada kesesuaian antara data yang\ndiisi  dengan  dokumen  persyaratan  yang  diunggah\n pada \nportal\nhttps://ssc\n \n as\n  n.bkn.go.id\n \n  sebagaimana dalam pengumuman. Khusus penyandang\ndisabilitas, selain berdasarkan kesesuaian data dan dokumen juga didasarkan\npada  hasil  verifikasi  kesesuaian  formasi  dengan  jenis  dan  derajat\nkedisabilitasannya;\n2.\nPeserta  yang  dinyatakan lulus  Seleksi Administrasi akan diumumkan dan\ndiberikan Kartu Peserta Ujian (KPU) untuk dapat mengikuti Seleksi Kompetensi\nDasar (SKD);\n3.\nPeserta yang tidak lulus Seleksi Administrasi diberikan waktu untuk melakukan\nsanggahan terhadap Pengumuman Hasil Seleksi Administrasi selama 3 (tiga)\nhari dari diterbitkannya Pengumuman Kelulusan Seleksi Administrasi;\n4.\nUntuk Penyandang Disabilitas kelulusan Seleksi Administrasi didasarkan pada\nhasil verifikasi dokumen dan tingkat disabilitas;\n5.\nPenentuan kelulusan peserta SKD didasarkan pada nilai ambang batas kelulusan\n(passing grade) yang diatur dalam Keputusan Menteri Pendayagunaan Aparatur\nNegara dan Reformasi Birokrasi Nomor 674 Tahun 2026;\n6.\nPeserta SKB adalah peserta yang lulus SKD dan secara peringkat tidak melebihi\n3 (tiga) kali alokasi formasi yang dibutuhkan;\n7.\nKelulusan akhir ditentukan berdasarkan hasil integrasi SKD dan SKB oleh Panitia\nSeleksi Nasional Pengadaan Aparatur Sipil Negara (Panselnas);\n8.\nPelamar  yang  keberatan  terhadap  pengumuman  hasil  akhir  seleksi,  dapat\nmengajukan  sanggahan  paling  lama  3  (tiga)  hari  sejak  hasil  akhir  seleksi\ndiumumkan melalui SSCASN;\n9.\nPanitia Pengadaan CPNS Kementerian Pertanian dapat menerima atau menolak\nalasan sanggahan yang diajukan oleh pelamar. Dalam hal Panitia Pengadaan\nCPNS Kementerian Pertanian menerima alasan sanggahan, Panitia Pengadaan\nCPNS  Kementerian  Pertanian melaporkan  kepada  ketua  Panselnas  untuk\nmendapatkan persetujuan perubahan pengumuman hasil akhir seleksi;\n10. Panitia  Pengadaan  CPNS  Kementerian  Pertanian  berdasarkan  persetujuan\nKetua Panselnas, mengumumkan ulang hasil akhir seleksi paling lama 7 (tujuh)\nhari sejak berakhirnya waktu pengajuan sanggah;\n11. Panitia  Pengadaan CPNS  Kementerian  Pertanian  dapat  menerima  alasan\nsanggahan dalam hal kesalahan tersebut bukan berasal dari pelamar;\nPeserta SKB adalah peserta yang lulus SKD dan secara peringkat paling banyak 3\n(tiga) kali jumlah formasi yang dibutuhkan pada satu jabatan.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
+    "id": "section-f15d2bd2c9f41d982d",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "position_id": null,
+    "need_type": null,
+    "title": "Sistem kelulusan",
+    "raw_text": "14\n12. Dalam hal jabatan pada kebutuhan umum belum terpenuhi dapat diisi dari\npelamar pada kebutuhan khusus yang memiliki jabatan, kualifikasi pendidikan\ndan unit penempatan/lokasi yang sama, serta memenuhi nilai ambang batas SKD\nkebutuhan umum dan berperingkat terbaik;\n13. Dalam hal jabatan pada kebutuhan khusus belum terpenuhi dapat diisi dari\npelamar pada kebutuhan khusus yang sama dengan jabatan dan kualifikasi\npendidikan  sama  dari  unit  penempatan/lokasi  kebutuhan  berbeda,  serta\nmemenuhi  nilai  ambang  batas  SKD  kebutuhan  khusus  yang  sama  dan\nberperingkat terbaik; dan\n14. Dalam  hal  terdapat  kebutuhan  yang  belum  terpenuhi  setelah  dilakukan\npenentuan akhir sebagaimana dimaksud pada angka 12 dan angka 13, dapat\ndiisi dari pelamar pada kebutuhan umum dan kebutuhan khusus yang memiliki\njabatan dan kualifikasi pendidikan sama dari unit penempatan/lokasi kebutuhan\nberbeda  serta  memenuhi  nilai  ambang  batas  SKD  kebutuhan  umum  dan\nberperingkat terbaik.\nIX.\nLOKASI PELAKSANAAN SELEKSI\n1.\nLokasi pelaksanaan SKD sesuai dengan kota provinsi yang dipilih pelamar di\nportal https://ssc\n \n as\n  n.bkn.go.id\n \n ; \n2.\nLokasi  pelaksanaan  SKB  akan  diumumkan  lebih  lanjut  dilaman\nhttps://casn.pertanian.go.id\n \n .",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 14,
+        "section": "Persyaratan dan mekanisme",
+        "table_title": null,
+        "raw_text": "14\n12. Dalam hal jabatan pada kebutuhan umum belum terpenuhi dapat diisi dari\npelamar pada kebutuhan khusus yang memiliki jabatan, kualifikasi pendidikan\ndan unit penempatan/lokasi yang sama, serta memenuhi nilai ambang batas SKD\nkebutuhan umum dan berperingkat terbaik;\n13. Dalam hal jabatan pada kebutuhan khusus belum terpenuhi dapat diisi dari\npelamar pada kebutuhan khusus yang sama dengan jabatan dan kualifikasi\npendidikan  sama  dari  unit  penempatan/lokasi  kebutuhan  berbeda,  serta\nmemenuhi  nilai  ambang  batas  SKD  kebutuhan  khusus  yang  sama  dan\nberperingkat terbaik; dan\n14. Dalam  hal  terdapat  kebutuhan  yang  belum  terpenuhi  setelah  dilakukan\npenentuan akhir sebagaimana dimaksud pada angka 12 dan angka 13, dapat\ndiisi dari pelamar pada kebutuhan umum dan kebutuhan khusus yang memiliki\njabatan dan kualifikasi pendidikan sama dari unit penempatan/lokasi kebutuhan\nberbeda  serta  memenuhi  nilai  ambang  batas  SKD  kebutuhan  umum  dan\nberperingkat terbaik.\nIX.\nLOKASI PELAKSANAAN SELEKSI\n1.\nLokasi pelaksanaan SKD sesuai dengan kota provinsi yang dipilih pelamar di\nportal https://ssc\n \n as\n  n.bkn.go.id\n \n ; \n2.\nLokasi  pelaksanaan  SKB  akan  diumumkan  lebih  lanjut  dilaman\nhttps://casn.pertanian.go.id\n \n .",
         "bbox": null
       }
     ],

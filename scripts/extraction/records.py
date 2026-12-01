@@ -42,7 +42,7 @@ def populate(ctx, rows, grand, data):
         rk, title = role_key(raw_name),position_name(raw_name)
         position_id = identifier("position",did,rk)
         definition = definition_for(title,ctx["definitions"])
-        desc, criteria = (definition["description"],definition["criteria"]) if definition else (None,None)
+        desc, criteria = (definition["description"],definition["criteria"]) if definition else (row.get("description"),None)
         desc_refs = [evidence(s) for s in definition["sources"]] if definition else []
         raw_type = "Fungsional" if re.search(r"(?:^JF |Ahli |Terampil|Asisten Ahli)",raw_name,re.I) else (
             "Pelaksana" if family=="BPK" or re.match(r"Pengadministrasi|Pengolah Data",title,re.I) else None)
@@ -50,15 +50,15 @@ def populate(ctx, rows, grand, data):
         level = level_found.group().title() if level_found else None
         positions.setdefault(position_id,{"id":position_id,"name":title,"raw_name":raw_name,"type":raw_type,"level":level,
                                           "description":desc,"criteria":criteria,"source_references":merge_refs(source,desc_refs)})
-        comp = (definition.get("compensation") or compensation(definition.get("income"))) if definition else None
+        comp = (definition.get("compensation") or compensation(definition.get("income"))) if definition else row.get("compensation")
         comp_id = None
         if comp:
-            comp_id = identifier("compensation",position_id)
+            comp_id = identifier("compensation",position_id,comp["min"],comp["max"]) if row.get("compensation") else identifier("compensation",position_id)
             if family=="BPK":
                 comp["period"]="per_bulan"
             if family=="KEMENHAM":
                 comp["notes"]="Selama CPNS, gaji pokok dan tunjangan kinerja diberikan sebesar 80% sesuai ketentuan sumber."
-            pay[comp_id]={"id":comp_id,"position_id":position_id,**comp,"source_references":desc_refs}
+            pay[comp_id]={"id":comp_id,"position_id":position_id,**comp,"source_references":desc_refs or source}
         place = placement(family,title,row["placement"],row["region"])
         place_id = None
         scope = place.get("scope","unspecified")

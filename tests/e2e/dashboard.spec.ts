@@ -1,10 +1,11 @@
 import { expect, test } from "@playwright/test";
+import stats from "../../data/generated/statistics.json";
 
 test("dashboard shows both quota totals and opens a live dataset", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { name: "Ringkasan formasi CPNS" })).toBeVisible();
-  await expect(page.getByText("12.532", { exact: true }).first()).toBeVisible();
-  await expect(page.getByText("12.532 kuota pada ringkasan resmi")).toBeVisible();
+  await expect(page.getByText(stats.quota.toLocaleString("id-ID"), { exact: true }).first()).toBeVisible();
+  await expect(page.getByText(stats.official_quota.toLocaleString("id-ID") + " kuota pada ringkasan resmi")).toBeVisible();
   await page.getByRole("link", { name: "Cari formasi", exact: true }).click();
   await expect(page).toHaveURL(/\/formasi$/);
   await expect(page.getByRole("region", { name: "Hasil pencarian" })).toBeVisible();
@@ -35,4 +36,16 @@ test("BPKP placements expose both appendices and keep the verified quota on the 
   await placement.click();
   await expect(page.getByRole("heading", { name: "Lampiran II · Rincian Alokasi Penempatan" })).toBeVisible();
   await expect(page.getByRole("link", { name: "BPKP.pdf", exact: true })).toBeVisible();
+});
+
+test("Kementan vacancies link to the official web table and new announcements are visible", async ({ page, request }) => {
+  const response = await request.get("/api/formasi?agency=Kementan");
+  expect(response.ok()).toBe(true);
+  const result = await response.json();
+  expect(result.count).toBe(1013);
+  await page.goto("/formasi/" + result.rows[0].id);
+  await expect(page.getByRole("link", { name: "Sumber web resmi" }).first())
+    .toHaveAttribute("href", /^https:\/\/casn\.pertanian\.go\.id\/2026\/formasi\?page=/);
+  await page.goto("/instansi");
+  await expect(page.getByRole("link", { name: "Kementerian Agama", exact: true })).toBeVisible();
 });

@@ -7,7 +7,7 @@
 | Direktori dan jadwal | Instansi, pendidikan, lokasi penempatan, serta jadwal memiliki rute sendiri. [Instansi](../app/instansi/page.tsx), [pendidikan](../app/pendidikan/page.tsx), [lokasi](../app/lokasi/page.tsx), [jadwal](../app/jadwal/page.tsx) |
 | Ruang kerja | Profil, formasi tersimpan, dan perbandingan memakai penyimpanan browser. [Profil](../app/profil/page.tsx), [tersimpan](../app/tersimpan/page.tsx), [perbandingan](../app/bandingkan/page.tsx) |
 | Bukti dan kualitas | Penampil PDF, rujukan halaman, cakupan, status verifikasi, dan rekonsiliasi tersedia pada antarmuka. [Dokumen](../app/dokumen/page.tsx), [kualitas data](../app/kualitas-data/page.tsx) |
-| Data dan uji integrasi | Sepuluh PDF, 227 halaman, dan 1.176 alokasi positif terverifikasi. Dua lampiran BPKP menutup selisih 2.007 kebutuhan melalui 554 alokasi. [Pipeline](../scripts/extraction/pipeline.py), [laporan kualitas](./data-quality-report.md) |
+| Data dan uji integrasi | Pembaruan 1 Desember 2026 mengindeks rincian Kemenhut, Kementan, dan Kemlu. Kemenkes tercatat pada tingkat pengumuman, ditambah ringkasan web Kemenag dan Polri pada direktori. [Pipeline](../scripts/extraction/pipeline.py) · [Laporan kualitas](./data-quality-report.md) |
 
 Verifikasi snapshot mencakup checksum sumber dan salinan viewer, sinkronisasi berulang, validasi skema dan relasi, serta kecocokan KPI. Uji browser mencakup pencarian berbasis URL, filter seluler, ekspor, dokumen sumber, dan privasi profil.
 

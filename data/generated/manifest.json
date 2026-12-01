@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "7b8bb44be1f91cef083ef10a",
+  "snapshot": "dd94e9ef1558d04edf69b551",
   "files": [
     "additional-information.json",
     "agencies.json",
@@ -20,7 +20,7 @@
     "statistics.json",
     "vacancies.json"
   ],
-  "documents": 10,
-  "pages": 227,
-  "generated_at": "2026-11-28T07:18:34Z"
+  "documents": 17,
+  "pages": 952,
+  "generated_at": "2026-12-01T05:31:04Z"
 }

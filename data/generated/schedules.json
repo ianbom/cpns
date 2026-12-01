@@ -3332,6 +3332,534 @@
     ]
   },
   {
+    "id": "schedule-640e13563e342212bb",
+    "agency_id": "kemenhut",
+    "document_id": "doc-e8c15625095d76d035",
+    "stage": "Pendaftaran seleksi",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "2026-11-27 s.d. 2026-12-21",
+    "source_references": [
+      {
+        "document_id": "doc-e8c15625095d76d035",
+        "file_name": "KEMENHUT.pdf",
+        "page_number": 1,
+        "section": "Pengumuman resmi pengadaan",
+        "table_title": "Jadwal pendaftaran",
+        "raw_text": null,
+        "bbox": null,
+        "url": "https://casn.kehutanan.go.id/pengumuman.html?id=7646a6d6-d057-4609-8fd0-f7a4ac1fb988"
+      }
+    ]
+  },
+  {
+    "id": "schedule-717d9a9f6438f60fc6",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pendaftaran seleksi",
+    "stage_key": "registration",
+    "start_date": "2026-11-30",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "30 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pendaftaran seleksi · 30 November s.d. 21 Desember 2026",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-e07aba8c12b3d93a79",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pengumuman Hasil Seleksi Administrasi",
+    "stage_key": "announcement",
+    "start_date": "2027-01-05",
+    "end_date": "2027-01-08",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "5 s.d. 8 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Hasil Seleksi Administrasi · 5 s.d. 8 Januari 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-086dbd904155c66dd9",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Masa Sanggah",
+    "stage_key": "objection",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-11",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "9 s.d. 11 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Masa Sanggah · 9 s.d. 11 Januari 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-eb966c4055ccee6c01",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Jawab Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-13",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "9 s.d. 13 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Jawab Sanggah · 9 s.d. 13 Januari 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-4f7967e0bb717d0064",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pengumuman Pasca Masa Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-16",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "14 s.d. 16 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Pasca Masa Sanggah · 14 s.d. 16 Januari 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-5d19eae741695c5cba",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pengumuman Daftar Peserta, Waktu dan Tempat Seleksi SKD",
+    "stage_key": "announcement",
+    "start_date": "2027-01-27",
+    "end_date": "2027-02-01",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 Januari s.d. 1 Februari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Daftar Peserta, Waktu dan Tempat Seleksi SKD · 27 Januari s.d. 1 Februari 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-cf0706cc0212fe3f73",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pelaksanaan SKD",
+    "stage_key": "skd",
+    "start_date": "2027-02-02",
+    "end_date": "2027-02-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "2 s.d. 21 Februari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pelaksanaan SKD · 2 s.d. 21 Februari 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-de7e8429ad819c7e92",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pengumuman Hasil SKD",
+    "stage_key": "announcement",
+    "start_date": "2027-03-01",
+    "end_date": "2027-03-07",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "1 s.d. 7 Maret 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Hasil SKD · 1 s.d. 7 Maret 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-d1e613b29d19cbb75f",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pemetaan Titik Lokasi SKB dengan CAT oleh Peserta",
+    "stage_key": "skb",
+    "start_date": "2027-03-18",
+    "end_date": "2027-03-20",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "18 s.d. 20 Maret 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pemetaan Titik Lokasi SKB dengan CAT oleh Peserta · 18 s.d. 20 Maret 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-e1310ee99c306c9cdd",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pengumuman Daftar Peserta, Waktu dan Tempat SKB dengan CAT",
+    "stage_key": "announcement",
+    "start_date": "2027-03-24",
+    "end_date": "2027-03-29",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "24 s.d. 29 Maret 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Daftar Peserta, Waktu dan Tempat SKB dengan CAT · 24 s.d. 29 Maret 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-379d91a80d41e5b561",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pelaksanaan SKB",
+    "stage_key": "skb",
+    "start_date": "2027-03-30",
+    "end_date": "2027-04-06",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "30 Maret s.d. 6 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pelaksanaan SKB · 30 Maret s.d. 6 April 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-b20dc6ed363f66677a",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pelaksanaan SKB Non CAT",
+    "stage_key": "skb",
+    "start_date": "2027-04-03",
+    "end_date": "2027-04-12",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "3 s.d. 12 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pelaksanaan SKB Non CAT · 3 s.d. 12 April 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-718ac026ba1a498c73",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pengumuman Hasil",
+    "stage_key": "announcement",
+    "start_date": "2027-04-15",
+    "end_date": "2027-04-20",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "15 s.d. 20 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Hasil · 15 s.d. 20 April 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-cf634436cc7c120b81",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Masa Sanggah",
+    "stage_key": "objection",
+    "start_date": "2027-04-21",
+    "end_date": "2027-04-23",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "21 s.d. 23 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Masa Sanggah · 21 s.d. 23 April 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-1081ebb094e958297f",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Jawab Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-04-21",
+    "end_date": "2027-04-24",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "21 s.d. 24 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Jawab Sanggah · 21 s.d. 24 April 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-8f6d40428f8610387b",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pengumuman Pasca Masa Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-04-29",
+    "end_date": "2027-05-02",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "29 April s.d. 2 Mei 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Pasca Masa Sanggah · 29 April s.d. 2 Mei 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-85009f5716283c51f4",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Pengisian DRH NIP",
+    "stage_key": "drh",
+    "start_date": "2027-05-03",
+    "end_date": "2027-05-17",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "3 s.d. 17 Mei 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengisian DRH NIP · 3 s.d. 17 Mei 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-9b2ee2751c5d544764",
+    "agency_id": "kemenkes",
+    "document_id": "doc-a800c7463a4c7e3868",
+    "stage": "Usul Penetapan NIP",
+    "stage_key": "nip",
+    "start_date": "2027-05-08",
+    "end_date": "2027-05-22",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "8 s.d. 22 Mei 2027",
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 5,
+        "section": "Persyaratan dan jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Usul Penetapan NIP · 8 s.d. 22 Mei 2027",
+        "bbox": [
+          99.25257510230655,
+          336.4699821472168,
+          537.2313988095239,
+          691.9600219726562
+        ]
+      }
+    ]
+  },
+  {
     "id": "schedule-4a6b403bda52a36cfc",
     "agency_id": "kemenkop",
     "document_id": "doc-070d0efd6b0e8599f1",
@@ -4756,6 +5284,785 @@
           545.8595303622159,
           548.4099731445312
         ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-0d7b9c0ac0ddd91ef8",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengumuman Seleksi CPNS di Portal Kementerian Pertanian http s ://c asn .pertanian.go.id",
+    "stage_key": "announcement",
+    "start_date": "2026-11-25",
+    "end_date": "2026-12-09",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "25 November s.d. 9 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Seleksi CPNS di Portal Kementerian Pertanian http s ://c asn .pertanian.go.id · 25 November s.d. 9 Desember 2026",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-36382db0152771274f",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pendaftaran Seleksi dan unggah dokumen melalui https://ssc as n.bkn.go.id",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pendaftaran Seleksi dan unggah dokumen melalui https://ssc as n.bkn.go.id · 27 November s.d. 21 Desember 2026",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-187271d42e13f76fb3",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Seleksi Administrasi",
+    "stage_key": "administration",
+    "start_date": "2026-11-27",
+    "end_date": "2027-01-04",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November 2026 s.d. 04 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Seleksi Administrasi · 27 November 2026 s.d. 04 Januari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-611a935cddb38a63dd",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengumuman Hasil Seleksi Administrasi",
+    "stage_key": "announcement",
+    "start_date": "2027-01-05",
+    "end_date": "2027-01-08",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "05 s.d. 08 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Hasil Seleksi Administrasi · 05 s.d. 08 Januari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-58067e25d21ccf13fe",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Masa Sanggah",
+    "stage_key": "objection",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-11",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "09 s.d. 11 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Masa Sanggah · 09 s.d. 11 Januari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-540b45b653a0c9fda9",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Jawab Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-13",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "09 s.d. 13 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Jawab Sanggah · 09 s.d. 13 Januari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-40a32f13bea462a8d9",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengumuman Pasca Masa Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-16",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "14 s.d. 16 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Pasca Masa Sanggah · 14 s.d. 16 Januari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-3aec5fe06003230afe",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pemetaan Lokasi SKD CPNS",
+    "stage_key": "skd",
+    "start_date": "2027-01-17",
+    "end_date": "2027-01-22",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "17 s.d. 22 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pemetaan Lokasi SKD CPNS · 17 s.d. 22 Januari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-15e0be6249c9bcdec1",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Penjadwalan SKD CPNS",
+    "stage_key": "skd",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-26",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "23 s.d. 26 Januari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Penjadwalan SKD CPNS · 23 s.d. 26 Januari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-f6d7df1f668591dda2",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengumuman Daftar Peserta, Waktu, dan Tempat Seleksi SKD CPNS",
+    "stage_key": "announcement",
+    "start_date": "2027-01-27",
+    "end_date": "2027-02-01",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 Januari s.d. 01 Februari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Daftar Peserta, Waktu, dan Tempat Seleksi SKD CPNS · 27 Januari s.d. 01 Februari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-195ce4626cf45c1a41",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pelaksanaan SKD CPNS",
+    "stage_key": "skd",
+    "start_date": "2027-02-02",
+    "end_date": "2027-02-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "02 s.d. 21 Februari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pelaksanaan SKD CPNS · 02 s.d. 21 Februari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-d857c99f84992fcdaf",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengolahan Nilai SKD CPNS",
+    "stage_key": "skd",
+    "start_date": "2027-02-17",
+    "end_date": "2027-02-28",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "17 s.d. 28 Februari 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengolahan Nilai SKD CPNS · 17 s.d. 28 Februari 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-7df4c5ab44db728d27",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengumuman Hasil SKD CPNS",
+    "stage_key": "announcement",
+    "start_date": "2027-03-01",
+    "end_date": "2027-03-07",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "01 s.d. 07 Maret 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Hasil SKD CPNS · 01 s.d. 07 Maret 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-2b8ac01c4976fb4cd0",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pemetaan Titik Lokasi SKB CPNS dengan CAT",
+    "stage_key": "skb",
+    "start_date": "2027-03-16",
+    "end_date": "2027-03-17",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "16 s.d. 17 Maret 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pemetaan Titik Lokasi SKB CPNS dengan CAT · 16 s.d. 17 Maret 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-b6687e7016ba0c49ba",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pemilihan Titik Lokasi SKB CPNS dengan CAT oleh Peserta",
+    "stage_key": "skb",
+    "start_date": "2027-03-18",
+    "end_date": "2027-03-20",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "18 s.d. 20 Maret 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pemilihan Titik Lokasi SKB CPNS dengan CAT oleh Peserta · 18 s.d. 20 Maret 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-98110dcd0cc0a3e9bb",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Penjadwalan SKB CPNS dengan CAT",
+    "stage_key": "skb",
+    "start_date": "2027-03-21",
+    "end_date": "2027-03-23",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "21 s.d. 23 Maret 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Penjadwalan SKB CPNS dengan CAT · 21 s.d. 23 Maret 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-e8ec4f2d94ecad86b2",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengumuman Daftar Peserta, Waktu, dan Tempat SKB CPNS dengan CAT",
+    "stage_key": "announcement",
+    "start_date": "2027-03-24",
+    "end_date": "2027-03-29",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "24 s.d. 29 Maret 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Daftar Peserta, Waktu, dan Tempat SKB CPNS dengan CAT · 24 s.d. 29 Maret 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-c7537d3f3b934c7576",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pelaksanaan SKB CPNS",
+    "stage_key": "skb",
+    "start_date": "2027-03-30",
+    "end_date": "2027-04-06",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "30 Maret s.d. 06 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pelaksanaan SKB CPNS · 30 Maret s.d. 06 April 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-8603aeca138f2b1671",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pelaksanaan SKB CPNS non CAT",
+    "stage_key": "skb",
+    "start_date": "2027-04-03",
+    "end_date": "2027-04-12",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "03 s.d. 12 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pelaksanaan SKB CPNS non CAT · 03 s.d. 12 April 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-8a427f2e64ef370208",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Integrasi Nilai SKD dan SKB CPNS",
+    "stage_key": "skb",
+    "start_date": "2027-04-13",
+    "end_date": "2027-04-17",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "13 s.d. 17 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Integrasi Nilai SKD dan SKB CPNS · 13 s.d. 17 April 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-d1615507b34b237717",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengumuman Hasil CPNS",
+    "stage_key": "announcement",
+    "start_date": "2027-04-15",
+    "end_date": "2027-04-20",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "15 s.d. 20 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Hasil CPNS · 15 s.d. 20 April 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-6e1deec6a05e8f350e",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Masa Sanggah",
+    "stage_key": "objection",
+    "start_date": "2027-04-21",
+    "end_date": "2027-04-23",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "21 s.d. 23 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Masa Sanggah · 21 s.d. 23 April 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-f8bbf3514907a1085d",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Jawab Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-04-21",
+    "end_date": "2027-04-24",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "21 s.d. 24 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Jawab Sanggah · 21 s.d. 24 April 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-a5005fdb13ef4a1dae",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengolahan Seleksi Hasil Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-04-25",
+    "end_date": "2027-04-28",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "25 s.d. 28 April 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengolahan Seleksi Hasil Sanggah · 25 s.d. 28 April 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-1131e6eb3673ea663b",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengumuman Pasca Masa Sanggah",
+    "stage_key": "after_objection",
+    "start_date": "2027-04-29",
+    "end_date": "2027-05-02",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "29 April s.d. 02 Mei 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengumuman Pasca Masa Sanggah · 29 April s.d. 02 Mei 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-1869d82101348031ce",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Pengisian DRH NIP CPNS",
+    "stage_key": "drh",
+    "start_date": "2027-05-03",
+    "end_date": "2027-05-17",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "03 s.d. 17 Mei 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Pengisian DRH NIP CPNS · 03 s.d. 17 Mei 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-62ef5a6be1ee91349b",
+    "agency_id": "kementan",
+    "document_id": "doc-81b54b017f3c541e0a",
+    "stage": "Usul Penetapan NIP CPNS",
+    "stage_key": "nip",
+    "start_date": "2027-05-08",
+    "end_date": "2027-05-22",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "08 s.d. 22 Mei 2027",
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 16,
+        "section": "Jadwal seleksi",
+        "table_title": "Jadwal seleksi",
+        "raw_text": "Usul Penetapan NIP CPNS · 08 s.d. 22 Mei 2027",
+        "bbox": [
+          50.4375,
+          118.23199462890625,
+          546.7375183105469,
+          795.67578125
+        ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-3604cd499cccae72e7",
+    "agency_id": "kemlu",
+    "document_id": "doc-b8c461d449c9dfa074",
+    "stage": "Pendaftaran seleksi",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "2026-11-27 s.d. 2026-12-21",
+    "source_references": [
+      {
+        "document_id": "doc-b8c461d449c9dfa074",
+        "file_name": "KEMLU.pdf",
+        "page_number": 17,
+        "section": "Pengumuman dan lampiran pengadaan",
+        "table_title": "Jadwal pendaftaran",
+        "raw_text": null,
+        "bbox": null
       }
     ]
   },

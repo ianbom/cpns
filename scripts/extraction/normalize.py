@@ -9,6 +9,7 @@ from model import links_from, make_source, merge_refs, scoped_record, source_fro
 from pdf import NEEDS, clean, identifier, key
 from records import populate
 from semantics import compensation, descriptions, gpa_age, required_bpk, role_key, schedules, sections
+from updates import agriculture_rows, foreign_affairs_rows, forestry_rows
 
 DATASETS = [
     "documents", "agencies", "positions", "education-qualifications", "education-groups", "placements",
@@ -136,7 +137,7 @@ def process_document(it, info, data, out, known, revision):
         doc["verification_status"] = "needs_review"
     if not family:
         issue("unmapped_pdf","Struktur PDF belum didukung. Data mentah tersedia. Tambahkan mapping dan uji adapter.")
-    application_url = next((item["url"] for item in doc["source_links"] if re.match(
+    application_url = info.get("application_url") or next((item["url"] for item in doc["source_links"] if re.match(
         r"^https?://(?:daftar-)?sscasn\.bkn\.go\.id(?:/|$)", item["url"], re.I
     )), None)
     clauses = sections(family,pages,info.get("main_pages",len(pages)))
@@ -173,7 +174,16 @@ def process_document(it, info, data, out, known, revision):
             if register is not None:
                 issue("multiple_registrations","Terdapat beberapa baris pendaftaran. Periksa cakupan jadwal.",row["page"],"needs_review")
             register = entry
-    if family and not register:
+    if not register and info.get("registration_web"):
+        registration = info["registration_web"]
+        register = {"id":identifier("schedule",doc_id,"registration-web"),"agency_id":agency_id,"document_id":doc_id,
+                    "stage":"Pendaftaran seleksi","stage_key":"registration","start_date":registration["start_date"],
+                    "end_date":registration["end_date"],"timezone":None,"tentative":True,
+                    "raw_text":f"{registration['start_date']} s.d. {registration['end_date']}",
+                    "source_references":[dict(ref(registration.get("page",1),table="Jadwal pendaftaran"),
+                                              **({"url":registration["url"]} if registration.get("url") else {}))]}
+        data["schedules"].append(register)
+    if info.get("schedule_pages") and not register:
         issue("missing_registration","Rentang pendaftaran belum berhasil direkonstruksi.",info["schedule_pages"][0],"needs_review")
 
     def vacancy(uid, role, amount, refs, parent=None, **kwargs):
@@ -184,17 +194,28 @@ def process_document(it, info, data, out, known, revision):
                    "schedule_id":register["id"] if register else None,"application_url":application_url,"notes":[],
                    "source_references":refs,"verification_status":"verified"}, **kwargs}
 
+    attachments = revision["sources"]
+    parsed_rows = allocations(family,pages)
+    quota_refs = [ref(info.get("official_page",1))]
+    if family=="KEMENTAN" and doc["active"]:
+        parsed_rows = agriculture_rows(info["official"])
+        quota_refs = [dict(quota_refs[0],url="https://casn.pertanian.go.id/2026/formasi")]
+    if family=="KEMLU" and doc["active"]:
+        parsed_rows = foreign_affairs_rows(info["official"])
+    if family=="KEMENHUT" and doc["active"] and "KEMENHUT-1" in attachments:
+        supplement = attachments["KEMENHUT-1"]
+        parsed_rows, footer = forestry_rows(supplement["pages"],info["official"])
+        quota_refs = [source_from(supplement["document"],supplement["pages"],footer)]
     grand = identifier("allocation",doc_id,"grand") if info.get("official") is not None else None
     if grand:
-        data["vacancies"].append(vacancy(grand,"grand_total",info["official"],[ref(info["official_page"])]))
+        data["vacancies"].append(vacancy(grand,"grand_total",info["official"],quota_refs))
     if family=="BPK":
         for p,(amount,last) in BPK_MATRIX.items():
             data["vacancies"].append(vacancy(identifier("allocation",doc_id,"matrix",p),"subtotal",amount,
                                              [ref(last,table="Lampiran 2 · Subtotal matriks")],grand))
     ctx = {"doc":doc,"info":info,"family":family,"pages":pages,"agency":agency,"abbr":abbr,"ref":ref,"issue":issue,
            "scoped":scoped,"registration":register,"create_vacancy":vacancy,"listing":out["listing"],
-           "definitions":descriptions(family,pages),"application_url":application_url}
-    parsed_rows = allocations(family,pages)
+           "definitions":descriptions(family,pages),"application_url":application_url,"appendices":attachments}
     bpkp_groups = {}
     if family == "BPKP" and doc["active"]:
         attachments = revision["sources"]
@@ -217,7 +238,7 @@ def process_document(it, info, data, out, known, revision):
         raise ValueError(f"{profile}: kuota leaf pengganti belum cocok dengan kuota tertulis.")
     expected = doc["official_quota"] if doc["active"] else None
     difference = expected-doc["extracted_quota"] if expected is not None else None
-    if difference and family!="BPKP":
+    if difference and family not in ("BPKP","KEMENKES"):
         issue("quota_mismatch",f"Kuota tertulis {expected}; leaf terverifikasi {doc['extracted_quota']}.",
               info.get("official_page",1),"needs_review")
     category_expected = info.get("need_totals",{})

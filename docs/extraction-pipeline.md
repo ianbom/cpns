@@ -4,7 +4,7 @@
 
 ## Tiga lapisan
 
-1. **Raw.** Cache per SHA-256 menyimpan teks asli dan teks hasil pemulihan, kata, span berkoordinat, tabel serta kotak sel dua extractor, garis tabel, outline, hyperlink, heading, catatan kaki, gambar, dan transkripsi visual. Posisi menggunakan satuan PDF dan halaman satu-based. PDF sumber mempertahankan aset visual yang tidak ditranskripsi.
+1. **Raw.** Cache per SHA-256 menyimpan teks asli dan teks hasil pemulihan, kata, span berkoordinat, tabel serta kotak sel, garis tabel, outline, hyperlink, heading, catatan kaki, gambar, dan transkripsi visual. Posisi menggunakan satuan PDF dan halaman satu-based. Lampiran Kemenhut memakai kompresi gzip untuk JSON raw. PDF sumber mempertahankan aset visual yang tidak ditranskripsi.
 2. **Normalisasi.** Adapter memakai geometri dan pengujian berdasarkan dokumen. Nilai asli disimpan terpisah dari slug, jenjang, kuota, tanggal, serta cakupan. Kualifikasi alternatif dikelompokkan. Subtotal dan total tetap memiliki ID serta referensi.
 3. **Aplikasi.** Indeks pencarian, statistik, laporan, dan dataset relasional dibangun untuk snapshot yang sama. API mencuplik proyeksi listing. Detail membuka entitas serta seluruh kutipan terkait.
 
