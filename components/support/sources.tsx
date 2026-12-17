@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { SourceReference, DocumentRecord } from "@/lib/data/schema";
 import { actionClass, Empty, linkClass } from "./ui";
 
-export function documentHref(id: string, page?: number) {
+export function documentHref(id: string, page?: number | null) {
   return `/dokumen/${encodeURIComponent(id)}${page ? `?page=${page}` : ""}`;
 }
 
@@ -16,6 +16,10 @@ export function Sources({ references, documents, quote = false }: { references: 
   if (!references.length) return <Empty>Rujukan halaman belum tercatat.</Empty>;
   return <ul className="space-y-2">
     {references.map((reference, i) => {
+      if (reference.page_number === null) return <li key={i} className="break-words text-sm">
+        <a className={linkClass} href={reference.url} target="_blank" rel="noreferrer">{reference.file_name}</a>
+        {quote && <span className="text-muted-foreground"> · {reference.section}</span>}
+      </li>;
       const document = documents.find((item) => item.id === reference.document_id);
       return <li key={i} className="space-y-1">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">

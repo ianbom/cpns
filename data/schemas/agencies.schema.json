@@ -4,6 +4,16 @@
   "items": {
     "type": "object",
     "properties": {
+      "sscasn_quota": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      },
+      "missing_education": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      },
       "id": {
         "type": "string",
         "minLength": 1
@@ -23,9 +33,16 @@
               "minLength": 1
             },
             "page_number": {
-              "type": "integer",
-              "exclusiveMinimum": 0,
-              "maximum": 9007199254740991
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "exclusiveMinimum": 0,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "type": "null"
+                }
+              ]
             },
             "section": {
               "type": [
@@ -132,6 +149,8 @@
       }
     },
     "required": [
+      "sscasn_quota",
+      "missing_education",
       "id",
       "source_references",
       "name",

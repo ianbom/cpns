@@ -90478,6 +90478,40 @@
     "field_status": {}
   },
   {
+    "id": "allocation-2a3e000993813b92f6",
+    "document_id": "doc-791ffee9227fb01703",
+    "agency_id": "bps",
+    "position_id": null,
+    "placement_id": null,
+    "education_group_id": null,
+    "official_formation_code": null,
+    "recruitment_year": 2026,
+    "need_type": null,
+    "quota": 7285,
+    "quota_scope": "agency",
+    "allocation_group_id": "allocation-2a3e000993813b92f6",
+    "parent_id": null,
+    "allocation_role": "grand_total",
+    "requirement_ids": [],
+    "required_document_ids": [],
+    "compensation_id": null,
+    "schedule_id": "schedule-54fec84255d2c6f8c7",
+    "application_url": "https://sscasn.bkn.go.id",
+    "notes": [],
+    "source_references": [
+      {
+        "document_id": "doc-791ffee9227fb01703",
+        "file_name": "BPS.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "verification_status": "verified"
+  },
+  {
     "id": "allocation-21793158bb891a5e75",
     "document_id": "doc-8d877319d74d7dcfac",
     "agency_id": "bssn",
@@ -101657,6 +101691,74 @@
     "verification_status": "verified",
     "quota_raw": "0",
     "field_status": {}
+  },
+  {
+    "id": "allocation-aa4b58dff0c78d2081",
+    "document_id": "doc-ff89e14cfe6ab57a16",
+    "agency_id": "kemdiktisaintek",
+    "position_id": null,
+    "placement_id": null,
+    "education_group_id": null,
+    "official_formation_code": null,
+    "recruitment_year": 2026,
+    "need_type": null,
+    "quota": 10456,
+    "quota_scope": "agency",
+    "allocation_group_id": "allocation-aa4b58dff0c78d2081",
+    "parent_id": null,
+    "allocation_role": "grand_total",
+    "requirement_ids": [],
+    "required_document_ids": [],
+    "compensation_id": null,
+    "schedule_id": "schedule-1c86db95574eb575f0",
+    "application_url": "https://sscasn.bkn.go.id/",
+    "notes": [],
+    "source_references": [
+      {
+        "document_id": "doc-ff89e14cfe6ab57a16",
+        "file_name": "Kemdiktisaintek.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "verification_status": "verified"
+  },
+  {
+    "id": "allocation-a6c5f026075ef2a5c1",
+    "document_id": "doc-b6e620eecae3ad6939",
+    "agency_id": "kemendikdasmen",
+    "position_id": null,
+    "placement_id": null,
+    "education_group_id": null,
+    "official_formation_code": null,
+    "recruitment_year": 2026,
+    "need_type": null,
+    "quota": 3187,
+    "quota_scope": "agency",
+    "allocation_group_id": "allocation-a6c5f026075ef2a5c1",
+    "parent_id": null,
+    "allocation_role": "grand_total",
+    "requirement_ids": [],
+    "required_document_ids": [],
+    "compensation_id": null,
+    "schedule_id": "schedule-0d9b52d0ccafc0db04",
+    "application_url": "https://sscasn.bkn.go.id",
+    "notes": [],
+    "source_references": [
+      {
+        "document_id": "doc-b6e620eecae3ad6939",
+        "file_name": "Kemendikdasmen.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "verification_status": "verified"
   },
   {
     "id": "allocation-955216b55039b68dbb",

@@ -4,7 +4,7 @@
 
 | Dataset | Isi dan relasi |
 |---|---|
-| documents | Pengumuman, checksum, halaman, status, dan relasi revisi. `agency_id` mengarah ke agencies. |
+| documents | Pengumuman, checksum, halaman, status, dan relasi revisi. `agency_id` mengarah ke agencies, kecuali surat nasional yang memakai `issuer` untuk penerbit BKN. |
 | agencies | Nama resmi, singkatan, jenis, kontak, dan total yang dinyatakan pada dokumen aktif. |
 | positions | Jabatan asli dan normalisasi, jenjang, deskripsi, kriteria, serta sumber. |
 | education-qualifications | Pilihan jenjang dan prodi, syarat penerimaan, dan penulisan asli. |
@@ -15,8 +15,10 @@
 | selection-stages, selection-rules, schedules | Tahapan, aturan penilaian, dan tanggal dengan sumber. |
 | compensations | Penghasilan nominal dalam rupiah, tautan, catatan, dan jabatan terkait. |
 | additional-information | Klausul lain beserta sumber, ketentuan, dan fakta yang berhasil diurai. |
-| search-index, statistics, manifest | Proyeksi efektif untuk efisiensi pencarian dan statistik, serta pointer snapshot. |
+| search-index | Arsip formasi hasil ekstraksi PDF dan tabel pendamping. |
+| national.json.gz | Indeks mandiri untuk pencarian utama. `sscasn_id` dan `recruitment_id` mengidentifikasi sumber. ID lokal dipertahankan bila cocok. |
+| statistics, manifest | Agregat SSCASN, kuota tertulis BKN, tanggal pengambilan dan penunjuk snapshot aktif. |
 
-Satu dokumen dapat memiliki beberapa alokasi untuk satu jabatan. Alokasi per kategori mereferensikan grup pendidikan yang sama saat sumber memberikan pilihan. Rekap dashboard hanya menjumlahkan leaf yang terverifikasi dari dokumen aktif.
+Satu dokumen dapat memiliki beberapa alokasi untuk satu jabatan. Alokasi per kategori mereferensikan grup pendidikan yang sama saat sumber memberikan pilihan. Rekap nasional hanya menjumlahkan alokasi unik terverifikasi pada snapshot SSCASN aktif. Rekonsiliasi PDF tetap terpisah.
 
-`source_references` menyimpan nama dokumen, halaman PDF satu-based, bagian, tabel atau kutipan, dan kotak koordinat bila tersedia. Gunakan ID dokumen dan `page_number` untuk membuka viewer. Kuota `0` tetap angka. Nilai `null` maupun cakupan yang tidak tersedia dijelaskan oleh `field_status` dan laporan kualitas. [Kamus data](data-dictionary.md)
+`source_references` menyimpan nama dokumen, halaman PDF satu-based, bagian, tabel atau kutipan, dan kotak koordinat bila tersedia. Gunakan ID dokumen dan `page_number` untuk membuka viewer. Pada sumber web SSCASN, `page_number` bernilai null, `section` memuat ID sumber dan `url` mengarah ke portal resmi. Kuota `0` tetap angka. Nilai `null` maupun cakupan yang tidak tersedia dijelaskan oleh `field_status` dan laporan kualitas. [Kamus data](data-dictionary.md)

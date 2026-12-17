@@ -18,8 +18,8 @@ test("searches source-linked rows, saves a row locally, and exports filtered res
   await expect(results).toHaveAttribute("aria-busy", "false");
   const first = results.getByRole("table").getByRole("row").nth(1);
   await first.getByRole("button", { name: "Lihat rincian" }).click();
-  const source = results.getByRole("link", { name: /\.pdf · hal\. \d+/i }).first();
-  await expect(source).toHaveAttribute("href", /^\/dokumen\/.+\?page=\d+$/);
+  const source = results.getByRole("link", { name: "SSCASN 2026" }).first();
+  await expect(source).toHaveAttribute("href", "https://sscasn.bkn.go.id/daftar-formasi");
   await first.getByRole("button", { name: "Simpan formasi" }).click();
 
   const outbound: string[] = [];
@@ -35,7 +35,7 @@ test("searches source-linked rows, saves a row locally, and exports filtered res
   await page.getByRole("button", { name: "Unduh", exact: true }).click();
   const csv = await readFile(await (await csvDownload).path(), "utf8");
   expect(csv.charCodeAt(0)).toBe(0xfeff);
-  expect(csv).toMatch(/\.pdf · hal\. \d+/i);
+  expect(csv).toMatch(/SSCASN 2026/);
 
   await page.getByLabel("Format", { exact: true }).selectOption("xlsx");
   const excelDownload = page.waitForEvent("download");
@@ -43,7 +43,7 @@ test("searches source-linked rows, saves a row locally, and exports filtered res
   const workbook = new ExcelJS.Workbook();
   await workbook.xlsx.readFile(await (await excelDownload).path());
   expect(workbook.getWorksheet("Formasi")?.rowCount).toBe(2);
-  expect(workbook.getWorksheet("Formasi")?.getRow(2).values).toEqual(expect.arrayContaining([expect.stringMatching(/\.pdf · hal\. \d+/i)]));
+  expect(workbook.getWorksheet("Formasi")?.getRow(2).values).toEqual(expect.arrayContaining([expect.stringMatching(/SSCASN 2026/)]));
 
   await page.keyboard.press("Escape");
   const chosen = results.getByRole("table").getByRole("row").nth(1);
@@ -55,7 +55,7 @@ test("searches source-linked rows, saves a row locally, and exports filtered res
   await page.getByRole("button", { name: "Unduh", exact: true }).click();
   const records = JSON.parse(await readFile(await (await jsonDownload).path(), "utf8"));
   expect(records).toHaveLength(1);
-  expect(records[0].source_references[0].raw_text.length).toBeGreaterThan(0);
+  expect(records[0].source_references).toEqual(expect.arrayContaining([expect.objectContaining({ section: records[0].sscasn_id, url: "https://sscasn.bkn.go.id/daftar-formasi" })]));
 
   await page.getByLabel("Cakupan ekspor").selectOption("all");
   const allDownload = page.waitForEvent("download");

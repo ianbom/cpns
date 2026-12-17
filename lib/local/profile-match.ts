@@ -4,6 +4,7 @@ import type { Profile } from "./store";
 
 export type ProfileRow = Pick<ListingRow, "id" | "position" | "agency" | "agency_id" | "agency_short" | "education" | "province" | "city" | "placement" | "alternative_provinces" | "need_type" | "minimum_age" | "maximum_age" | "minimum_gpa" | "compensation_min" | "compensation_max" | "field_status">;
 export type ProfileIndex = {
+  next: string | null;
   qualifications: ProfileRow["education"][];
   rows: (Omit<ProfileRow, "education" | "field_status"> & { education: number; gpaNotApplicable?: true })[];
 };

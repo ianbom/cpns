@@ -8,6 +8,10 @@
 2. **Normalisasi.** Adapter memakai geometri dan pengujian berdasarkan dokumen. Nilai asli disimpan terpisah dari slug, jenjang, kuota, tanggal, serta cakupan. Kualifikasi alternatif dikelompokkan. Subtotal dan total tetap memiliki ID serta referensi.
 3. **Aplikasi.** Indeks pencarian, statistik, laporan, dan dataset relasional dibangun untuk snapshot yang sama. API mencuplik proyeksi listing. Detail membuka entitas serta seluruh kutipan terkait.
 
+## CPNS nasional 2026
+
+Adapter membaca salinan publik terkompresi dari `data/sources/sscasn-2026.json.gz` secara lokal. Pemeriksaan mencakup checksum, gelombang seleksi, keunikan ID, nilai kuota dan jumlah per instansi. Dokumen tambahan pada `data/mappings/nasional.json` menyediakan teks per halaman, jadwal dan bukti pendukung. Tabel pada dokumen ini tidak ikut dijumlahkan. Laporan rekonsiliasi PDF mengukur cakupan ekstraksi PDF secara terpisah dari [cakupan nasional](data-quality-report.md).
+
 ## Eksekusi
 
 - `npm run data:extract` memperbarui cache tanpa publikasi.

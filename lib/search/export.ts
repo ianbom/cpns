@@ -12,6 +12,8 @@ export function csvCell(value: string | number | null | undefined) {
 function exportRecord(row: ListingRow, extras?: Extras) {
   return {
     "ID": row.id,
+    "ID SSCASN": row.sscasn_id,
+    "Kode jabatan": row.position_code,
     "Kode formasi": row.official_formation_code,
     "Tahun": row.recruitment_year,
     "Instansi": row.agency,
@@ -41,7 +43,7 @@ function exportRecord(row: ListingRow, extras?: Extras) {
     "Akhir pendaftaran": row.registration_end,
     "Zona waktu": row.timezone,
     "Verifikasi": row.verification_status,
-    "Sumber": row.source_references.map((ref) => [ref.file_name, ref.page_number == null ? "" : `hal. ${ref.page_number}`, ref.section, ref.table_title].filter(Boolean).join(" · ")).join("\n"),
+    "Sumber": row.source_references.map((ref) => [ref.file_name, ref.page_number == null ? "" : `hal. ${ref.page_number}`, ref.section, ref.table_title, ref.url].filter(Boolean).join(" · ")).join("\n"),
     "Teks sumber": row.source_references.map((ref) => ref.raw_text).filter(Boolean).join("\n"),
     ...(extras ? {
       "Catatan pribadi": extras[row.id]?.notes,
@@ -56,7 +58,7 @@ export async function downloadListings(rows: ListingRow[], format: Format, extra
   let blob: Blob;
   if (format === "json") {
     const data = rows.map((row) => extras ? { ...row, bookmark: extras[row.id] } : row);
-    blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" });
+    blob = new Blob([JSON.stringify(data)], { type: "application/json;charset=utf-8" });
   } else {
     const records = rows.map((row) => exportRecord(row, extras));
     const headers = Object.keys(records[0]);

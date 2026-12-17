@@ -1,0 +1,103 @@
+{
+  "Kemdiktisaintek": {
+    "checksum": "dd4cc02948191b59b2294c469bbbf1c5108f33f9c565611106b5dcc365eaa524",
+    "agency": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "abbr": "Kemdiktisaintek",
+    "number": "4471/DST/A3/KP.01.00/2026",
+    "date": "2026-12-03",
+    "kind": "Kementerian",
+    "source_url": "https://kemdiktisaintek.go.id/api/file/humas-production/announcements/2026/12/files/e1aeb55e-6948-4392-81cc-ebc0f3723cba/PENGUMUMAN_SELEKSI_PENERIMAAN_CPNS_KEMDIKTISAINTEK_TA_2026.pdf",
+    "title": "Pengadaan CPNS 2026 · Kemdiktisaintek",
+    "official": 10456,
+    "registration_web": {
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-21",
+      "page": 16
+    },
+    "main_pages": 23,
+    "national": true
+  },
+  "Kemdiktisaintek-adendum": {
+    "checksum": "baec998f3141c87b7ddab41cee968ef43bab13064624d6a20dc6452787f28db6",
+    "agency": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "abbr": "Kemdiktisaintek",
+    "number": "4498/DST/A3/KP.01.00/2026",
+    "date": null,
+    "kind": "Kementerian",
+    "source_url": "https://kemdiktisaintek.go.id/api/file/humas-production/announcements/2026/12/files/b1558543-69aa-4695-ad25-aee19bcd6b97/pengumuman_sekolah_garuda.pdf",
+    "title": "Perubahan persyaratan dan alokasi Kemdiktisaintek",
+    "main_pages": 2,
+    "national": true
+  },
+  "Kemendikdasmen": {
+    "checksum": "1472eceb5e4185453298ca8412d94fbf7d607bcb841787cc3f2f27a592bdbf3e",
+    "agency": "Kementerian Pendidikan Dasar dan Menengah",
+    "abbr": "Kemendikdasmen",
+    "number": "26289/B/MDM.A/KP.01.01/2026",
+    "date": "2026-11-30",
+    "kind": "Kementerian",
+    "source_url": "https://casn.kemendikdasmen.go.id/download/pdf/casn2026/Pengumuman%20Pengadaan%20CPNS%20TA%202026_lamp2.pdf",
+    "title": "Pengadaan CPNS 2026 · Kemendikdasmen",
+    "official": 3187,
+    "registration_web": {
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-21",
+      "page": 9
+    },
+    "main_pages": 15,
+    "national": true
+  },
+  "BPS-adendum": {
+    "checksum": "2705579ac3a8ac9c71394780db9c7922430171df1261a18d84a84018eed127bb",
+    "agency": "Badan Pusat Statistik",
+    "abbr": "BPS",
+    "number": "B-5/02000/KP.100/2026",
+    "date": "2026-12-12",
+    "kind": "Lembaga",
+    "source_url": "https://casn.bps.go.id/assets/docs/2026/20261212-3bd343bdc202c8e181ee7603.pdf",
+    "title": "Kualifikasi pendidikan BPS",
+    "main_pages": 2,
+    "national": true
+  },
+  "BPS-lampiran": {
+    "checksum": "ec892931416e2f83e20ee9e3ed71c23d018f69bf1f1fce305e9b391453ebd5ac",
+    "agency": "Badan Pusat Statistik",
+    "abbr": "BPS",
+    "number": "B-2/02000/KP.100/2026",
+    "date": "2026-11-29",
+    "kind": "Lembaga",
+    "source_url": "https://casn.bps.go.id/assets/docs/2026/20261212-fffaa9b9840f60fecdbf3bff.pdf",
+    "title": "Rincian alokasi BPS",
+    "appendix_of": "BPS",
+    "main_pages": 2,
+    "national": true
+  },
+  "BPS": {
+    "checksum": "8c4b6fdac8f9e99954d4ef3d5380c1b7214f82d422fab1321c6a7e0ea06a2f3d",
+    "agency": "Badan Pusat Statistik",
+    "abbr": "BPS",
+    "number": "B-2/02000/KP.100/2026",
+    "date": "2026-11-29",
+    "kind": "Lembaga",
+    "source_url": "https://casn.bps.go.id/assets/docs/2026/20261212-92825029fa2ca9b6a9b1cd3a.pdf",
+    "title": "Pengadaan CPNS 2026 · BPS",
+    "official": 7285,
+    "registration_web": {
+      "start_date": "2026-11-27",
+      "end_date": "2026-12-21",
+      "page": 7
+    },
+    "main_pages": 9,
+    "national": true
+  },
+  "BKN": {
+    "checksum": "b909822f63b1cfe42a45928b326811d6775b5ec5d5e30ee08925afac4f415d1c",
+    "number": "7758/B-KS.04.01/SD/K/2026",
+    "date": "2026-11-24",
+    "agency": "Badan Kepegawaian Negara",
+    "abbr": "BKN",
+    "national": true,
+    "title": "Jadwal seleksi dan daftar instansi CPNS nasional 2026",
+    "source_url": "https://casn.bps.go.id/assets/docs/2026/S-Instansi-Jadwal-Seleksi-CPNS-Tahun-2026.pdf"
+  }
+}

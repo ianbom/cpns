@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { assessProfile, type ProfileIndex, type ProfileRow } from "@/lib/local/profile-match";
 import { emptyProfile, updateProfile, useLocal } from "@/lib/local/store";
 import { actionClass, Empty, fieldClass, linkClass, number, Panel } from "./ui";
@@ -11,16 +11,22 @@ export default function ProfileForm() {
   const [retry, setRetry] = useState(0);
   useEffect(() => {
     const controller = new AbortController();
-    fetch("/api/profil", { signal: controller.signal })
-      .then(async response => {
+    async function load() {
+      const result: ProfileRow[] = [];
+      let url: string | null = "/api/profil";
+      while (url) {
+        const response = await fetch(url, { signal: controller.signal });
         if (!response.ok) throw new Error("Data profil gagal dimuat.");
         const index: ProfileIndex = await response.json();
-        return index.rows.map(({ education, gpaNotApplicable, ...row }): ProfileRow => ({
-          ...row,
-          education: index.qualifications[education],
-          field_status: gpaNotApplicable ? { minimum_gpa: "not_applicable" } : {},
-        }));
-      })
+        for (const { education, gpaNotApplicable, ...row } of index.rows) {
+          result.push({ ...row, education: index.qualifications[education],
+            field_status: gpaNotApplicable ? { minimum_gpa: "not_applicable" } : {} });
+        }
+        url = index.next;
+      }
+      return result;
+    }
+    load()
       .then(loaded => { if (!controller.signal.aborted) setRows(loaded); })
       .catch(() => { if (!controller.signal.aborted) setRows(null); });
     return () => controller.abort();
@@ -41,14 +47,19 @@ export default function ProfileForm() {
 function ProfileFields({ rows }: { rows: ProfileRow[] }) {
   const { profile } = useLocal();
   const [limit, setLimit] = useState(20);
-  const education = new Map(rows.flatMap((row) => row.education.map(({ key, level, program }) => [key, [level, program].filter(Boolean).join(" ")] as const)));
+  const qualifications = useMemo(() => {
+    const unique = new Map<string, ProfileRow["education"][number]>();
+    for (const row of rows) for (const entry of row.education) unique.set(entry.key, entry);
+    return [...unique.values()];
+  }, [rows]);
+  const education = qualifications.find(entry => entry.key === profile.education);
   const byLabel = ([, a]: [string, string], [, b]: [string, string]) => a.localeCompare(b, "id");
   const locations = [...new Set(rows.flatMap((row) => [row.province ?? "", ...row.alternative_provinces]).filter(Boolean))].sort();
   const categories = [...new Set(rows.map((row) => row.need_type.normalized))].sort();
   const configured = Object.values(profile).some(value => typeof value === "string" && value.trim());
-  const levels = [...new Set(rows.flatMap((row) => row.education.flatMap(({ level }) => level ?? [])))].sort((a, b) => a.localeCompare(b, "id"));
-  const programs = [...new Set(rows.flatMap((row) => row.education.flatMap(({ level, program }) =>
-    program && (!profile.level || level === profile.level) ? [program] : [])))].sort((a, b) => a.localeCompare(b, "id"));
+  const levels = [...new Set(qualifications.flatMap(({ level }) => level ?? []))].sort((a, b) => a.localeCompare(b, "id"));
+  const programs = [...new Set(qualifications.flatMap(({ level, program }) =>
+    program && (!profile.level || level === profile.level) ? [program] : []))].sort((a, b) => a.localeCompare(b, "id"));
   const agencies = [...new Map(rows.map(({ agency_id, agency }) => [agency_id, agency])).entries()].sort(byLabel);
   const matches = !configured ? [] : rows.flatMap((row) => {
     const result = assessProfile(row, profile);
@@ -59,7 +70,7 @@ function ProfileFields({ rows }: { rows: ProfileRow[] }) {
     <Panel title="Kriteria pribadi">
       <form className="grid gap-3 md:grid-cols-2" onSubmit={(event) => event.preventDefault()}>
         {profile.education && <div className="flex flex-wrap items-center gap-2 text-sm md:col-span-2">
-          <span>Pendidikan tersimpan: {education.get(profile.education) ?? profile.education}</span>
+          <span>Pendidikan tersimpan: {education?.raw ?? profile.education}</span>
           <button type="button" className={actionClass} onClick={() => updateProfile({ education: "" })}>Hapus pilihan lama</button>
         </div>}
         <label className="grid min-w-0 gap-1 text-sm">Jenjang pendidikan<select className={fieldClass} value={profile.level}

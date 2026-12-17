@@ -1,0 +1,12 @@
+{
+  "documents": 24,
+  "pages": 1741,
+  "issues": 5,
+  "positive_allocations": 28683,
+  "verified_quota": 142954,
+  "by_status": {
+    "verified": 14,
+    "needs_review": 5,
+    "unresolved": 5
+  }
+}

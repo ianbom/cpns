@@ -74,7 +74,7 @@ function RowDetails({ row }: { row: ListingPreview }) {
       </dl>
       {row.requirements_text && <p className="line-clamp-3 whitespace-pre-line text-muted-foreground">{row.requirements_text}</p>}
       <ul className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
-        {row.source_references.map((ref, i) => <li key={`${ref.document_id}-${ref.page_number}-${i}`}><Link className="text-primary underline underline-offset-2" prefetch={false} href={`/dokumen/${encodeURIComponent(ref.document_id)}?page=${ref.page_number}`}>{ref.file_name} · hal. {ref.page_number}</Link></li>)}
+        {row.source_references.map((ref, i) => <li key={`${ref.document_id}-${ref.page_number}-${i}`}>{ref.page_number === null ? <a className="text-primary underline" href={ref.url}>{ref.file_name}</a> : <Link className="text-primary underline underline-offset-2" prefetch={false} href={`/dokumen/${encodeURIComponent(ref.document_id)}?page=${ref.page_number}`}>{ref.file_name} · hal. {ref.page_number}</Link>}</li>)}
       </ul>
       <Button asChild size="sm" variant="outline"><Link prefetch={false} href={recordLink(row)}>Buka detail formasi</Link></Button>
     </div>
@@ -152,6 +152,7 @@ export function Results({ rows, view, group, sort, sortThen, onSort, onNotice, e
     { id: "registration", size: 130, cell: ({ row }) => registrationStates[registrationStatus(row.original, registrationDate(new Date(), row.original.timezone))] },
     { id: "source", size: 140, cell: ({ row }) => {
       const ref = row.original.source_references[0];
+      if (ref?.page_number === null) return <a className="text-primary underline" href={ref.url}>{ref.file_name}</a>;
       return ref ? <Link className="text-primary underline underline-offset-2" prefetch={false}
         href={`/dokumen/${encodeURIComponent(ref.document_id)}?page=${ref.page_number}`}>{ref.file_name} · {ref.page_number}</Link> : dash;
     } },

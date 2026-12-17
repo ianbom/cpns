@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { gunzipSync } from 'node:zlib';
 import { z } from 'zod';
 import { coverageSchema, dataSchemas, issueSchema, reconciliationSchema } from '../lib/data/schema';
 
@@ -33,7 +34,7 @@ function verifyRef(catalog: keyof typeof catalogs, id: string | null, source: st
 }
 const docs = new Map(catalogs.documents.map(document => [document.id, document]));
 for (const doc of catalogs.documents) {
-  verifyRef('agencies', doc.agency_id, doc.id);
+  if (doc.issuer) requireValue(doc.agency_id === 'bkn' && doc.official_quota === null, 'Penerbit surat salah');
   verifyRef('documents', doc.duplicate_of, doc.id);
   for (const id of doc.supersedes) verifyRef('documents', id, doc.id);
   if (doc.appendix_of) {
@@ -47,10 +48,14 @@ for (const doc of catalogs.documents) {
 for (const rows of Object.values(catalogs)) {
   for (const row of rows) {
     if ('document_id' in row && typeof row.document_id === 'string') verifyRef('documents', row.document_id, row.id);
-    if ('agency_id' in row && typeof row.agency_id === 'string') verifyRef('agencies', row.agency_id, row.id);
+    if ('agency_id' in row && typeof row.agency_id === 'string' && !(rows === catalogs.documents && 'issuer' in row)) verifyRef('agencies', row.agency_id, row.id);
     if (!('source_references' in row) || !Array.isArray(row.source_references)) continue;
     for (const ref of row.source_references) {
       const document = docs.get(ref.document_id);
+      if (ref.page_number == null) {
+        requireValue(ref.url === 'https://sscasn.bkn.go.id/daftar-formasi', 'Sumber SSCASN tidak sah');
+        continue;
+      }
       requireValue(document && ref.file_name === document.file_name && ref.page_number <= document.total_pages,
         row.id + ' memiliki halaman sumber tidak sah');
     }
@@ -105,7 +110,31 @@ for (const row of catalogs.listing) {
     queues.set(row.document_id, (queues.get(row.document_id) ?? 0) + row.quota);
   }
 }
-requireValue(stats.quota === quota && stats.allocations === leaves, 'Agregat kuota tidak cocok');
+const national = dataSchemas['search-index.json'].parse(JSON.parse(
+  gunzipSync(readFileSync(join(root, 'national.json.gz'))).toString('utf8')));
+const ids = new Set<string>();
+const sources = new Set<string>();
+for (const row of national) {
+  requireValue(row.sscasn_id && !sources.has(row.sscasn_id) && !ids.has(row.id), 'ID SSCASN ganda atau kosong');
+  ids.add(row.id);
+  sources.add(row.sscasn_id);
+  verifyRef('agencies', row.agency_id, row.id);
+  requireValue(row.verification_status === 'verified' && row.quota > 0 && row.recruitment_year === 2026 &&
+    row.source_references.some(ref => ref.section === row.sscasn_id && ref.url === stats.source_url),
+    'Alokasi nasional tidak sah ' + row.id);
+  for (const ref of row.source_references) {
+    const doc = docs.get(ref.document_id);
+    if (ref.page_number != null) requireValue(doc?.active && doc.agency_id === row.agency_id &&
+      doc.file_name === ref.file_name && ref.page_number <= doc.total_pages, 'Halaman tidak sah ' + row.id);
+  }
+}
+for (const agency of catalogs.agencies) {
+  const group = national.filter(row => row.agency_id === agency.id);
+  requireValue(group.reduce((n, row) => n + row.quota, 0) === agency.sscasn_quota &&
+    group.filter(row => !row.education.length).length === agency.missing_education, 'Selisih ' + agency.id);
+}
+requireValue(stats.quota === national.reduce((n, row) => n + row.quota, 0) &&
+  stats.allocations === national.length && stats.agencies === catalogs.agencies.length, 'Agregat nasional tidak cocok');
 for (const row of reconciliation) {
   requireValue((queues.get(row.document_id) ?? 0) === row.extracted_quota, 'Rekonsiliasi leaf tidak cocok');
   requireValue(row.official_quota === null || row.official_quota - row.extracted_quota === row.difference, 'Selisih salah');
@@ -115,4 +144,4 @@ if (!existsSync(schemaDir)) mkdirSync(schemaDir, {recursive:true});
 for (const [name, schema] of Object.entries(dataSchemas)) {
   writeFileSync(join(schemaDir, name.replace('.json', '.schema.json')), JSON.stringify(z.toJSONSchema(schema), null, 2) + '\n');
 }
-console.log('Validasi lulus', {documents: docs.size, coverage: coverage.length, leaves, quota, issues: issues.length});
+console.log('Validasi lulus', {documents: docs.size, coverage: coverage.length, pdfLeaves: leaves, pdfQuota: quota, national: national.length, quota: stats.quota, issues: issues.length});

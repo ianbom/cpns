@@ -10,7 +10,7 @@ import { toggleBookmark, toggleCompare, useLocal } from "@/lib/local/store";
 import type { ListingRow } from "@/lib/data/schema";
 import type { searchPublic } from "@/lib/search/server";
 import { downloadListings } from "@/lib/search/export";
-import { facetKeys, facets, groups, numericFilters, numericKeys, parseSearch, registrationStates, searchParams, sorts, textFilters, textKeys, type Facet, type Sort } from "@/lib/search/state";
+import { facetKeys, facets, groups, numericFilters, numericKeys, parseSearch, pdfArchive, registrationStates, searchParams, sorts, textFilters, textKeys, type Facet, type Sort } from "@/lib/search/state";
 import type { PrivateFilters, WorkerRequest } from "@/lib/search/worker";
 import { FilterPanel, FilterSheet, facetValue } from "./filters";
 import { Results, type View } from "./results";
@@ -190,6 +190,13 @@ export function Explorer({ initial, initialQuery }: { initial: Result; initialQu
     setExportBusy(true);
     setNotice("");
     try {
+      if (format === "json" && scope === "all") {
+        const link = document.createElement("a");
+        link.href = pdfArchive(new URLSearchParams(serialized)) ? "/api/formasi?all=1&archive=1" : "/api/formasi?all=1";
+        link.download = "formasi-cpns.json";
+        link.click();
+        return;
+      }
       const resultRows = await worker({ kind: "export", query: serialized, privateFilters, all: scope === "all",
         selection: scope === "selected" ? Array.from(selection) : undefined }) as ListingRow[];
       if (resultRows.length) {

@@ -1,6 +1,6 @@
 # CPNS Formasi Explorer
 
-Cari, saring, bandingkan, dan simpan formasi CPNS dari delapan PDF dalam `Formasi/`. Setiap alokasi dapat ditelusuri ke halaman sumber. Aplikasi memakai Next.js App Router, JSON lokal, dan penyimpanan browser untuk preferensi pribadi.
+Cari, saring, bandingkan, dan simpan formasi CPNS nasional 2026 dari SSCASN dan 24 PDF di `Formasi/`. Setiap formasi dapat ditelusuri ke ID SSCASN atau halaman sumber. Aplikasi memakai Next.js App Router, JSON lokal, dan penyimpanan browser untuk preferensi pribadi.
 
 ## Menjalankan aplikasi
 
@@ -43,7 +43,7 @@ npm run build
 
 ## Sumber dan batas data
 
-Pembaruan 1 Desember 2026 mencakup Kemenhut, Kementan, Kemlu, Kemenkes, serta pengumuman web Kemenag dan Polri. Formasi Kementan bersumber dari tabel web yang dirujuk PDF resminya. [Laporan kualitas data](docs/data-quality-report.md)
+Snapshot 17 Desember 2026 mencakup 23 instansi, 28.683 formasi dan 142.954 kuota CPNS terverifikasi. Selisih 11.098 dari pengumuman nasional masih perlu ditelusuri. [Laporan kualitas data](docs/data-quality-report.md)
 CPNS Formasi Explorer adalah alat bantu independen. Pendaftaran resmi dan keputusan administrasi mengikuti SSCASN dan pengumuman instansi. Kecocokan profil membantu membaca persyaratan dan tidak menjamin kelayakan atau kelulusan. [SSCASN](https://sscasn.bkn.go.id/)
 
 ## Dokumentasi

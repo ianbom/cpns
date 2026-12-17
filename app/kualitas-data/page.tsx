@@ -6,7 +6,7 @@ import { documentHref, Sources, statusLabel } from "@/components/support/sources
 type Query = { dokumen?: string; status?: string; halaman?: string };
 
 export default async function Page({ searchParams }: { searchParams: Promise<Query> }) {
-  const { documents, reports, manifest, listing } = getData();
+  const { documents, reports, manifest, listing, statistics, agencies, pdfListing } = getData();
   const query = await searchParams;
   const document = documents.find((item) => item.id === query.dokumen);
   const documentId = document?.id ?? "";
@@ -16,7 +16,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Que
   const issues = reports.issues.filter((item) => matches(item) && (!state || item.verification_status === state));
   const pages = reports.coverage.filter((item) => matches(item) && (!state || item.verification_status === state));
   const tallies = reports.reconciliation.filter(matches);
-  const allocations = [...new Map(listing.filter(matches).map((row) => [row.id, row])).values()];
+  const allocations = documentId ? pdfListing.filter(matches) : listing;
   const availability = (count: number) => `${number(count)} / ${number(allocations.length)} formasi`;
   const size = 30;
   const total = Math.max(1, Math.ceil(pages.length / size));
@@ -25,7 +25,22 @@ export default async function Page({ searchParams }: { searchParams: Promise<Que
 
   return <div className="page-content">
     <Heading title="Kualitas data" description="Periksa rekonsiliasi kuota, cakupan halaman, dan temuan yang masih memerlukan peninjauan." />
-    <Panel title="Ringkasan pemeriksaan">
+    <Panel title="Seleksi CASN Nasional 2026 · CPNS">
+      <Facts rows={[
+        ["Tanggal pengambilan", date(statistics.retrieved)],
+        ["Instansi dalam surat BKN", number(24)], ["Instansi di SSCASN", number(agencies.length)], ["Formasi unik", number(listing.length)],
+        ["Kuota diumumkan BKN", number(statistics.official_quota)], ["Kuota terverifikasi SSCASN", number(statistics.quota)],
+        ["Selisih belum terjelaskan", number(statistics.official_quota - statistics.quota)],
+        ["Tanpa rincian pendidikan di SSCASN", number(statistics.missing_education)],
+      ]} />
+      <p className="text-sm">Selisih antara <a className={linkClass} href="https://www.bkn.go.id/dimulai-27-november-bkn-siapkan-proses-pendaftaran-casn-2026-2027-yang-lebih-sederhana-mudah-dan-transparan/">pengumuman BKN</a> dan <a className={linkClass} href={statistics.source_url}>daftar SSCASN</a> belum dapat dikaitkan dengan instansi tertentu. Rincian PDF diperiksa terpisah agar kuota tidak dihitung dua kali.</p>
+      <details><summary className="cursor-pointer text-sm">Rincian per instansi</summary>
+        <ul>{agencies.map(a => <li key={a.id} className="flex justify-between gap-3 border-b py-2 text-sm">
+          <Link className={linkClass} href={`/instansi/${a.id}`}>{a.name}</Link><span>{number(a.sscasn_quota)}</span>
+        </li>)}</ul>
+      </details>
+    </Panel>
+    <Panel title="Ringkasan pemeriksaan PDF">
       <Facts rows={[
         ["Dokumen", number(documents.length)], ["Halaman tercatat", number(reports.coverage.length)],
         ["Halaman terverifikasi", number(reports.coverage.filter((item) => item.verification_status === "verified").length)],
@@ -53,7 +68,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Que
         ["Periode pendaftaran tercatat lengkap", availability(allocations.filter((row) => row.registration_start && row.registration_end).length)],
       ]} />
     </Panel>
-    <Panel title="Rekonsiliasi kuota">
+    <Panel title="Rekonsiliasi ekstraksi PDF saja">
       {!tallies.length ? <Empty>Belum ada hasil rekonsiliasi.</Empty> : <div className="overflow-x-auto" role="region" aria-label="Tabel rekonsiliasi kuota" tabIndex={0}>
         <table className="w-full border-collapse text-left text-sm">
           <thead className="bg-muted"><tr>{["Dokumen", "Kuota resmi", "Kuota terurai", "Selisih", "Status"].map((label) => <th className="p-2" key={label} scope="col">{label}</th>)}</tr></thead>

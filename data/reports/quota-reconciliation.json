@@ -390,6 +390,30 @@
     ]
   },
   {
+    "document_id": "doc-9d2e5fd9a84e1d2265",
+    "agency_id": "bps",
+    "official_quota": null,
+    "extracted_quota": 0,
+    "difference": null,
+    "status": "unresolved",
+    "official_by_need": {},
+    "by_position": [],
+    "by_region": [],
+    "by_need": []
+  },
+  {
+    "document_id": "doc-791ffee9227fb01703",
+    "agency_id": "bps",
+    "official_quota": 7285,
+    "extracted_quota": 0,
+    "difference": 7285,
+    "status": "unresolved",
+    "official_by_need": {},
+    "by_position": [],
+    "by_region": [],
+    "by_need": []
+  },
+  {
     "document_id": "doc-8d877319d74d7dcfac",
     "agency_id": "bssn",
     "official_quota": 200,
@@ -458,6 +482,42 @@
         "allocations": 3
       }
     ]
+  },
+  {
+    "document_id": "doc-d7c01edb3c6c3c6a83",
+    "agency_id": "kemdiktisaintek",
+    "official_quota": null,
+    "extracted_quota": 0,
+    "difference": null,
+    "status": "unresolved",
+    "official_by_need": {},
+    "by_position": [],
+    "by_region": [],
+    "by_need": []
+  },
+  {
+    "document_id": "doc-ff89e14cfe6ab57a16",
+    "agency_id": "kemdiktisaintek",
+    "official_quota": 10456,
+    "extracted_quota": 0,
+    "difference": 10456,
+    "status": "unresolved",
+    "official_by_need": {},
+    "by_position": [],
+    "by_region": [],
+    "by_need": []
+  },
+  {
+    "document_id": "doc-b6e620eecae3ad6939",
+    "agency_id": "kemendikdasmen",
+    "official_quota": 3187,
+    "extracted_quota": 0,
+    "difference": 3187,
+    "status": "unresolved",
+    "official_by_need": {},
+    "by_position": [],
+    "by_region": [],
+    "by_need": []
   },
   {
     "document_id": "doc-ef40b6a9734876ca9a",

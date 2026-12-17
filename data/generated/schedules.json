@@ -1092,6 +1092,29 @@
     ]
   },
   {
+    "id": "schedule-54fec84255d2c6f8c7",
+    "agency_id": "bps",
+    "document_id": "doc-791ffee9227fb01703",
+    "stage": "Pendaftaran seleksi",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "2026-11-27 s.d. 2026-12-21",
+    "source_references": [
+      {
+        "document_id": "doc-791ffee9227fb01703",
+        "file_name": "BPS.pdf",
+        "page_number": 7,
+        "section": null,
+        "table_title": "Jadwal pendaftaran",
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
     "id": "schedule-5b3e15de0569ce2816",
     "agency_id": "bssn",
     "document_id": "doc-8d877319d74d7dcfac",
@@ -2600,6 +2623,52 @@
           555.0300140380859,
           247.032470703125
         ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-1c86db95574eb575f0",
+    "agency_id": "kemdiktisaintek",
+    "document_id": "doc-ff89e14cfe6ab57a16",
+    "stage": "Pendaftaran seleksi",
+    "stage_key": "registration",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "2026-12-05 s.d. 2026-12-21",
+    "source_references": [
+      {
+        "document_id": "doc-ff89e14cfe6ab57a16",
+        "file_name": "Kemdiktisaintek.pdf",
+        "page_number": 16,
+        "section": null,
+        "table_title": "Jadwal pendaftaran",
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "schedule-0d9b52d0ccafc0db04",
+    "agency_id": "kemendikdasmen",
+    "document_id": "doc-b6e620eecae3ad6939",
+    "stage": "Pendaftaran seleksi",
+    "stage_key": "registration",
+    "start_date": "2026-11-30",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "2026-11-30 s.d. 2026-12-21",
+    "source_references": [
+      {
+        "document_id": "doc-b6e620eecae3ad6939",
+        "file_name": "Kemendikdasmen.pdf",
+        "page_number": 9,
+        "section": null,
+        "table_title": "Jadwal pendaftaran",
+        "raw_text": null,
+        "bbox": null
       }
     ]
   },
@@ -6511,6 +6580,182 @@
           526.5771397181919,
           392.2200012207031
         ]
+      }
+    ]
+  },
+  {
+    "id": "schedule-b4fd3aee0ce1298572",
+    "agency_id": "bgn",
+    "document_id": "doc-02921b58a45c9480ef",
+    "stage": "Pendaftaran sesuai jadwal nasional",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran Seleksi",
+        "table_title": null,
+        "raw_text": null
+      }
+    ]
+  },
+  {
+    "id": "schedule-8c5648c41afc96b32d",
+    "agency_id": "bin",
+    "document_id": "doc-02921b58a45c9480ef",
+    "stage": "Pendaftaran sesuai jadwal nasional",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran Seleksi",
+        "table_title": null,
+        "raw_text": null
+      }
+    ]
+  },
+  {
+    "id": "schedule-0a2e1cd84132ea671d",
+    "agency_id": "kemenag",
+    "document_id": "doc-02921b58a45c9480ef",
+    "stage": "Pendaftaran sesuai jadwal nasional",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran Seleksi",
+        "table_title": null,
+        "raw_text": null
+      }
+    ]
+  },
+  {
+    "id": "schedule-628b1333154bf855a0",
+    "agency_id": "kemenimipas",
+    "document_id": "doc-02921b58a45c9480ef",
+    "stage": "Pendaftaran sesuai jadwal nasional",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran Seleksi",
+        "table_title": null,
+        "raw_text": null
+      }
+    ]
+  },
+  {
+    "id": "schedule-2cacc469df197b3e79",
+    "agency_id": "kkp",
+    "document_id": "doc-02921b58a45c9480ef",
+    "stage": "Pendaftaran sesuai jadwal nasional",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran Seleksi",
+        "table_title": null,
+        "raw_text": null
+      }
+    ]
+  },
+  {
+    "id": "schedule-c4c8e675d863e05775",
+    "agency_id": "bkkbn",
+    "document_id": "doc-02921b58a45c9480ef",
+    "stage": "Pendaftaran sesuai jadwal nasional",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran Seleksi",
+        "table_title": null,
+        "raw_text": null
+      }
+    ]
+  },
+  {
+    "id": "schedule-5225ca469243a0a160",
+    "agency_id": "kemenkeu",
+    "document_id": "doc-02921b58a45c9480ef",
+    "stage": "Pendaftaran sesuai jadwal nasional",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran Seleksi",
+        "table_title": null,
+        "raw_text": null
+      }
+    ]
+  },
+  {
+    "id": "schedule-1c37d04fe19eb48635",
+    "agency_id": "polri",
+    "document_id": "doc-02921b58a45c9480ef",
+    "stage": "Pendaftaran sesuai jadwal nasional",
+    "stage_key": "registration",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-21",
+    "timezone": null,
+    "tentative": true,
+    "raw_text": "27 November s.d. 21 Desember 2026",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 3,
+        "section": "Pendaftaran Seleksi",
+        "table_title": null,
+        "raw_text": null
       }
     ]
   }

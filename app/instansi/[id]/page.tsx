@@ -25,6 +25,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
     </Heading>
     <div className="grid gap-4 lg:grid-cols-2">
       <Panel title="Pengadaan">
+        {["bpk","bpkp"].includes(id) && <Link className={linkClass} href={`/formasi?document=${id === "bpk" ? "BPK.pdf" : "BPKP-1.pdf"}`}>Rincian penempatan dari PDF</Link>}
         <Facts rows={[
           ["Kuota resmi", number(agency.official_quota)], ["Kuota terurai", number(rows.reduce((sum, row) => sum + row.quota, 0))],
           ["Formasi terurai", number(rows.length)], ["Tanggal pengumuman", [...new Set(documents.filter(item =>

@@ -13,7 +13,7 @@ export default function Page() {
       {documents.map((document) => <li key={document.id} className="flex flex-wrap items-center justify-between gap-3 p-4">
         <div className="min-w-0 space-y-1">
           <Link href={documentHref(document.id)} className={linkClass}>{document.title}</Link>
-          <p className="text-sm text-muted-foreground">{[names.get(document.agency_id), document.number, document.announcement_date && date(document.announcement_date)].filter(Boolean).join(" · ")}</p>
+          <p className="text-sm text-muted-foreground">{[document.issuer ?? names.get(document.agency_id), document.number, document.announcement_date && date(document.announcement_date)].filter(Boolean).join(" · ")}</p>
           <p className="text-sm">{document.file_name} · {number(document.total_pages)} halaman · {statusLabel[document.verification_status]}
             {document.appendix_of && <> · <Link className={linkClass} href={documentHref(document.appendix_of)}>Pengumuman induk</Link></>}
           </p>

@@ -27,6 +27,8 @@ except ImportError:
 from pdf import digest, encode, extract, now, read_json, write_json
 
 def atomic_write(path, data):
+    if path.is_file() and path.read_bytes() == data:
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=path.parent, prefix=".tmp-", delete=False) as stream:
         tmp = Path(stream.name)
@@ -40,7 +42,7 @@ def atomic_write(path, data):
 
 def config():
     mapping = DATA / "mappings" / "documents.json"
-    return read_json(mapping)
+    return read_json(mapping) | read_json(mapping.with_name("nasional.json"))
 
 def source_paths():
     root = ROOT / "Formasi"
@@ -48,10 +50,23 @@ def source_paths():
                   key=lambda p: (p.relative_to(root).as_posix().casefold(), p.relative_to(root).as_posix()))
 
 def extractor_version():
-    return digest((Path(__file__).with_name("pdf.py")).read_bytes() + (DATA / "mappings" / "documents.json").read_bytes())
+    # Pertahankan hash cache lama pada checkout LF dan CRLF.
+    parser = Path(__file__).with_name("pdf.py").read_text(encoding="utf8").replace("\n", "\r\n")
+    mapping = (DATA / "mappings" / "documents.json").read_text(encoding="utf8")
+    return digest((parser + mapping).encode())
 
 def raw_path(checksum):
     return DATA / "raw" / f"{checksum}.json"
+
+def announcement(path):
+    with fitz.open(path) as doc:
+        pages = []
+        for page in doc:
+            text = page.get_text()
+            pages.append({"number": page.number+1, "text": text, "text_method": "text" if text.strip() else "no_text",
+                          "tables": [], "images": page.get_images(), "links": [], "sections": [],
+                          "visual_transcriptions": [], "footnotes": []})
+        return {"pages": pages, "extracted_at": now()}
 
 def inventory(extract_new=False):
     mappings = config()
@@ -67,17 +82,17 @@ def inventory(extract_new=False):
             checksum = digest(path.read_bytes())
             family = configs.get(checksum)
             cache = raw_path(checksum)
-            compressed = mappings.get(family, {}).get("compact_raw", False)
+            mapping = mappings.get(family, {})
+            compressed = mapping.get("compact_raw") or mapping.get("national")
             if compressed:
                 cache = cache.with_suffix(".json.gz")
             raw = (json.loads(gzip.decompress(cache.read_bytes())) if compressed else read_json(cache)) if cache.exists() else None
-            version = extractor_version()
+            version = "announcement-v1" if mapping.get("national") else extractor_version()
             if not raw or raw.get("extractor_version") != version:
                 if not extract_new:
                     raise ValueError("Cache belum tersedia atau versi berubah. Jalankan data:extract.")
                 old_time = raw["extracted_at"] if raw else None
-                mapping = mappings.get(family, {})
-                raw = extract(path, checksum, mapping.get("adapter", family), mapping.get("visual", {}))
+                raw = announcement(path) if mapping.get("national") else extract(path, checksum, mapping.get("adapter", family), mapping.get("visual", {}))
                 raw["extracted_at"] = old_time or raw["extracted_at"]
                 raw["extractor_version"] = version
                 atomic_write(cache, gzip.compress(encode(raw),mtime=0) if compressed else encode(raw))
@@ -104,7 +119,9 @@ def sync(extract_new=True):
     sources = inventory(extract_new=extract_new)
     datasets, reports = build(sources, config())
     meta_files = sorted([*datasets, "manifest.json"])
-    content = digest(encode([datasets, reports]))[:24]
+    national = datasets.pop("national.json.gz")
+    payload = gzip.compress(json.dumps(national, ensure_ascii=False, separators=(",",":")).encode(), compresslevel=3, mtime=0)
+    content = digest(encode([datasets, reports, digest(payload)]))[:24]
     target = GENERATED / "snapshots" / content
     previous_manifest = read_json(GENERATED / "manifest.json") if (GENERATED / "manifest.json").exists() else {}
     manifest = {"schema_version": 1, "snapshot": content, "files": meta_files,
@@ -118,6 +135,7 @@ def sync(extract_new=True):
         for name, values in reports.items():
             write_json(stage / "reports" / name, values)
         write_json(stage / "manifest.json", manifest)
+        (stage / "national.json.gz").write_bytes(payload)
         validator(stage)
         target.parent.mkdir(parents=True, exist_ok=True)
         if not target.exists():
@@ -126,11 +144,12 @@ def sync(extract_new=True):
             path = ROOT / "public" / "documents" / f"{source['checksum']}.pdf"
             if not path.exists() or digest(path.read_bytes()) != source["checksum"]:
                 atomic_write(path, source["path"].read_bytes())
+        atomic_write(GENERATED / "national.json.gz", payload)
         for name in datasets:
             atomic_write(GENERATED / name, (target / name).read_bytes())
         for name in reports:
             atomic_write(REPORTS / name, (target / "reports" / name).read_bytes())
-        atomic_write(GENERATED / "manifest.json", encode(manifest))
+        atomic_write(GENERATED / "manifest.json", (target / "manifest.json").read_bytes())
     print(f"Snapshot {content} · {len(datasets)} dataset · {len(reports['page-coverage.json'])} halaman")
 
 def main():

@@ -1,8 +1,33 @@
+import { readFileSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
 import { getData } from '../../lib/data/server';
 import { documentSchema, vacancySchema } from '../../lib/data/schema';
 
-const data = getData();
+const national = getData();
+const data = { ...national, listing: national.pdfListing };
+
+it('mencakup setiap ID CPNS nasional sekali dan memisahkan rincian PDF', () => {
+  const { listing, agencies, statistics } = national;
+  expect(statistics).toMatchObject({ agencies: 23, allocations: 28683, quota: 142954, official_quota: 154052 });
+  const raw = JSON.parse(gunzipSync(readFileSync('data/sources/sscasn-2026.json.gz')).toString('utf8'));
+  const quotas = new Map<string, number>(raw.rows.map((r: { id: string; jumlah: number }) => [r.id, r.jumlah]));
+  expect(quotas.size).toBe(28683);
+  expect(listing.every(row => row.sscasn_id && quotas.get(row.sscasn_id) === row.quota && quotas.delete(row.sscasn_id))).toBe(true);
+  expect(quotas.size).toBe(0);
+  expect(new Set(listing.map(row => row.id)).size).toBe(listing.length);
+  expect(listing.filter(row => !row.education.length)).toHaveLength(263);
+  expect(listing.every(row => row.source_references.some(ref => ref.url === statistics.source_url && ref.section === row.sscasn_id))).toBe(true);
+  for (const agency of agencies) {
+    const rows = listing.filter(row => row.agency_id === agency.id);
+    expect(rows.reduce((sum, row) => sum + row.quota, 0)).toBe(agency.sscasn_quota);
+  }
+  expect(listing.filter(row => row.agency_id === 'bpkp')).toHaveLength(27);
+  expect(listing.filter(row => row.agency_id === 'kemenkum' && row.position === 'PENGADMINISTRASI PERKANTORAN')
+    .every(row => row.minimum_gpa === null)).toBe(true);
+  expect(national.reports.issues.find(i => i.code === 'missing_sscasn_agency')?.agency_id).toBe('kemenpora');
+  expect(agencies.find(a => a.id === 'kemenkes')?.sscasn_quota).toBe(12612);
+});
 
 describe('snapshot sumber CPNS', () => {
   it('covers every page and retains source-backed active leaves', () => {
@@ -21,9 +46,8 @@ describe('snapshot sumber CPNS', () => {
   });
 
   it('keeps reported and extracted quotas separate', () => {
-    expect(data.statistics.official_quota).toBe(data.documents.filter(doc => doc.active)
-      .reduce((n, doc) => n + (doc.official_quota ?? 0), 0));
-    expect(data.statistics.quota).toBe(data.listing.filter(row => row.verification_status === 'verified')
+    expect(national.statistics.official_quota - national.statistics.quota).toBe(11098);
+    expect(national.statistics.quota).toBe(national.listing.filter(row => row.verification_status === 'verified')
       .reduce((n, row) => n + row.quota, 0));
     expect(data.reports.reconciliation.find(row => row.agency_id === 'bpkp')).toMatchObject({
       official_quota: 2_007, extracted_quota: 2_007, difference: 0,

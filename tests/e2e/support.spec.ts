@@ -63,17 +63,24 @@ test("keeps the profile page and its public index within deployment limits", asy
   const page = await request.get("/profil");
   expect(page.ok()).toBe(true);
   expect((await page.body()).byteLength).toBeLessThan(200_000);
-  const response = await request.get("/api/profil");
-  expect(response.ok()).toBe(true);
-  expect((await response.body()).byteLength).toBeLessThan(4_500_000);
-  const { qualifications, rows } = await response.json();
-  expect(qualifications.length).toBeGreaterThan(0);
-  expect(rows.length).toBeGreaterThan(0);
-  expect(rows.every(({ education }: { education: number }) => Array.isArray(qualifications[education]))).toBe(true);
+  let url = "/api/profil";
+  const ids = new Set<string>();
+  while (url) {
+    const response = await request.get(url);
+    expect(response.ok()).toBe(true);
+    expect((await response.body()).byteLength).toBeLessThan(4_500_000);
+    const { qualifications, rows, next } = await response.json();
+    expect(rows.length).toBeGreaterThan(0);
+    expect(rows.every(({ education }: { education: number }) => Array.isArray(qualifications[education]))).toBe(true);
+    for (const row of rows) ids.add(row.id);
+    url = next;
+  }
+  expect(ids.size).toBe(28683);
+  expect((await request.get("/api/profil?offset=-1")).status()).toBe(400);
 });
 
 test("opens the referenced PDF page with a direct PDF fallback", async ({ page, request }) => {
-  await page.goto("/formasi");
+  await page.goto("/formasi?agency=BPK");
   await page.locator('main a[href^="/formasi/"]').first().click();
   await expect(page).toHaveURL(/\/formasi\/[^/?]+$/);
   const reference = page.locator('main a[href^="/dokumen/"][href*="?page="]').first();

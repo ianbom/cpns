@@ -31,7 +31,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
       <PdfViewer key={`${id}:${query.page ?? ""}`} url={document.pdf_url} total={document.total_pages} initialPage={Number.isSafeInteger(page) ? page : 1} />
     </Panel>
     <Panel title="Informasi dokumen"><Facts rows={[
-      ["Instansi", agency && <Link className={linkClass} href={`/instansi/${agency.id}`}>{agency.name}</Link>],
+      ["Instansi", document.issuer ?? (agency && <Link className={linkClass} href={`/instansi/${agency.id}`}>{agency.name}</Link>)],
       ["Nomor pengumuman", document.number], ["Tanggal pengumuman", date(document.announcement_date)],
       ["Penandatangan", document.signatory], ["Tahun pengadaan", document.recruitment_year],
       ["Jumlah halaman", number(document.total_pages)], ["Tanggal revisi", date(document.revision_date)],

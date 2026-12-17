@@ -1,5 +1,42 @@
 [
   {
+    "id": "doc-02921b58a45c9480ef",
+    "agency_id": "bkn",
+    "file_name": "BKN-Jadwal.pdf",
+    "relative_path": "Formasi/BKN-Jadwal.pdf",
+    "title": "Jadwal seleksi dan daftar instansi CPNS nasional 2026",
+    "number": "7758/B-KS.04.01/SD/K/2026",
+    "announcement_date": "2026-11-24",
+    "recruitment_year": 2026,
+    "total_pages": 3,
+    "checksum": "b909822f63b1cfe42a45928b326811d6775b5ec5d5e30ee08925afac4f415d1c",
+    "pdf_url": "/documents/b909822f63b1cfe42a45928b326811d6775b5ec5d5e30ee08925afac4f415d1c.pdf",
+    "extracted_at": "2026-12-17T15:43:45Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "verified",
+    "signatory": null,
+    "official_quota": null,
+    "extracted_quota": 0,
+    "source_url": "https://casn.bps.go.id/assets/docs/2026/S-Instansi-Jadwal-Seleksi-CPNS-Tahun-2026.pdf",
+    "source_links": [],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "issuer": "Badan Kepegawaian Negara"
+  },
+  {
     "id": "doc-55ce1a4ef625bda8ac",
     "agency_id": "bpk",
     "file_name": "BPK.pdf",
@@ -277,6 +314,200 @@
     ]
   },
   {
+    "id": "doc-9d2e5fd9a84e1d2265",
+    "agency_id": "bps",
+    "file_name": "BPS-adendum.pdf",
+    "relative_path": "Formasi/BPS-adendum.pdf",
+    "title": "Kualifikasi pendidikan BPS",
+    "number": "B-5/02000/KP.100/2026",
+    "announcement_date": "2026-12-12",
+    "recruitment_year": 2026,
+    "total_pages": 2,
+    "checksum": "2705579ac3a8ac9c71394780db9c7922430171df1261a18d84a84018eed127bb",
+    "pdf_url": "/documents/2705579ac3a8ac9c71394780db9c7922430171df1261a18d84a84018eed127bb.pdf",
+    "extracted_at": "2026-12-17T15:30:44Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "unresolved",
+    "signatory": null,
+    "official_quota": null,
+    "extracted_quota": 0,
+    "source_url": "https://casn.bps.go.id/assets/docs/2026/20261212-3bd343bdc202c8e181ee7603.pdf",
+    "source_links": [
+      {
+        "page_number": 1,
+        "url": "https://s.bps.go.id/kepdirjendikti2025tentangprodi"
+      },
+      {
+        "page_number": 2,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 2,
+        "url": "https://s.bps.go.id/kepdirjendikvok2022tentangprodi"
+      },
+      {
+        "page_number": 2,
+        "url": "https://casn.bps.go.id"
+      }
+    ],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-9d2e5fd9a84e1d2265",
+        "file_name": "BPS-adendum.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-ef59a27c1cf3448b3a",
+    "agency_id": "bps",
+    "file_name": "BPS-lampiran.pdf",
+    "relative_path": "Formasi/BPS-lampiran.pdf",
+    "title": "Rincian alokasi BPS",
+    "number": "B-2/02000/KP.100/2026",
+    "announcement_date": "2026-11-29",
+    "recruitment_year": 2026,
+    "total_pages": 184,
+    "checksum": "ec892931416e2f83e20ee9e3ed71c23d018f69bf1f1fce305e9b391453ebd5ac",
+    "pdf_url": "/documents/ec892931416e2f83e20ee9e3ed71c23d018f69bf1f1fce305e9b391453ebd5ac.pdf",
+    "extracted_at": "2026-12-17T15:30:45Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "verified",
+    "signatory": null,
+    "official_quota": null,
+    "extracted_quota": 0,
+    "source_url": "https://casn.bps.go.id/assets/docs/2026/20261212-fffaa9b9840f60fecdbf3bff.pdf",
+    "source_links": [],
+    "appendix_of": "doc-791ffee9227fb01703",
+    "source_references": [
+      {
+        "document_id": "doc-ef59a27c1cf3448b3a",
+        "file_name": "BPS-lampiran.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-791ffee9227fb01703",
+    "agency_id": "bps",
+    "file_name": "BPS.pdf",
+    "relative_path": "Formasi/BPS.pdf",
+    "title": "Pengadaan CPNS 2026 · BPS",
+    "number": "B-2/02000/KP.100/2026",
+    "announcement_date": "2026-11-29",
+    "recruitment_year": 2026,
+    "total_pages": 9,
+    "checksum": "8c4b6fdac8f9e99954d4ef3d5380c1b7214f82d422fab1321c6a7e0ea06a2f3d",
+    "pdf_url": "/documents/8c4b6fdac8f9e99954d4ef3d5380c1b7214f82d422fab1321c6a7e0ea06a2f3d.pdf",
+    "extracted_at": "2026-12-17T15:30:45Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "unresolved",
+    "signatory": null,
+    "official_quota": 7285,
+    "extracted_quota": 0,
+    "source_url": "https://casn.bps.go.id/assets/docs/2026/20261212-92825029fa2ca9b6a9b1cd3a.pdf",
+    "source_links": [
+      {
+        "page_number": 2,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 3,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 3,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 4,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 4,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 5,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 5,
+        "url": "http://s.bps.go.id/disabilitasbps2026"
+      },
+      {
+        "page_number": 5,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 6,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 6,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 6,
+        "url": "https://casn.bps.go.id/"
+      },
+      {
+        "page_number": 7,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 8,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 8,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 8,
+        "url": "https://casn.bps.go.id"
+      },
+      {
+        "page_number": 9,
+        "url": "http://www.bps.go.id"
+      },
+      {
+        "page_number": 9,
+        "url": "https://casn.bps.go.id"
+      }
+    ],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-791ffee9227fb01703",
+        "file_name": "BPS.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
     "id": "doc-8d877319d74d7dcfac",
     "agency_id": "bssn",
     "file_name": "BSSN.pdf",
@@ -516,6 +747,188 @@
         "file_name": "Kejaksaan.pdf",
         "page_number": 3,
         "section": "Matriks formasi · Deskripsi jabatan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-d7c01edb3c6c3c6a83",
+    "agency_id": "kemdiktisaintek",
+    "file_name": "Kemdiktisaintek-adendum.pdf",
+    "relative_path": "Formasi/Kemdiktisaintek-adendum.pdf",
+    "title": "Perubahan persyaratan dan alokasi Kemdiktisaintek",
+    "number": "4498/DST/A3/KP.01.00/2026",
+    "announcement_date": null,
+    "recruitment_year": null,
+    "total_pages": 5,
+    "checksum": "baec998f3141c87b7ddab41cee968ef43bab13064624d6a20dc6452787f28db6",
+    "pdf_url": "/documents/baec998f3141c87b7ddab41cee968ef43bab13064624d6a20dc6452787f28db6.pdf",
+    "extracted_at": "2026-12-17T15:30:53Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "unresolved",
+    "signatory": null,
+    "official_quota": null,
+    "extracted_quota": 0,
+    "source_url": "https://kemdiktisaintek.go.id/api/file/humas-production/announcements/2026/12/files/b1558543-69aa-4695-ad25-aee19bcd6b97/pengumuman_sekolah_garuda.pdf",
+    "source_links": [],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-d7c01edb3c6c3c6a83",
+        "file_name": "Kemdiktisaintek-adendum.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-ff89e14cfe6ab57a16",
+    "agency_id": "kemdiktisaintek",
+    "file_name": "Kemdiktisaintek.pdf",
+    "relative_path": "Formasi/Kemdiktisaintek.pdf",
+    "title": "Pengadaan CPNS 2026 · Kemdiktisaintek",
+    "number": "4471/DST/A3/KP.01.00/2026",
+    "announcement_date": "2026-12-03",
+    "recruitment_year": 2026,
+    "total_pages": 429,
+    "checksum": "dd4cc02948191b59b2294c469bbbf1c5108f33f9c565611106b5dcc365eaa524",
+    "pdf_url": "/documents/dd4cc02948191b59b2294c469bbbf1c5108f33f9c565611106b5dcc365eaa524.pdf",
+    "extracted_at": "2026-12-17T15:30:55Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "unresolved",
+    "signatory": null,
+    "official_quota": 10456,
+    "extracted_quota": 0,
+    "source_url": "https://kemdiktisaintek.go.id/api/file/humas-production/announcements/2026/12/files/e1aeb55e-6948-4392-81cc-ebc0f3723cba/PENGUMUMAN_SELEKSI_PENERIMAAN_CPNS_KEMDIKTISAINTEK_TA_2026.pdf",
+    "source_links": [
+      {
+        "page_number": 1,
+        "url": "https://osdm.kemdiktisaintek.go.id/pengadaan"
+      },
+      {
+        "page_number": 16,
+        "url": "https://osdm.kemdiktisaintek.go.id/pengadaan"
+      },
+      {
+        "page_number": 16,
+        "url": "https://sscasn.bkn.go.id/"
+      },
+      {
+        "page_number": 16,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 18,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 18,
+        "url": "https://osdm.kemdiktisaintek.go.id/pengadaan"
+      },
+      {
+        "page_number": 19,
+        "url": "https://osdm.kemdiktisaintek.go.id/pengadaan"
+      },
+      {
+        "page_number": 21,
+        "url": "https://osdm.kemdiktisaintek.go.id/pengadaan"
+      },
+      {
+        "page_number": 23,
+        "url": "https://osdm.kemdiktisaintek.go.id/pengadaan"
+      }
+    ],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-ff89e14cfe6ab57a16",
+        "file_name": "Kemdiktisaintek.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "doc-b6e620eecae3ad6939",
+    "agency_id": "kemendikdasmen",
+    "file_name": "Kemendikdasmen.pdf",
+    "relative_path": "Formasi/Kemendikdasmen.pdf",
+    "title": "Pengadaan CPNS 2026 · Kemendikdasmen",
+    "number": "26289/B/MDM.A/KP.01.01/2026",
+    "announcement_date": "2026-11-30",
+    "recruitment_year": 2026,
+    "total_pages": 157,
+    "checksum": "1472eceb5e4185453298ca8412d94fbf7d607bcb841787cc3f2f27a592bdbf3e",
+    "pdf_url": "/documents/1472eceb5e4185453298ca8412d94fbf7d607bcb841787cc3f2f27a592bdbf3e.pdf",
+    "extracted_at": "2026-12-17T15:30:56Z",
+    "revision_date": null,
+    "supersedes": [],
+    "duplicate_of": null,
+    "active": true,
+    "verification_status": "unresolved",
+    "signatory": null,
+    "official_quota": 3187,
+    "extracted_quota": 0,
+    "source_url": "https://casn.kemendikdasmen.go.id/download/pdf/casn2026/Pengumuman%20Pengadaan%20CPNS%20TA%202026_lamp2.pdf",
+    "source_links": [
+      {
+        "page_number": 2,
+        "url": "https://casn.kemendikdasmen.go.id"
+      },
+      {
+        "page_number": 10,
+        "url": "https://casn.kemendikdasmen.go.id"
+      },
+      {
+        "page_number": 10,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 11,
+        "url": "https://sscasn.bkn.go.id"
+      },
+      {
+        "page_number": 11,
+        "url": "https://casn.kemendikdasmen.go.id"
+      },
+      {
+        "page_number": 12,
+        "url": "https://casn.kemendikdasmen.go.id"
+      },
+      {
+        "page_number": 13,
+        "url": "https://casn.kemendikdasmen.go.id"
+      },
+      {
+        "page_number": 15,
+        "url": "https://casn.kemendikdasmen.go.id"
+      },
+      {
+        "page_number": 15,
+        "url": "https://sscasn.bkn.go.id"
+      }
+    ],
+    "appendix_of": null,
+    "source_references": [
+      {
+        "document_id": "doc-b6e620eecae3ad6939",
+        "file_name": "Kemendikdasmen.pdf",
+        "page_number": 1,
+        "section": null,
         "table_title": null,
         "raw_text": null,
         "bbox": null

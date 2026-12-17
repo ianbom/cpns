@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { ListingRow, ScopedRecord } from "@/lib/data/schema";
 import { appliesToListing } from "@/lib/data/commitments";
+import { loadListings } from "@/lib/search/preview";
 import { downloadListings } from "@/lib/search/export";
 import { toggleBookmark, toggleCompare, updateBookmark, useLocal, type Bookmark } from "@/lib/local/store";
 import { actionClass, date, Empty, fieldClass, linkClass, number } from "./ui";
@@ -21,18 +22,19 @@ export function PersonalLists({ kind, clauses = [] }: { kind: "compare" | "saved
   useEffect(() => {
     if (!fetchRows) return;
     const controller = new AbortController();
-    fetch("/api/formasi?all=1", { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw new Error("Gagal memuat formasi");
-        return response.json() as Promise<ListingRow[]>;
-      })
-      .then((rows) => {
+    loadListings(false, controller.signal)
+      .then(async (rows) => {
         if (!Array.isArray(rows)) throw new Error("Format formasi tidak dikenal");
+        const ids = new Set(rows.map(row => row.id));
+        if (Object.keys(bookmarks).concat(compare).some(id => !ids.has(id))) {
+          const archive = await loadListings(true, controller.signal);
+          rows.push(...archive.filter(row => !ids.has(row.id)));
+        }
         setResult(rows);
       })
       .catch(() => { if (!controller.signal.aborted) setResult("error"); });
     return () => controller.abort();
-  }, [fetchRows]);
+  }, [fetchRows, bookmarks, compare]);
 
   if (selected && result === "error") return <Empty>
     Formasi gagal dimuat. <button type="button" className={linkClass}
@@ -155,8 +157,7 @@ function CompareList({ rows, clauses }: { rows: ListingRow[]; clauses: ScopedRec
     ["Pendaftaran", (row) => row.registration_start || row.registration_end ? `${date(row.registration_start)} – ${date(row.registration_end)}` : null],
     ["Jadwal tentatif", (row) => row.tentative ? "Tentatif" : null],
     ["Situs pendaftaran", (row) => row.application_url && <a className={linkClass} href={row.application_url}>{row.application_url}</a>],
-    ["Sumber", (row) => <ul className="space-y-1">{row.source_references.map((reference, i) => <li key={i}><Link className={linkClass}
-      href={`/dokumen/${encodeURIComponent(reference.document_id)}?page=${reference.page_number}`}>{reference.file_name}, hlm. {reference.page_number}</Link></li>)}</ul>],
+    ["Sumber", (row) => <Sources references={row.source_references} documents={[]} />],
   ];
 
   return <div className="space-y-4">

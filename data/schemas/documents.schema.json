@@ -4,6 +4,10 @@
   "items": {
     "type": "object",
     "properties": {
+      "issuer": {
+        "type": "string",
+        "minLength": 1
+      },
       "id": {
         "type": "string",
         "minLength": 1

@@ -1,5 +1,27 @@
 [
   {
+    "id": "section-a948be848bcd18ba66",
+    "agency_id": "bps",
+    "document_id": "doc-791ffee9227fb01703",
+    "position_id": null,
+    "need_type": null,
+    "title": "Sistem kelulusan",
+    "raw_text": "1. \nKelulusan seleksi administrasi menggunakan sistem gugur berdasarkan hasil \nverifikasi kesesuaian antara dokumen yang diunggah oleh pelamar pada laman \nhttps://sscasn.bkn.go.id dengan persyaratan pelamaran. Dalam hal dokumen \npelamaran tidak memenuhi persyaratan, pelamar dinyatakan tidak lulus seleksi \nadministrasi; \n2. \nPelamar yang telah diumumkan lulus seleksi administrasi, mengikuti SKD untuk \npengadaan CPNS; \n3. \nPelamar yang dinyatakan lulus SKD mengikuti SKB dengan ketentuan jumlah peserta \nSKB adalah paling banyak 3 (tiga) kali jumlah kebutuhan Jabatan berdasarkan \nperingkat tertinggi dari yang memenuhi Nilai Ambang Batas; \n4. \nPengolahan hasil integrasi terdiri atas nilai SKD dengan bobot sebesar 40% (empat \npuluh persen) dan SKB dengan bobot sebesar 60% (enam puluh persen);  \n5. \nPengumuman hasil akhir seleksi pengadaan CPNS dilakukan secara terbuka \nberdasarkan pengolahan hasil akhir yang dilakukan oleh Panitia Seleksi Nasional.",
+    "condition": "Perhatikan cakupan dan pengecualian dalam teks sumber.",
+    "source_references": [
+      {
+        "document_id": "doc-791ffee9227fb01703",
+        "file_name": "BPS.pdf",
+        "page_number": 8,
+        "section": null,
+        "table_title": null,
+        "raw_text": "1. \nKelulusan seleksi administrasi menggunakan sistem gugur berdasarkan hasil \nverifikasi kesesuaian antara dokumen yang diunggah oleh pelamar pada laman \nhttps://sscasn.bkn.go.id dengan persyaratan pelamaran. Dalam hal dokumen \npelamaran tidak memenuhi persyaratan, pelamar dinyatakan tidak lulus seleksi \nadministrasi; \n2. \nPelamar yang telah diumumkan lulus seleksi administrasi, mengikuti SKD untuk \npengadaan CPNS; \n3. \nPelamar yang dinyatakan lulus SKD mengikuti SKB dengan ketentuan jumlah peserta \nSKB adalah paling banyak 3 (tiga) kali jumlah kebutuhan Jabatan berdasarkan \nperingkat tertinggi dari yang memenuhi Nilai Ambang Batas; \n4. \nPengolahan hasil integrasi terdiri atas nilai SKD dengan bobot sebesar 40% (empat \npuluh persen) dan SKB dengan bobot sebesar 60% (enam puluh persen);  \n5. \nPengumuman hasil akhir seleksi pengadaan CPNS dilakukan secara terbuka \nberdasarkan pengolahan hasil akhir yang dilakukan oleh Panitia Seleksi Nasional.",
+        "bbox": null
+      }
+    ],
+    "structured": {}
+  },
+  {
     "id": "section-d82ca5ea5fe548ce91",
     "agency_id": "bssn",
     "document_id": "doc-8d877319d74d7dcfac",

@@ -78,7 +78,7 @@ export default function Dashboard() {
         <div className="p-5 sm:p-7 xl:px-8 xl:py-7">
           <p className="mb-2 flex items-center gap-2 text-xs font-semibold text-[#b3e3d2]"><CalendarDays size={15} aria-hidden="true" /> Arsip pengadaan CPNS{archiveYear}</p>
           <h1 id="dashboard-title" className="text-[1.85rem] leading-tight font-bold tracking-tight sm:text-4xl">Ringkasan formasi CPNS</h1>
-          <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#c8dae2]">Telusuri jabatan, kualifikasi pendidikan, dan lokasi penempatan dari pengumuman tiap instansi.</p>
+          <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#c8dae2]">Telusuri jabatan, kualifikasi pendidikan, dan lokasi penempatan dari SSCASN dan pengumuman resmi tiap instansi.</p>
           <div className="mt-5 flex flex-wrap items-center gap-2.5">
             <Button asChild className="bg-[#70e0b7] text-[#11352a] hover:bg-[#9cedcf]"><Link href="/formasi"><Search /> Cari formasi</Link></Button>
             <Button asChild variant="outline" className="border-[#526e7d] bg-transparent text-white hover:bg-[#284b5b] hover:text-white"><Link href="/dokumen"><FileText /> Dokumen sumber</Link></Button>
@@ -89,6 +89,7 @@ export default function Dashboard() {
           <strong className="text-4xl leading-none font-bold tracking-[-0.05em] text-[#89e8c6] tabular-nums sm:text-5xl">{number.format(stats.quota)}</strong>
           <span className="text-xs text-[#c8dae2]">{number.format(stats.allocations)} alokasi formasi</span>
           {stats.official_quota > 0 && <span className="mt-1 border-t border-[#3e596a] pt-2 text-xs text-[#c8dae2]">{number.format(stats.official_quota)} kuota pada ringkasan resmi</span>}
+          <Link className="text-xs text-[#89e8c6] underline" href="/kualitas-data">Selisih {number.format(stats.official_quota - stats.quota)} kuota · Lihat cakupan</Link>
         </div>
       </div>
     </section>

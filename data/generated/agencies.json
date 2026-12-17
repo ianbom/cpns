@@ -1,5 +1,55 @@
 [
   {
+    "id": "bgn",
+    "name": "Badan Gizi Nasional",
+    "abbreviation": "BGN",
+    "kind": "Lembaga",
+    "address": null,
+    "website": null,
+    "recruitment_website": "https://sscasn.bkn.go.id/daftar-formasi",
+    "email": null,
+    "phone": null,
+    "official_quota": 1618,
+    "source_references": [
+      {
+        "document_id": "sscasn-bgn",
+        "file_name": "SSCASN 2026",
+        "page_number": null,
+        "url": "https://sscasn.bkn.go.id/daftar-formasi",
+        "section": "2ebb3c7c-e7db-11f1-961f-005056b4b9fa",
+        "table_title": "Seleksi CASN Nasional 2026",
+        "raw_text": null
+      }
+    ],
+    "sscasn_quota": 1618,
+    "missing_education": 0
+  },
+  {
+    "id": "bin",
+    "name": "Badan Intelijen Negara",
+    "abbreviation": "BIN",
+    "kind": "Lembaga",
+    "address": null,
+    "website": null,
+    "recruitment_website": "https://sscasn.bkn.go.id/daftar-formasi",
+    "email": null,
+    "phone": null,
+    "official_quota": 300,
+    "source_references": [
+      {
+        "document_id": "sscasn-bin",
+        "file_name": "SSCASN 2026",
+        "page_number": null,
+        "url": "https://sscasn.bkn.go.id/daftar-formasi",
+        "section": "2ebb3c67-e7db-11f1-961f-005056b4b9fa",
+        "table_title": "Seleksi CASN Nasional 2026",
+        "raw_text": null
+      }
+    ],
+    "sscasn_quota": 300,
+    "missing_education": 0
+  },
+  {
     "id": "bpk",
     "name": "Badan Pemeriksa Keuangan Republik Indonesia",
     "abbreviation": "BPK",
@@ -39,7 +89,9 @@
         "raw_text": null,
         "bbox": null
       }
-    ]
+    ],
+    "sscasn_quota": 952,
+    "missing_education": 0
   },
   {
     "id": "bpkp",
@@ -72,7 +124,35 @@
         "raw_text": null,
         "bbox": null
       }
-    ]
+    ],
+    "sscasn_quota": 2007,
+    "missing_education": 0
+  },
+  {
+    "id": "bps",
+    "name": "Badan Pusat Statistik",
+    "abbreviation": "BPS",
+    "kind": "Lembaga",
+    "address": null,
+    "website": null,
+    "recruitment_website": null,
+    "email": null,
+    "phone": null,
+    "official_quota": 7285,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-9d2e5fd9a84e1d2265",
+        "file_name": "BPS-adendum.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "sscasn_quota": 7285,
+    "missing_education": 0
   },
   {
     "id": "bssn",
@@ -114,7 +194,9 @@
         "raw_text": null,
         "bbox": null
       }
-    ]
+    ],
+    "sscasn_quota": 200,
+    "missing_education": 0
   },
   {
     "id": "kejaksaan",
@@ -156,7 +238,34 @@
         "raw_text": null,
         "bbox": null
       }
-    ]
+    ],
+    "sscasn_quota": 1660,
+    "missing_education": 0
+  },
+  {
+    "id": "kemenag",
+    "name": "Kementerian Agama",
+    "abbreviation": "Kemenag",
+    "kind": "Kementerian",
+    "address": null,
+    "website": null,
+    "recruitment_website": "https://sscasn.bkn.go.id/daftar-formasi",
+    "email": null,
+    "phone": null,
+    "official_quota": 5840,
+    "source_references": [
+      {
+        "document_id": "sscasn-kemenag",
+        "file_name": "SSCASN 2026",
+        "page_number": null,
+        "url": "https://sscasn.bkn.go.id/daftar-formasi",
+        "section": "2ebb3c48-e7db-11f1-961f-005056b4b9fa",
+        "table_title": "Seleksi CASN Nasional 2026",
+        "raw_text": null
+      }
+    ],
+    "sscasn_quota": 5840,
+    "missing_education": 0
   },
   {
     "id": "kemenham",
@@ -198,106 +307,9 @@
         "raw_text": null,
         "bbox": null
       }
-    ]
-  },
-  {
-    "id": "kemenhut",
-    "name": "Kementerian Kehutanan Republik Indonesia",
-    "abbreviation": "Kemenhut",
-    "kind": "Kementerian",
-    "address": null,
-    "website": "https://www.kehutanan.go.id",
-    "recruitment_website": "https://casn.kehutanan.go.id/pengumuman.html?id=7646a6d6-d057-4609-8fd0-f7a4ac1fb988",
-    "email": null,
-    "phone": null,
-    "official_quota": 70000,
-    "announced_roles": null,
-    "source_references": [
-      {
-        "document_id": "doc-e8c15625095d76d035",
-        "file_name": "KEMENHUT.pdf",
-        "page_number": 1,
-        "section": "Pengumuman resmi pengadaan",
-        "table_title": null,
-        "raw_text": null,
-        "bbox": null
-      }
-    ]
-  },
-  {
-    "id": "kemenkes",
-    "name": "Kementerian Kesehatan Republik Indonesia",
-    "abbreviation": "Kemenkes",
-    "kind": "Kementerian",
-    "address": null,
-    "website": "https://kemkes.go.id",
-    "recruitment_website": "https://casn.kemkes.go.id/Pengumuman.rpd",
-    "email": "casn@kemkes.go.id",
-    "phone": "0811-8858-593",
-    "official_quota": 12612,
-    "announced_roles": null,
-    "source_references": [
-      {
-        "document_id": "doc-a800c7463a4c7e3868",
-        "file_name": "KEMENKES.pdf",
-        "page_number": 1,
-        "section": "Ringkasan kebutuhan",
-        "table_title": null,
-        "raw_text": null,
-        "bbox": null
-      },
-      {
-        "document_id": "doc-a800c7463a4c7e3868",
-        "file_name": "KEMENKES.pdf",
-        "page_number": 10,
-        "section": "Persyaratan dan jadwal seleksi",
-        "table_title": null,
-        "raw_text": null,
-        "bbox": null
-      }
-    ]
-  },
-  {
-    "id": "kemenkop",
-    "name": "Kementerian Koperasi",
-    "abbreviation": "Kemenkop",
-    "kind": "Kementerian",
-    "address": "Jl. H.R. Rasuna Said, Kav. 3–4, Jakarta Selatan 12940",
-    "website": "https://www.kop.go.id/",
-    "recruitment_website": null,
-    "email": "info@kop.go.id",
-    "phone": "1500 587",
-    "official_quota": 986,
-    "announced_roles": null,
-    "source_references": [
-      {
-        "document_id": "doc-070d0efd6b0e8599f1",
-        "file_name": "KEMENKOP.pdf",
-        "page_number": 1,
-        "section": "Dasar hukum dan ringkasan",
-        "table_title": null,
-        "raw_text": null,
-        "bbox": null
-      },
-      {
-        "document_id": "doc-070d0efd6b0e8599f1",
-        "file_name": "KEMENKOP.pdf",
-        "page_number": 8,
-        "section": "Ketentuan dan kontak",
-        "table_title": null,
-        "raw_text": null,
-        "bbox": null
-      },
-      {
-        "document_id": "doc-070d0efd6b0e8599f1",
-        "file_name": "KEMENKOP.pdf",
-        "page_number": 53,
-        "section": "Lampiran I · Alokasi unit",
-        "table_title": null,
-        "raw_text": null,
-        "bbox": null
-      }
-    ]
+    ],
+    "sscasn_quota": 1000,
+    "missing_education": 0
   },
   {
     "id": "kemenkum",
@@ -339,40 +351,214 @@
         "raw_text": null,
         "bbox": null
       }
-    ]
+    ],
+    "sscasn_quota": 1297,
+    "missing_education": 0
   },
   {
-    "id": "kementan",
-    "name": "Kementerian Pertanian Republik Indonesia",
-    "abbreviation": "Kementan",
+    "id": "kemenimipas",
+    "name": "Kementerian Imigrasi dan Pemasyarakatan",
+    "abbreviation": "Kemenimipas",
     "kind": "Kementerian",
-    "address": "Jalan Harsono RM Nomor 3, Pasar Minggu, Jakarta 12550",
-    "website": "https://pertanian.go.id",
-    "recruitment_website": "https://casn.pertanian.go.id/2026",
+    "address": null,
+    "website": null,
+    "recruitment_website": "https://sscasn.bkn.go.id/daftar-formasi",
     "email": null,
     "phone": null,
-    "official_quota": 2364,
+    "official_quota": 10629,
+    "source_references": [
+      {
+        "document_id": "sscasn-kemenimipas",
+        "file_name": "SSCASN 2026",
+        "page_number": null,
+        "url": "https://sscasn.bkn.go.id/daftar-formasi",
+        "section": "2ebb3c4e-e7db-11f1-961f-005056b4b9fa",
+        "table_title": "Seleksi CASN Nasional 2026",
+        "raw_text": null
+      }
+    ],
+    "sscasn_quota": 10629,
+    "missing_education": 0
+  },
+  {
+    "id": "kemenhut",
+    "name": "Kementerian Kehutanan Republik Indonesia",
+    "abbreviation": "Kemenhut",
+    "kind": "Kementerian",
+    "address": null,
+    "website": "https://www.kehutanan.go.id",
+    "recruitment_website": "https://casn.kehutanan.go.id/pengumuman.html?id=7646a6d6-d057-4609-8fd0-f7a4ac1fb988",
+    "email": null,
+    "phone": null,
+    "official_quota": 70000,
     "announced_roles": null,
     "source_references": [
       {
-        "document_id": "doc-81b54b017f3c541e0a",
-        "file_name": "KEMENTAN.pdf",
+        "document_id": "doc-e8c15625095d76d035",
+        "file_name": "KEMENHUT.pdf",
         "page_number": 1,
-        "section": "Rujukan tabel formasi resmi",
+        "section": "Pengumuman resmi pengadaan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "sscasn_quota": 70000,
+    "missing_education": 0
+  },
+  {
+    "id": "kkp",
+    "name": "Kementerian Kelautan dan Perikanan",
+    "abbreviation": "KKP",
+    "kind": "Kementerian",
+    "address": null,
+    "website": null,
+    "recruitment_website": "https://sscasn.bkn.go.id/daftar-formasi",
+    "email": null,
+    "phone": null,
+    "official_quota": 2132,
+    "source_references": [
+      {
+        "document_id": "sscasn-kkp",
+        "file_name": "SSCASN 2026",
+        "page_number": null,
+        "url": "https://sscasn.bkn.go.id/daftar-formasi",
+        "section": "2ebb3c4c-e7db-11f1-961f-005056b4b9fa",
+        "table_title": "Seleksi CASN Nasional 2026",
+        "raw_text": null
+      }
+    ],
+    "sscasn_quota": 2132,
+    "missing_education": 0
+  },
+  {
+    "id": "bkkbn",
+    "name": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+    "abbreviation": "BKKBN",
+    "kind": "Kementerian",
+    "address": null,
+    "website": null,
+    "recruitment_website": "https://sscasn.bkn.go.id/daftar-formasi",
+    "email": null,
+    "phone": null,
+    "official_quota": 1049,
+    "source_references": [
+      {
+        "document_id": "sscasn-bkkbn",
+        "file_name": "SSCASN 2026",
+        "page_number": null,
+        "url": "https://sscasn.bkn.go.id/daftar-formasi",
+        "section": "2ebb3c6e-e7db-11f1-961f-005056b4b9fa",
+        "table_title": "Seleksi CASN Nasional 2026",
+        "raw_text": null
+      }
+    ],
+    "sscasn_quota": 1049,
+    "missing_education": 0
+  },
+  {
+    "id": "kemenkes",
+    "name": "Kementerian Kesehatan Republik Indonesia",
+    "abbreviation": "Kemenkes",
+    "kind": "Kementerian",
+    "address": null,
+    "website": "https://kemkes.go.id",
+    "recruitment_website": "https://casn.kemkes.go.id/Pengumuman.rpd",
+    "email": "casn@kemkes.go.id",
+    "phone": "0811-8858-593",
+    "official_quota": 12612,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 1,
+        "section": "Ringkasan kebutuhan",
         "table_title": null,
         "raw_text": null,
         "bbox": null
       },
       {
-        "document_id": "doc-81b54b017f3c541e0a",
-        "file_name": "KEMENTAN.pdf",
-        "page_number": 15,
-        "section": "Persyaratan dan mekanisme",
+        "document_id": "doc-a800c7463a4c7e3868",
+        "file_name": "KEMENKES.pdf",
+        "page_number": 10,
+        "section": "Persyaratan dan jadwal seleksi",
         "table_title": null,
         "raw_text": null,
         "bbox": null
       }
-    ]
+    ],
+    "sscasn_quota": 12612,
+    "missing_education": 0
+  },
+  {
+    "id": "kemenkeu",
+    "name": "Kementerian Keuangan",
+    "abbreviation": "Kemenkeu",
+    "kind": "Kementerian",
+    "address": null,
+    "website": null,
+    "recruitment_website": "https://sscasn.bkn.go.id/daftar-formasi",
+    "email": null,
+    "phone": null,
+    "official_quota": 1915,
+    "source_references": [
+      {
+        "document_id": "sscasn-kemenkeu",
+        "file_name": "SSCASN 2026",
+        "page_number": null,
+        "url": "https://sscasn.bkn.go.id/daftar-formasi",
+        "section": "2ebb3c40-e7db-11f1-961f-005056b4b9fa",
+        "table_title": "Seleksi CASN Nasional 2026",
+        "raw_text": null
+      }
+    ],
+    "sscasn_quota": 1915,
+    "missing_education": 0
+  },
+  {
+    "id": "kemenkop",
+    "name": "Kementerian Koperasi",
+    "abbreviation": "Kemenkop",
+    "kind": "Kementerian",
+    "address": "Jl. H.R. Rasuna Said, Kav. 3–4, Jakarta Selatan 12940",
+    "website": "https://www.kop.go.id/",
+    "recruitment_website": null,
+    "email": "info@kop.go.id",
+    "phone": "1500 587",
+    "official_quota": 986,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 1,
+        "section": "Dasar hukum dan ringkasan",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 8,
+        "section": "Ketentuan dan kontak",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-070d0efd6b0e8599f1",
+        "file_name": "KEMENKOP.pdf",
+        "page_number": 53,
+        "section": "Lampiran I · Alokasi unit",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "sscasn_quota": 986,
+    "missing_education": 0
   },
   {
     "id": "kemlu",
@@ -405,7 +591,121 @@
         "raw_text": null,
         "bbox": null
       }
-    ]
+    ],
+    "sscasn_quota": 285,
+    "missing_education": 0
+  },
+  {
+    "id": "kemendikdasmen",
+    "name": "Kementerian Pendidikan Dasar dan Menengah",
+    "abbreviation": "Kemendikdasmen",
+    "kind": "Kementerian",
+    "address": null,
+    "website": null,
+    "recruitment_website": null,
+    "email": null,
+    "phone": null,
+    "official_quota": 3187,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-b6e620eecae3ad6939",
+        "file_name": "Kemendikdasmen.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "sscasn_quota": 3187,
+    "missing_education": 97
+  },
+  {
+    "id": "kemdiktisaintek",
+    "name": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "abbreviation": "Kemdiktisaintek",
+    "kind": "Kementerian",
+    "address": null,
+    "website": null,
+    "recruitment_website": null,
+    "email": null,
+    "phone": null,
+    "official_quota": 10456,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-d7c01edb3c6c3c6a83",
+        "file_name": "Kemdiktisaintek-adendum.pdf",
+        "page_number": 1,
+        "section": null,
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "sscasn_quota": 10456,
+    "missing_education": 166
+  },
+  {
+    "id": "kementan",
+    "name": "Kementerian Pertanian Republik Indonesia",
+    "abbreviation": "Kementan",
+    "kind": "Kementerian",
+    "address": "Jalan Harsono RM Nomor 3, Pasar Minggu, Jakarta 12550",
+    "website": "https://pertanian.go.id",
+    "recruitment_website": "https://casn.pertanian.go.id/2026",
+    "email": null,
+    "phone": null,
+    "official_quota": 2364,
+    "announced_roles": null,
+    "source_references": [
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 1,
+        "section": "Rujukan tabel formasi resmi",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      },
+      {
+        "document_id": "doc-81b54b017f3c541e0a",
+        "file_name": "KEMENTAN.pdf",
+        "page_number": 15,
+        "section": "Persyaratan dan mekanisme",
+        "table_title": null,
+        "raw_text": null,
+        "bbox": null
+      }
+    ],
+    "sscasn_quota": 2364,
+    "missing_education": 0
+  },
+  {
+    "id": "polri",
+    "name": "Kepolisian Negara",
+    "abbreviation": "Polri",
+    "kind": "Lembaga",
+    "address": null,
+    "website": null,
+    "recruitment_website": "https://sscasn.bkn.go.id/daftar-formasi",
+    "email": null,
+    "phone": null,
+    "official_quota": 750,
+    "source_references": [
+      {
+        "document_id": "sscasn-polri",
+        "file_name": "SSCASN 2026",
+        "page_number": null,
+        "url": "https://sscasn.bkn.go.id/daftar-formasi",
+        "section": "2ebb3c6f-e7db-11f1-961f-005056b4b9fa",
+        "table_title": "Seleksi CASN Nasional 2026",
+        "raw_text": null
+      }
+    ],
+    "sscasn_quota": 750,
+    "missing_education": 0
   },
   {
     "id": "ma",
@@ -438,6 +738,8 @@
         "raw_text": null,
         "bbox": null
       }
-    ]
+    ],
+    "sscasn_quota": 4430,
+    "missing_education": 0
   }
 ]

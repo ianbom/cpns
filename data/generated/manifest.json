@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "dd94e9ef1558d04edf69b551",
+  "snapshot": "a023e28cf665b1587e79a169",
   "files": [
     "additional-information.json",
     "agencies.json",
@@ -9,6 +9,7 @@
     "education-groups.json",
     "education-qualifications.json",
     "manifest.json",
+    "national.json.gz",
     "placements.json",
     "positions.json",
     "required-documents.json",
@@ -20,7 +21,7 @@
     "statistics.json",
     "vacancies.json"
   ],
-  "documents": 17,
-  "pages": 952,
-  "generated_at": "2026-12-01T05:31:04Z"
+  "documents": 24,
+  "pages": 1741,
+  "generated_at": "2026-12-17T15:46:28Z"
 }

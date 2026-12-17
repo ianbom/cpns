@@ -1,3 +1,7 @@
+export function pdfArchive(params: URLSearchParams) {
+  return params.getAll("document").some(name => /^(BPKP(?:-1|-2)?|BPK)\.pdf$/i.test(name));
+}
+
 export const facets = {
   agency: "Instansi",
   agencyKind: "Jenis instansi",

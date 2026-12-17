@@ -1,7 +1,15 @@
 {
-  "files_found": 17,
-  "files_processed": 17,
+  "files_found": 24,
+  "files_processed": 24,
   "documents": [
+    {
+      "document_id": "doc-02921b58a45c9480ef",
+      "file_name": "BKN-Jadwal.pdf",
+      "pages": 3,
+      "checksum": "b909822f63b1cfe42a45928b326811d6775b5ec5d5e30ee08925afac4f415d1c",
+      "adapter": "BKN",
+      "duplicate_of": null
+    },
     {
       "document_id": "doc-55ce1a4ef625bda8ac",
       "file_name": "BPK.pdf",
@@ -35,6 +43,30 @@
       "duplicate_of": null
     },
     {
+      "document_id": "doc-9d2e5fd9a84e1d2265",
+      "file_name": "BPS-adendum.pdf",
+      "pages": 2,
+      "checksum": "2705579ac3a8ac9c71394780db9c7922430171df1261a18d84a84018eed127bb",
+      "adapter": "BPS-adendum",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-ef59a27c1cf3448b3a",
+      "file_name": "BPS-lampiran.pdf",
+      "pages": 184,
+      "checksum": "ec892931416e2f83e20ee9e3ed71c23d018f69bf1f1fce305e9b391453ebd5ac",
+      "adapter": "BPS-lampiran",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-791ffee9227fb01703",
+      "file_name": "BPS.pdf",
+      "pages": 9,
+      "checksum": "8c4b6fdac8f9e99954d4ef3d5380c1b7214f82d422fab1321c6a7e0ea06a2f3d",
+      "adapter": "BPS",
+      "duplicate_of": null
+    },
+    {
       "document_id": "doc-8d877319d74d7dcfac",
       "file_name": "BSSN.pdf",
       "pages": 14,
@@ -48,6 +80,30 @@
       "pages": 23,
       "checksum": "13b2e428fcf266e4a1c32aee436f92fd35603c784b2d5e3508d7889ef6cc73c3",
       "adapter": "Kejaksaan",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-d7c01edb3c6c3c6a83",
+      "file_name": "Kemdiktisaintek-adendum.pdf",
+      "pages": 5,
+      "checksum": "baec998f3141c87b7ddab41cee968ef43bab13064624d6a20dc6452787f28db6",
+      "adapter": "Kemdiktisaintek-adendum",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-ff89e14cfe6ab57a16",
+      "file_name": "Kemdiktisaintek.pdf",
+      "pages": 429,
+      "checksum": "dd4cc02948191b59b2294c469bbbf1c5108f33f9c565611106b5dcc365eaa524",
+      "adapter": "Kemdiktisaintek",
+      "duplicate_of": null
+    },
+    {
+      "document_id": "doc-b6e620eecae3ad6939",
+      "file_name": "Kemendikdasmen.pdf",
+      "pages": 157,
+      "checksum": "1472eceb5e4185453298ca8412d94fbf7d607bcb841787cc3f2f27a592bdbf3e",
+      "adapter": "Kemendikdasmen",
       "duplicate_of": null
     },
     {
@@ -139,6 +195,6 @@
       "duplicate_of": null
     }
   ],
-  "pages": 952,
+  "pages": 1741,
   "failures": []
 }

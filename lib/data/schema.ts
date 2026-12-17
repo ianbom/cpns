@@ -8,7 +8,7 @@ const count = z.int().nonnegative();
 
 export const statusSchema = z.enum(['verified', 'needs_review', 'unresolved']);
 export const sourceSchema = z.object({
-  document_id: id, file_name: id, page_number: z.int().positive(),
+  document_id: id, file_name: id, page_number: z.int().positive().nullable(),
   section: text, table_title: text, raw_text: text,
   bbox: z.array(z.number()).nullable().optional(),
   url: z.url({ protocol: /^https$/ }).optional(),
@@ -21,7 +21,7 @@ export const educationMatchSchema = z.object({
 
 const evidence = { id, source_references: z.array(sourceSchema).min(1) };
 export const documentSchema = z.looseObject({
-  id, file_name: id, relative_path: id, agency_id: id, number: text, title: id,
+  issuer: id.optional(), id, file_name: id, relative_path: id, agency_id: id, number: text, title: id,
   announcement_date: date, recruitment_year: z.int().nullable(), total_pages: z.int().positive(),
   checksum: z.string().regex(/^[a-f0-9]{64}$/), pdf_url: id, official_quota: count.nullable(),
   extracted_quota: count, verification_status: statusSchema, signatory: text,
@@ -30,6 +30,7 @@ export const documentSchema = z.looseObject({
   appendix_of: id.nullable().optional(),
 });
 export const agencySchema = z.looseObject({
+  sscasn_quota: count, missing_education: count,
   ...evidence, name: id, abbreviation: id, kind: text, address: text, website: text,
   recruitment_website: text, email: text, phone: text, official_quota: count.nullable(),
 });
@@ -71,6 +72,7 @@ export const scheduleSchema = z.looseObject({
   start_date: date, end_date: date, timezone: text, tentative: z.boolean(), raw_text: id,
 });
 export const listingSchema = z.looseObject({
+  sscasn_id: z.uuid().optional(), recruitment_id: z.uuid().optional(), position_code: id.optional(),
   ...evidence, document_id: id, agency_id: id, agency: id, agency_short: id, agency_kind: text,
   position_id: id, position: id, position_type: text, position_level: text, job_field: text,
   placement_id: text, placement: text, placement_scope: id,
@@ -88,6 +90,7 @@ export const listingSchema = z.looseObject({
 });
 const bucket = z.object({ key: id, label: id, quota: count, allocations: count });
 export const statisticsSchema = z.looseObject({
+  retrieved: z.iso.datetime(), source_url: z.url(), source_checksum: id, missing_education: count,
   agencies: count, documents: count, positions: count, programs: count, placements: count,
   allocations: count, quota: count, official_quota: count, pages: count, verified_pages: count,
   by_agency: z.array(bucket), by_province: z.array(bucket), by_need: z.array(bucket),

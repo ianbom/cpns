@@ -38,25 +38,6 @@
     ]
   },
   {
-    "id": "issue-9c6f2063d8664f5081",
-    "document_id": "doc-a800c7463a4c7e3868",
-    "agency_id": "kemenkes",
-    "code": "allocation_web_unavailable",
-    "message": "PDF memuat total 12.612 dan merujuk SSCASN untuk rincian. Kuota belum terurai per jabatan atau penempatan.",
-    "verification_status": "unresolved",
-    "source_references": [
-      {
-        "document_id": "doc-a800c7463a4c7e3868",
-        "file_name": "KEMENKES.pdf",
-        "page_number": 1,
-        "section": "Ringkasan kebutuhan",
-        "table_title": null,
-        "raw_text": null,
-        "bbox": null
-      }
-    ]
-  },
-  {
     "id": "issue-47d8e047d1b5b31535",
     "document_id": "doc-b8c461d449c9dfa074",
     "agency_id": "kemlu",
@@ -91,6 +72,24 @@
         "table_title": null,
         "raw_text": null,
         "bbox": null
+      }
+    ]
+  },
+  {
+    "id": "issue-39363e0dd3944eb19f",
+    "document_id": "doc-02921b58a45c9480ef",
+    "agency_id": "kemenpora",
+    "code": "missing_sscasn_agency",
+    "verification_status": "unresolved",
+    "message": "Kemenpora tercantum di daftar instansi penerima surat BKN. Pembukaan dan kuota belum terkonfirmasi di SSCASN.",
+    "source_references": [
+      {
+        "document_id": "doc-02921b58a45c9480ef",
+        "file_name": "BKN-Jadwal.pdf",
+        "page_number": 2,
+        "section": "Daftar instansi",
+        "table_title": null,
+        "raw_text": "10. Kementerian Pemuda dan Olahraga"
       }
     ]
   }

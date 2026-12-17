@@ -5,7 +5,7 @@ from collections import Counter, defaultdict
 
 from adapters import allocations, bpk_regional_summary, parse_summary
 from bpkp import read_appendices, scope_application
-from model import links_from, make_source, merge_refs, scoped_record, source_from, stats, title_from
+from model import links_from, make_source, merge_refs, scoped_record, source_from, title_from
 from pdf import NEEDS, clean, identifier, key
 from records import populate
 from semantics import compensation, descriptions, gpa_age, required_bpk, role_key, schedules, sections
@@ -106,6 +106,9 @@ def process_document(it, info, data, out, known, revision):
                                     "verified" if family and page["text_method"]=="text" else "needs_review"})
         if page["text_method"] in ("unusable_text","no_text"):
             issue("page_text","Teks halaman belum dapat dipulihkan. Periksa PDF sumber.",n)
+    if family=="BKN":
+        doc["issuer"] = agency
+        return
     if duplicate:
         issue("identical_document","Berkas identik dengan dokumen sebelumnya. Kuota dihitung satu kali.",1,"verified")
     if appendix_of:
@@ -238,7 +241,7 @@ def process_document(it, info, data, out, known, revision):
         raise ValueError(f"{profile}: kuota leaf pengganti belum cocok dengan kuota tertulis.")
     expected = doc["official_quota"] if doc["active"] else None
     difference = expected-doc["extracted_quota"] if expected is not None else None
-    if difference and family not in ("BPKP","KEMENKES"):
+    if difference and not info.get("national") and family not in ("BPKP","KEMENKES"):
         issue("quota_mismatch",f"Kuota tertulis {expected}; leaf terverifikasi {doc['extracted_quota']}.",
               info.get("official_page",1),"needs_review")
     category_expected = info.get("need_totals",{})
@@ -311,7 +314,8 @@ def build(sources, mappings):
         announced = [row["official_quota"] for row in data["documents"] if row["active"] and row["agency_id"]==agency["id"]]
         agency["official_quota"] = sum(v for v in announced if v is not None) if any(v is not None for v in announced) else None
     listing, coverage = out["listing"], out["coverage"]
-    statistics = stats(data, listing, coverage)
+    from national import integrate
+    national, statistics = integrate(data, out)
     reports = {
         "page-coverage.json": coverage,
         "quota-reconciliation.json": out["reconciliation"],
@@ -319,9 +323,9 @@ def build(sources, mappings):
         "extraction-report.json": {"files_found": len(sources), "files_processed": len(out["extraction"]),
                                    "documents": out["extraction"], "pages": len(coverage), "failures": []},
         "validation-report.json": {"documents": len(data["documents"]), "pages": len(coverage),
-                                   "issues": len(out["issues"]), "positive_allocations": len(listing),
+                                   "issues": len(out["issues"]), "positive_allocations": len(national),
                                    "verified_quota": statistics["quota"],
                                    "by_status": dict(Counter(d["verification_status"] for d in data["documents"]))},
     }
     return {**{f"{name}.json": values for name, values in data.items()},
-            "statistics.json": statistics, "search-index.json": listing}, reports
+            "statistics.json": statistics, "search-index.json": listing, "national.json.gz": national}, reports

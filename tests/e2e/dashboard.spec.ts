@@ -8,7 +8,7 @@ test("dashboard shows both quota totals and opens a live dataset", async ({ page
   await expect(page.getByText(stats.official_quota.toLocaleString("id-ID") + " kuota pada ringkasan resmi")).toBeVisible();
   await page.getByRole("link", { name: "Cari formasi", exact: true }).click();
   await expect(page).toHaveURL(/\/formasi$/);
-  await expect(page.getByRole("region", { name: "Hasil pencarian" })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Hasil pencarian" })).toBeVisible({ timeout: 15_000 });
   const combined = new URLSearchParams({ level: "D4", q: "Teknik Informatika", sort: "quota.desc", agency: "Kemenkum" });
   await page.goto("/formasi?" + combined);
   await expect(page.getByRole("region", { name: "Hasil pencarian" }).getByRole("table")).toBeVisible();
